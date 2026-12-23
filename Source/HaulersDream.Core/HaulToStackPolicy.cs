@@ -49,5 +49,10 @@ namespace HaulersDream.Core
         /// </summary>
         public static bool UseRadiusScan(bool hasRoom, bool roomTouchesMapEdge)
             => !hasRoom || roomTouchesMapEdge;
+
+        /// <summary>Whether placing the source consumes additional capacity. A merge whose source already
+        /// physically occupies its destination cell only rearranges units already inside storage.</summary>
+        public static bool RequiresAdditionalCapacity(bool sourceAlreadyAtDestinationCell)
+            => !sourceAlreadyAtDestinationCell;
     }
 }

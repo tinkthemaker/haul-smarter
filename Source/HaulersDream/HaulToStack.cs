@@ -95,6 +95,8 @@ namespace HaulersDream
             if (s == null || !s.haulToStack || __instance.GetType() != typeof(JobDriver_HaulToCell)
                 || job.def != JobDefOf.HaulToCell)
                 return NativeFallback(__instance, group, ref __result, out __state);
+            if (!HaulToStackPolicy.RequiresAdditionalCapacity(hauled.Spawned && hauled.Position == job.targetB.Cell))
+                return NativeFallback(__instance, group, ref __result, out __state);
             // A pre-existing hand passenger is not this activation's incoming parcel. Keep
             // native whole-cell ownership until native work has bound its own actual cargo.
             var held = pawn.carryTracker?.CarriedThing;
