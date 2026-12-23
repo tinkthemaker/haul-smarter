@@ -35,6 +35,15 @@ namespace HaulersDream.Tests
             Assert.That(TargetFramework(assemblyPath), Is.EqualTo(".NETCoreApp,Version=v10.0"));
         }
 
+        [Test]
+        public void TestProjectDoesNotForkProductionBuildProperties()
+        {
+            string testProject = File.ReadAllText(Path.Combine(RepoRoot(), "Source", "HaulersDream.Tests", "HaulersDream.Tests.csproj"));
+            string sharedProps = File.ReadAllText(Path.Combine(RepoRoot(), "Source", "Directory.Build.props"));
+            Assert.That(testProject, Does.Not.Contain("AdditionalProperties=\"SkipRimWorldDeploy=true\""));
+            Assert.That(sharedProps, Does.Contain("<SkipRimWorldDeploy"));
+        }
+
         private static string RepoRoot()
         {
             var directory = new DirectoryInfo(TestContext.CurrentContext.TestDirectory);

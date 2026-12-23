@@ -16,6 +16,8 @@
     <RimWorldRefVersion>1.7.5041</RimWorldRefVersion>
     <HarmonyVersion>2.4.3</HarmonyVersion>
     <PublicizerVersion>2.3.0</PublicizerVersion>
+    <!-- Local game deployment is deliberate opt-in for script-driven builds; test and ad-hoc builds must not fork project instances or mutate a game install. -->
+    <SkipRimWorldDeploy Condition="'$(SkipRimWorldDeploy)' == ''">true</SkipRimWorldDeploy>
   </PropertyGroup>
 
 </Project>

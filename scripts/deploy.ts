@@ -18,4 +18,4 @@ if (!existsSync(mods)) {
 
 const dotnet = await findDotnet()
 // The csproj's DeployToRimWorld post-build target performs the copy.
-await $`${dotnet} build Source/HaulersDream/HaulersDream.csproj -c Release -v q -nologo -p:RimWorldModsDir=${mods}`.cwd(repoRoot)
+await $`${dotnet} build Source/HaulersDream/HaulersDream.csproj -c Release -v q -nologo -p:RimWorldModsDir=${mods} -p:SkipRimWorldDeploy=false`.cwd(repoRoot)

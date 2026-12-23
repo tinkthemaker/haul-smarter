@@ -28,9 +28,10 @@
   </ItemGroup>
 
   <!--
-    Deploy the full mod (content + both DLLs) into the RimWorld Mods folder after every build, so
-    the game always runs the freshly-built version. Skipped automatically where RimWorld isn't
-    installed (e.g. CI) via the Exists() condition. Override the path with -p:RimWorldModsDir=...
+    Deploy the full mod (content + both DLLs) into the RimWorld Mods folder when a build explicitly
+    opts in with SkipRimWorldDeploy=false, so the game runs the freshly-built version. The shared
+    default is skip=true so test and ad-hoc builds never mutate a game install. Override the path
+    with -p:RimWorldModsDir=...
   -->
   <PropertyGroup>
     <!-- Resolution order: -p:RimWorldModsDir=… > RIMWORLD_MODS_DIR (.env via bun run deploy) > default Steam path. -->

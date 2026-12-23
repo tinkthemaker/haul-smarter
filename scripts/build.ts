@@ -7,7 +7,7 @@ import { findDotnet, repoRoot, rimworldModsDir } from './lib'
 const dotnet = await findDotnet()
 const extra: string[] = []
 const mods = rimworldModsDir()
-if (mods) extra.push(`-p:RimWorldModsDir=${mods}`)
+if (mods) extra.push(`-p:RimWorldModsDir=${mods}`, '-p:SkipRimWorldDeploy=false')
 
 await $`${dotnet} build Source/HaulersDream.sln -c Release -v q -nologo ${extra}`.cwd(repoRoot)
 

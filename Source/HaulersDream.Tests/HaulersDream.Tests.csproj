@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <!--
-    Headless NUnit tests for HaulersDream.Core. Targets net48 so it runs on the same framework the
-    mod ships against (the .NET Framework 4.8 runtime is present on Windows). NOT shipped: no
+    Headless NUnit tests for HaulersDream.Core. Targets the same .NET runtime the
+    mod ships against. NOT shipped: no
     OutputPath into the mod, IsPackable false. Run with: dotnet test.
   -->
   <PropertyGroup>
@@ -26,8 +26,7 @@
     <Compile Include="..\HaulersDream\CargoSplitRecovery.cs" Link="Production\CargoSplitRecovery.cs" />
     <Compile Include="..\HaulersDream\StorageSplitScope.cs" Link="Production\StorageSplitScope.cs" />
     <!-- Inspect the actual compiled mod without loading it into the NUnit test host. -->
-    <ProjectReference Include="..\HaulersDream\HaulersDream.csproj" ReferenceOutputAssembly="false" Private="false"
-                      AdditionalProperties="SkipRimWorldDeploy=true" />
+    <ProjectReference Include="..\HaulersDream\HaulersDream.csproj" ReferenceOutputAssembly="false" Private="false" />
   </ItemGroup>
 
   <!-- Metadata-only inputs stay in the test output. No game install, reference DLL copy, or mod
