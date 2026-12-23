@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Reflection;
 using System.Reflection.Emit;
 using HarmonyLib;
+using HaulersDream.Core;
 using Verse;
 
 namespace HaulersDream
@@ -73,8 +74,7 @@ namespace HaulersDream
 			// This is the one supported provider insertion, not permission for an
 			// arbitrary callback or rewritten split. There is no hard CS dependency.
 			ParameterInfo[] parameters = cleanup.GetParameters();
-			return cleanup.DeclaringType?.FullName == "CommonSense.Thing_SplitOff_CommonSensePatch"
-				&& cleanup.DeclaringType.Assembly.GetName().Name == "CommonSense"
+			return CommonSenseSplitCleanupPolicy.IsSupportedCleanupType(cleanup.DeclaringType?.FullName, cleanup.DeclaringType?.Assembly.GetName().Name)
 				&& cleanup.Name == "ClearIngs" && cleanup.IsStatic && !cleanup.IsGenericMethod
 				&& cleanup.ReturnType == typeof(void) && parameters.Length == 1
 				&& parameters[0].ParameterType == typeof(Thing);
