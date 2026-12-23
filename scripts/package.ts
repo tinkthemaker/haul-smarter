@@ -24,9 +24,9 @@ for (const tree of trees) {
 	if (existsSync(src)) cpSync(src, resolve(stage, tree), { recursive: true })
 }
 cpSync(resolve(repoRoot, 'LoadFolders.xml'), resolve(stage, 'LoadFolders.xml'))
-mkdirSync(resolve(stage, '1.6/Assemblies'), { recursive: true })
-for (const dll of new Bun.Glob('*.dll').scanSync(resolve(repoRoot, '1.6/Assemblies'))) {
-	cpSync(resolve(repoRoot, '1.6/Assemblies', dll), resolve(stage, '1.6/Assemblies', dll))
+mkdirSync(resolve(stage, '1.7/Assemblies'), { recursive: true })
+for (const dll of new Bun.Glob('*.dll').scanSync(resolve(repoRoot, '1.7/Assemblies'))) {
+	cpSync(resolve(repoRoot, '1.7/Assemblies', dll), resolve(stage, '1.7/Assemblies', dll))
 }
 
 // Versioned zip next to the staged folder (attached to the GitHub Release).

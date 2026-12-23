@@ -4,7 +4,7 @@ Source/**/obj/
 Source/**/*.user
 tools/**/bin/
 tools/**/obj/
-1.6/Assemblies/
+1.7/Assemblies/
 dist/
 TestResults/
 

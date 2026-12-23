@@ -3,12 +3,12 @@
     The game-coupled mod assembly. Compiles against RimWorld via Krafs.Rimworld.Ref (reference
     assemblies — no game install needed) and publicizes Assembly-CSharp for internal access.
     Harmony is compile-only (ExcludeAssets=runtime) — the runtime 0Harmony.dll is provided by the
-    brrainz.harmony mod. Builds into the mod's 1.6/Assemblies folder.
+    brrainz.harmony mod. Builds into the mod's 1.7/Assemblies folder.
   -->
   <PropertyGroup>
     <AssemblyName>HaulersDream</AssemblyName>
     <RootNamespace>HaulersDream</RootNamespace>
-    <OutputPath>..\..\1.6\Assemblies\</OutputPath>
+    <OutputPath>..\..\1.7\Assemblies\</OutputPath>
   </PropertyGroup>
 
   <ItemGroup>
@@ -47,17 +47,17 @@
       <_HDPatches Include="$(HDModSrcDir)\Patches\**\*.*" />
       <_HDLang Include="$(HDModSrcDir)\Languages\**\*.*" />
       <_HDTextures Include="$(HDModSrcDir)\Textures\**\*.*" />
-      <_HDAsm Include="$(HDModSrcDir)\1.6\Assemblies\*.dll" />
+      <_HDAsm Include="$(HDModSrcDir)\1.7\Assemblies\*.dll" />
       <_HDLoad Include="$(HDModSrcDir)\LoadFolders.xml" />
     </ItemGroup>
     <!-- Clean regenerated folders first so renamed/removed Defs, textures or DLLs don't linger in the deploy. -->
-    <RemoveDir Directories="$(HDDeployDir)\Defs;$(HDDeployDir)\Patches;$(HDDeployDir)\Languages;$(HDDeployDir)\Textures;$(HDDeployDir)\1.6" />
+    <RemoveDir Directories="$(HDDeployDir)\Defs;$(HDDeployDir)\Patches;$(HDDeployDir)\Languages;$(HDDeployDir)\Textures;$(HDDeployDir)\1.7" />
     <Copy SourceFiles="@(_HDAbout)" DestinationFiles="@(_HDAbout->'$(HDDeployDir)\About\%(RecursiveDir)%(Filename)%(Extension)')" SkipUnchangedFiles="true" />
     <Copy SourceFiles="@(_HDDefs)" DestinationFiles="@(_HDDefs->'$(HDDeployDir)\Defs\%(RecursiveDir)%(Filename)%(Extension)')" />
     <Copy SourceFiles="@(_HDPatches)" DestinationFiles="@(_HDPatches->'$(HDDeployDir)\Patches\%(RecursiveDir)%(Filename)%(Extension)')" />
     <Copy SourceFiles="@(_HDLang)" DestinationFiles="@(_HDLang->'$(HDDeployDir)\Languages\%(RecursiveDir)%(Filename)%(Extension)')" />
     <Copy SourceFiles="@(_HDTextures)" DestinationFiles="@(_HDTextures->'$(HDDeployDir)\Textures\%(RecursiveDir)%(Filename)%(Extension)')" />
-    <Copy SourceFiles="@(_HDAsm)" DestinationFolder="$(HDDeployDir)\1.6\Assemblies" />
+    <Copy SourceFiles="@(_HDAsm)" DestinationFolder="$(HDDeployDir)\1.7\Assemblies" />
     <Copy SourceFiles="@(_HDLoad)" DestinationFolder="$(HDDeployDir)" SkipUnchangedFiles="true" />
     <Message Importance="high" Text="[Hauler's Dream] deployed to $(HDDeployDir)" />
   </Target>

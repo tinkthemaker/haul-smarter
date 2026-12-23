@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <loadFolders>
-  <!-- Root holds shared content (Defs, Patches, Languages); 1.6 holds the version-specific
+  <!-- Root holds shared content (Defs, Patches, Languages); 1.7 holds the version-specific
        Assemblies. Last entry wins on path collisions. -->
-  <v1.6>
+  <v1.7>
     <li>/</li>
-    <li>1.6</li>
-  </v1.6>
+    <li>1.7</li>
+  </v1.7>
 </loadFolders>
