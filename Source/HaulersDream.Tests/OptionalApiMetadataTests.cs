@@ -1,10 +1,11 @@
 using System;
-using System.CodeDom.Compiler;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using System.Reflection;
-using Microsoft.CSharp;
+using Microsoft.CodeAnalysis;
+using Microsoft.CodeAnalysis.CSharp;
+using Microsoft.CodeAnalysis.Emit;
 using NUnit.Framework;
 
 namespace HaulersDream.Tests
@@ -30,7 +31,7 @@ namespace HaulersDream.Tests
             Directory.CreateDirectory(directory);
             string api = Path.Combine(directory, "0MultiplayerAPI.dll");
             Compile(api, "namespace Multiplayer.API { public class SyncWorker {} } ");
-            // A dependency loaded by the parent must not make the isolated probe pass by accident.
+            // A dependency loaded by the parent must not make the metadata probe pass by accident.
             Assembly.Load(File.ReadAllBytes(api));
             Assert.That(AppDomain.CurrentDomain.GetAssemblies().Any(a => a.GetName().Name == "0MultiplayerAPI"), Is.True);
 
@@ -80,42 +81,44 @@ namespace HaulersDream.Tests
             Assert.That(failure.Message, Does.Contain("0MultiplayerAPI"));
         }
 
-        private string Inspect(string product)
-        {
-            var domain = AppDomain.CreateDomain("Absent optional API " + Guid.NewGuid(), null,
-                new AppDomainSetup {
-                    ApplicationBase = TestContext.CurrentContext.TestDirectory,
-                    ConfigurationFile = typeof(OptionalApiMetadataTests).Assembly.Location + ".config"
-                });
-            try
-            {
-                var probe = (OptionalApiMetadataProbe)domain.CreateInstanceAndUnwrap(
-                    typeof(OptionalApiMetadataProbe).Assembly.FullName, typeof(OptionalApiMetadataProbe).FullName);
-                return probe.Inspect(product, inputs);
-            }
-            finally { AppDomain.Unload(domain); }
-        }
+        private string Inspect(string product) => OptionalApiMetadataProbe.Inspect(product,
+            inputs.Concat(TrustedPlatformPaths()).ToArray());
 
         private static void Compile(string output, string source, params string[] references)
         {
-            using var compiler = new CSharpCodeProvider();
-            var options = new CompilerParameters(new[] { "System.dll", "System.Core.dll" }.Concat(references).ToArray(), output)
-                { GenerateExecutable = false, GenerateInMemory = false };
-            var result = compiler.CompileAssemblyFromSource(options, source);
-            Assert.That(result.Errors.HasErrors, Is.False,
-                string.Join(Environment.NewLine, result.Errors.Cast<CompilerError>()));
+            var syntaxTree = CSharpSyntaxTree.ParseText(source);
+            var metadataReferences = TrustedPlatformReferences()
+                .Concat(references.Select(path => (MetadataReference)MetadataReference.CreateFromFile(path)))
+                .ToArray();
+            var compilation = CSharpCompilation.Create(Path.GetFileNameWithoutExtension(output),
+                new[] { syntaxTree }, metadataReferences,
+                new CSharpCompilationOptions(OutputKind.DynamicallyLinkedLibrary));
+            EmitResult result;
+            using (var stream = new FileStream(output, FileMode.Create, FileAccess.Write))
+                result = compilation.Emit(stream);
+            Assert.That(result.Success, Is.True, string.Join(Environment.NewLine,
+                result.Diagnostics.Where(d => d.Severity == DiagnosticSeverity.Error)));
+        }
+
+        private static IEnumerable<MetadataReference> TrustedPlatformReferences() =>
+            TrustedPlatformPaths().Select(path => (MetadataReference)MetadataReference.CreateFromFile(path));
+
+        private static IEnumerable<string> TrustedPlatformPaths()
+        {
+            string trusted = (string)AppContext.GetData("TRUSTED_PLATFORM_ASSEMBLIES");
+            return trusted.Split(Path.PathSeparator).Where(File.Exists);
         }
     }
 
-    // MarshalByRef keeps every inspected assembly in a fresh AppDomain; the parent test host may
+    // MetadataLoadContext keeps every inspected assembly outside the runtime; the parent test host may
     // already have an optional integration loaded. No game or attribute constructor is executed.
-    public sealed class OptionalApiMetadataProbe : MarshalByRefObject
+    public sealed class OptionalApiMetadataProbe
     {
         private const string OptionalApi = "0MultiplayerAPI";
         private const BindingFlags Declared = BindingFlags.Public | BindingFlags.NonPublic |
             BindingFlags.Static | BindingFlags.Instance | BindingFlags.DeclaredOnly;
 
-        public string Inspect(string product, string[] referencePaths)
+        public static string Inspect(string product, string[] referencePaths)
         {
             string context = product;
             int types = 0, methods = 0, fields = 0;
@@ -150,8 +153,7 @@ namespace HaulersDream.Tests
                 if (resolver.Requests != 0) throw new InvalidOperationException("Metadata requested " + OptionalApi);
                 return $"Inspected {types} types, {methods} methods/constructors and {fields} fields; optional API requests=0.";
             }
-            // Do not marshal the original exception: it can contain inspected Type/MethodInfo
-            // objects and make the parent try to load the very assembly this probe isolates.
+         
             catch (Exception error)
             {
                 string loaders = error is ReflectionTypeLoadException failed
@@ -164,8 +166,15 @@ namespace HaulersDream.Tests
         {
             private readonly Dictionary<string, string> references;
             internal int Requests;
-            internal WithoutOptionalApi(string[] paths) => references = paths.Distinct().ToDictionary(
-                Path.GetFileNameWithoutExtension, p => p, StringComparer.OrdinalIgnoreCase);
+            internal WithoutOptionalApi(string[] paths)
+            {
+                references = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+                foreach (string path in paths.Distinct())
+                {
+                    string name = Path.GetFileNameWithoutExtension(path);
+                    if (!references.ContainsKey(name)) references.Add(name, path);
+                }
+            }
             public override Assembly Resolve(MetadataLoadContext context, AssemblyName name)
             {
                 if (name.Name == OptionalApi)
@@ -179,9 +188,7 @@ namespace HaulersDream.Tests
 
         private static void RequireAbsent(MetadataLoadContext metadata)
         {
-            if (AppDomain.CurrentDomain.GetAssemblies().Concat(AppDomain.CurrentDomain.ReflectionOnlyGetAssemblies())
-                .Concat(metadata.GetAssemblies())
-                .Any(a => a.GetName().Name == OptionalApi))
+            if (metadata.GetAssemblies().Any(a => a.GetName().Name == OptionalApi))
                 throw new InvalidOperationException("Probe already loaded " + OptionalApi);
         }
 
