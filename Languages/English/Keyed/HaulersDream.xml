@@ -609,96 +609,6 @@
   <HaulersDream.Migration.Step4>4.  Make sure Hauler's Dream is enabled, undraft your colonists, and carry on.</HaulersDream.Migration.Step4>
   <HaulersDream.Advanced.DevHint>Developer diagnostics appear here when Developer mode is enabled.</HaulersDream.Advanced.DevHint>
 
-  <!-- Report issue: bottom nav action + the report dialog -->
-  <HaulersDream.Report.NavLabel>Report an issue</HaulersDream.Report.NavLabel>
-  <HaulersDream.Report.NavLabel.Help>Send the developer a bug report, feature request, or mod-compatibility request. Your active mod list and game version are included to help diagnose the problem.</HaulersDream.Report.NavLabel.Help>
-  <HaulersDream.Report.DialogTitle>Report an issue</HaulersDream.Report.DialogTitle>
-  <HaulersDream.Report.DialogIntro>What kind of report is this, and what happened? This goes straight to the developer.</HaulersDream.Report.DialogIntro>
-  <HaulersDream.Report.TypeLabel>Type</HaulersDream.Report.TypeLabel>
-  <HaulersDream.Report.Type.Bug>Bug</HaulersDream.Report.Type.Bug>
-  <HaulersDream.Report.Type.Feature>Feature request</HaulersDream.Report.Type.Feature>
-  <HaulersDream.Report.Type.Compatibility>Mod compatibility</HaulersDream.Report.Type.Compatibility>
-  <HaulersDream.Report.Type.Other>Something else</HaulersDream.Report.Type.Other>
-  <HaulersDream.Report.DescribeLabel>Describe it (what happened, steps to reproduce, and what you expected):</HaulersDream.Report.DescribeLabel>
-  <!-- Ghost text shown in the empty description box; guides what to write per report type. Swaps with the selected type and disappears once the player types. Use \n for line breaks; keep the bracketed [hints] as fill-in prompts. -->
-  <HaulersDream.Report.Placeholder.Bug>What happened: [what went wrong]\nWhat you expected instead: [what should have happened]\nWhen or how it happens: [which colonists, jobs, storage, or other mods were involved]</HaulersDream.Report.Placeholder.Bug>
-  <HaulersDream.Report.Placeholder.Feature>What you would like: [the change or new option]\nWhy it would help: [the problem it solves, or when it matters]</HaulersDream.Report.Placeholder.Feature>
-  <HaulersDream.Report.Placeholder.Compatibility>Which mod conflicts with Hauler's Dream: [the other mod's name]\nWhat goes wrong with both enabled: [what you see happen]\nWhat you expected instead: [how it should behave]</HaulersDream.Report.Placeholder.Compatibility>
-  <HaulersDream.Report.Placeholder.Other>What would you like to tell us? [share anything that helps us understand and act on it]</HaulersDream.Report.Placeholder.Other>
-  <HaulersDream.Report.IncludeLog>Also attach the full game log (Player.log)</HaulersDream.Report.IncludeLog>
-  <HaulersDream.Report.IncludeLog.Help>Hauler's Dream's own log is always included. Tick this to also attach the tail of your full Player.log; it is larger and may contain other mods' messages, but it is the most useful attachment for diagnosing a bug.</HaulersDream.Report.IncludeLog.Help>
-  <HaulersDream.Report.AutoMeta>Your active mods, game version, OS, and Hauler's Dream's own log are included automatically.</HaulersDream.Report.AutoMeta>
-  <HaulersDream.Report.AddScreenshots>Add screenshots…</HaulersDream.Report.AddScreenshots>
-  <HaulersDream.Report.ScreenshotsSelected>{0} selected</HaulersDream.Report.ScreenshotsSelected>
-  <HaulersDream.Report.ClearScreenshots>Clear</HaulersDream.Report.ClearScreenshots>
-  <HaulersDream.Report.Uploading>Uploading screenshot {0}/{1}…</HaulersDream.Report.Uploading>
-  <HaulersDream.Report.SentPartial>Some screenshots could not be uploaded ({0}).</HaulersDream.Report.SentPartial>
-  <HaulersDream.Report.PickTitle>Add screenshots</HaulersDream.Report.PickTitle>
-  <HaulersDream.Report.PickSubtitle>{0} of {1} selected</HaulersDream.Report.PickSubtitle>
-  <HaulersDream.Report.PickEmpty>No screenshots found yet. Take one in-game with RimWorld's screenshot key (F10 unless you have rebound it) or through the Steam overlay, then press Refresh. You can also drop your own PNG or JPG images into the screenshots folder.</HaulersDream.Report.PickEmpty>
-  <HaulersDream.Report.PickOpenFolder>Open screenshots folder</HaulersDream.Report.PickOpenFolder>
-  <HaulersDream.Report.PickOpenFolder.Help>Opens RimWorld's own screenshots folder in your file manager:\n{0}\n\nPNG and JPG images you put there appear in this list once you press Refresh — including pictures made outside the game.</HaulersDream.Report.PickOpenFolder.Help>
-  <HaulersDream.Report.PickRefresh>Refresh</HaulersDream.Report.PickRefresh>
-  <HaulersDream.Report.PickOpenFolderFailed>Couldn't open the screenshots folder. You can reach it yourself at:\n{0}</HaulersDream.Report.PickOpenFolderFailed>
-  <HaulersDream.Report.PickConfirm>Add ({0})</HaulersDream.Report.PickConfirm>
-  <HaulersDream.Report.PickMax>You can attach at most {0} screenshots.</HaulersDream.Report.PickMax>
-  <HaulersDream.Report.Submit>Send report</HaulersDream.Report.Submit>
-  <HaulersDream.Report.Retry>Retry</HaulersDream.Report.Retry>
-  <HaulersDream.Report.Sending>Sending…</HaulersDream.Report.Sending>
-  <HaulersDream.Report.SentBody>Thanks! Your report was sent.\n\nIf it's a bug, the attached log will help track it down.</HaulersDream.Report.SentBody>
-  <HaulersDream.Report.RateLimited>You're sending reports too quickly. Please wait a minute and try again.</HaulersDream.Report.RateLimited>
-  <HaulersDream.Report.NetworkError>Couldn't reach the report server: {0}\nCheck your internet connection, and any firewall or antivirus that may be blocking RimWorld, then try again.</HaulersDream.Report.NetworkError>
-  <HaulersDream.Report.ServerError>The report server returned an error (HTTP {0}). Please try again later.</HaulersDream.Report.ServerError>
-  <!-- My reports: the list/detail view that opens from the nav button -->
-  <HaulersDream.Report.MyReports.Title>Your reports</HaulersDream.Report.MyReports.Title>
-  <HaulersDream.Report.MyReports.Loading>Loading your reports…</HaulersDream.Report.MyReports.Loading>
-  <HaulersDream.Report.MyReports.Empty>You haven't sent any reports yet.</HaulersDream.Report.MyReports.Empty>
-  <HaulersDream.Report.MyReports.CreateNew>Create new report</HaulersDream.Report.MyReports.CreateNew>
-  <HaulersDream.Report.MyReports.Refresh>Refresh</HaulersDream.Report.MyReports.Refresh>
-  <HaulersDream.Report.MyReports.LoadError>Couldn't load your reports (HTTP {0}).</HaulersDream.Report.MyReports.LoadError>
-  <HaulersDream.Report.MyReports.NetworkError>Couldn't reach the report server: {0}</HaulersDream.Report.MyReports.NetworkError>
-  <HaulersDream.Report.Status.Open>Open</HaulersDream.Report.Status.Open>
-  <HaulersDream.Report.Status.Solved>Solved</HaulersDream.Report.Status.Solved>
-  <HaulersDream.Report.Status.Closed>Closed</HaulersDream.Report.Status.Closed>
-  <HaulersDream.Report.Status.Submitted>Submitted</HaulersDream.Report.Status.Submitted>
-  <HaulersDream.Report.Detail.Status>Status: {0}</HaulersDream.Report.Detail.Status>
-  <HaulersDream.Report.Detail.Loading>Loading…</HaulersDream.Report.Detail.Loading>
-  <HaulersDream.Report.Detail.Back>Back</HaulersDream.Report.Detail.Back>
-  <HaulersDream.Report.Detail.CommentsHeader>Replies ({0})</HaulersDream.Report.Detail.CommentsHeader>
-  <HaulersDream.Report.Detail.NoComments>No replies yet. The developer's responses will appear here.</HaulersDream.Report.Detail.NoComments>
-  <HaulersDream.Report.Detail.Unavailable>Replies couldn't be loaded right now. Please try again later.</HaulersDream.Report.Detail.Unavailable>
-  <HaulersDream.Report.Detail.OpenOnGitHub>View on GitHub</HaulersDream.Report.Detail.OpenOnGitHub>
-  <HaulersDream.Report.Detail.Send>Send</HaulersDream.Report.Detail.Send>
-  <HaulersDream.Report.Detail.Sending>Sending…</HaulersDream.Report.Detail.Sending>
-  <HaulersDream.Report.Detail.CommentPosted>Comment sent.</HaulersDream.Report.Detail.CommentPosted>
-  <HaulersDream.Report.Detail.CommentFailed>Couldn't send (HTTP {0}).</HaulersDream.Report.Detail.CommentFailed>
-  <HaulersDream.Report.Detail.CommentEmpty>Write a comment first.</HaulersDream.Report.Detail.CommentEmpty>
-  <HaulersDream.Report.Detail.NoIssue>Commenting opens once this report is picked up on the tracker.</HaulersDream.Report.Detail.NoIssue>
-  <HaulersDream.Report.Role.You>You</HaulersDream.Report.Role.You>
-  <HaulersDream.Report.Role.Developer>Developer</HaulersDream.Report.Role.Developer>
-
-  <!-- Main-menu report notifications -->
-  <HaulersDream.Report.Notify.Source>Hauler's Dream</HaulersDream.Report.Notify.Source>
-  <HaulersDream.Report.Notify.Word.Open>Open</HaulersDream.Report.Notify.Word.Open>
-  <HaulersDream.Report.Notify.Word.Comment>New comment</HaulersDream.Report.Notify.Word.Comment>
-  <HaulersDream.Report.Notify.Word.Resolved>Resolved</HaulersDream.Report.Notify.Word.Resolved>
-  <HaulersDream.Report.Notify.Word.Closed>Closed</HaulersDream.Report.Notify.Word.Closed>
-  <HaulersDream.Report.Notify.OutOfDate>An update is available (you have {0})</HaulersDream.Report.Notify.OutOfDate>
-  <HaulersDream.Report.Notify.MoreCount>and {0} more</HaulersDream.Report.Notify.MoreCount>
-
-  <HaulersDream.Head.Notifications>Main menu notifications</HaulersDream.Head.Notifications>
-  <HaulersDream.Setting.Notify.Intro>Show updates about your submitted reports in the corner of the main menu: when a report is opened, when the developer replies, when one of your issues is fixed, and when that fix is available in an update. Click a card to read or reply in game; click the x to dismiss it.</HaulersDream.Setting.Notify.Intro>
-  <HaulersDream.Setting.NotifyThreshold.Lab>Show notifications for</HaulersDream.Setting.NotifyThreshold.Lab>
-  <HaulersDream.Setting.NotifyThreshold.Help>How much surfaces on the main menu. The further right, the less you see. Nothing is ever shown for a report you did not submit.</HaulersDream.Setting.NotifyThreshold.Help>
-  <HaulersDream.Setting.NotifyThreshold.All>Any event</HaulersDream.Setting.NotifyThreshold.All>
-  <HaulersDream.Setting.NotifyThreshold.All.Desc>When a report opens, gets a reply, changes status, or is fixed.</HaulersDream.Setting.NotifyThreshold.All.Desc>
-  <HaulersDream.Setting.NotifyThreshold.Comments>Replies</HaulersDream.Setting.NotifyThreshold.Comments>
-  <HaulersDream.Setting.NotifyThreshold.Comments.Desc>New replies and fixes, but not the opened or minor status-change cards.</HaulersDream.Setting.NotifyThreshold.Comments.Desc>
-  <HaulersDream.Setting.NotifyThreshold.Fixed>Fixes</HaulersDream.Setting.NotifyThreshold.Fixed>
-  <HaulersDream.Setting.NotifyThreshold.Fixed.Desc>Only when one of your reports is fixed, with a heads-up if a newer version is available.</HaulersDream.Setting.NotifyThreshold.Fixed.Desc>
-  <HaulersDream.Setting.NotifyThreshold.Never>Never</HaulersDream.Setting.NotifyThreshold.Never>
-  <HaulersDream.Setting.NotifyThreshold.Never.Desc>Turn the main-menu notifications off entirely.</HaulersDream.Setting.NotifyThreshold.Never.Desc>
-
   <!-- Feature hub: group subheaders -->
   <HaulersDream.FeatGroup.Core>Core</HaulersDream.FeatGroup.Core>
   <HaulersDream.FeatGroup.Loading>Loading &amp; carriers</HaulersDream.FeatGroup.Loading>
@@ -889,7 +799,6 @@
   <HaulersDream.PlanRoute.SelNearest.H>Prefer the targets nearest to the one you clicked.</HaulersDream.PlanRoute.SelNearest.H>
   <HaulersDream.PlanRoute.DistStraight.H>Measure distance as a straight line — fast.</HaulersDream.PlanRoute.DistStraight.H>
   <HaulersDream.PlanRoute.DistWalking.H>Measure distance along the real walking path — slower, more accurate.</HaulersDream.PlanRoute.DistWalking.H>
-
 
   <!-- Per-page top descriptors -->
   <HaulersDream.Cat.Hauling.Intro>How colonists pick things up — how much they carry, when they overload, and what they sweep up.</HaulersDream.Cat.Hauling.Intro>

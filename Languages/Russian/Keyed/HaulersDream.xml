@@ -469,71 +469,6 @@
 <HaulersDream.Migration.Step3>3.  После перезапуска игры загрузите сохранение снова, затем сохраните его ещё раз — удалённые моды теперь полностью устранены.</HaulersDream.Migration.Step3>
 <HaulersDream.Migration.Step4>4.  Убедитесь, что Hauler's Dream включён, демобилизуйте колонистов и продолжайте.</HaulersDream.Migration.Step4>
 <HaulersDream.Advanced.DevHint>Диагностика для разработчиков появляется здесь, когда включён режим разработчика.</HaulersDream.Advanced.DevHint>
-<HaulersDream.Report.NavLabel>Сообщить о проблеме</HaulersDream.Report.NavLabel>
-<HaulersDream.Report.NavLabel.Help>Отправьте разработчику отчёт об ошибке, пожелание новой функции или запрос на совместимость с модом. К отчёту прилагаются ваш список активных модов и версия игры, чтобы помочь в диагностике проблемы.</HaulersDream.Report.NavLabel.Help>
-<HaulersDream.Report.DialogTitle>Сообщить о проблеме</HaulersDream.Report.DialogTitle>
-<HaulersDream.Report.DialogIntro>Какого рода это отчёт и что произошло? Он отправится напрямую разработчику.</HaulersDream.Report.DialogIntro>
-<HaulersDream.Report.TypeLabel>Тип</HaulersDream.Report.TypeLabel>
-<HaulersDream.Report.Type.Bug>Ошибка</HaulersDream.Report.Type.Bug>
-<HaulersDream.Report.Type.Feature>Пожелание функции</HaulersDream.Report.Type.Feature>
-<HaulersDream.Report.Type.Compatibility>Совместимость с модами</HaulersDream.Report.Type.Compatibility>
-<HaulersDream.Report.Type.Other>Что-то другое</HaulersDream.Report.Type.Other>
-<HaulersDream.Report.DescribeLabel>Опишите её (что произошло, как воспроизвести и что вы ожидали):</HaulersDream.Report.DescribeLabel>
-<HaulersDream.Report.Placeholder.Bug>Что произошло: [что пошло не так]\nЧто вы ожидали вместо этого: [что должно было произойти]\nКогда или как это происходит: [какие колонисты, работы, склады или другие моды были задействованы]</HaulersDream.Report.Placeholder.Bug>
-<HaulersDream.Report.Placeholder.Feature>Что бы вы хотели: [изменение или новая опция]\nЧем это поможет: [какую проблему решает или когда это важно]</HaulersDream.Report.Placeholder.Feature>
-<HaulersDream.Report.Placeholder.Compatibility>Какой мод конфликтует с Hauler's Dream: [название другого мода]\nЧто идёт не так при обоих включённых: [что вы видите]\nЧто вы ожидали вместо этого: [как это должно работать]</HaulersDream.Report.Placeholder.Compatibility>
-<HaulersDream.Report.Placeholder.Other>Что бы вы хотели нам сообщить? [напишите что угодно, что поможет нам понять и принять меры]</HaulersDream.Report.Placeholder.Other>
-<HaulersDream.Report.IncludeLog>Также приложить полный журнал игры (Player.log)</HaulersDream.Report.IncludeLog>
-<HaulersDream.Report.IncludeLog.Help>Собственный журнал Hauler's Dream прилагается всегда. Отметьте, чтобы также приложить конец вашего полного Player.log; он больше и может содержать сообщения других модов, но это самое полезное вложение для диагностики ошибки.</HaulersDream.Report.IncludeLog.Help>
-<HaulersDream.Report.AutoMeta>Ваш список активных модов, версия игры, ОС и собственный журнал Hauler's Dream добавляются автоматически.</HaulersDream.Report.AutoMeta>
-<HaulersDream.Report.Submit>Отправить отчёт</HaulersDream.Report.Submit>
-<HaulersDream.Report.Retry>Повторить</HaulersDream.Report.Retry>
-<HaulersDream.Report.Sending>Отправка…</HaulersDream.Report.Sending>
-<HaulersDream.Report.SentBody>Спасибо! Ваш отчёт отправлен.\n\nЕсли это ошибка, приложенный журнал поможет её отследить.</HaulersDream.Report.SentBody>
-<HaulersDream.Report.RateLimited>Вы отправляете отчёты слишком часто. Подождите минуту и попробуйте снова.</HaulersDream.Report.RateLimited>
-<HaulersDream.Report.NetworkError>Не удалось связаться с сервером отчётов: {0}\nПроверьте подключение к интернету, а также брандмауэр или антивирус, которые могут блокировать RimWorld, и попробуйте снова.</HaulersDream.Report.NetworkError>
-<HaulersDream.Report.ServerError>Сервер отчётов вернул ошибку (HTTP {0}). Пожалуйста, попробуйте позже.</HaulersDream.Report.ServerError>
-  <!-- My reports: the list/detail view that opens from the nav button -->
-  <HaulersDream.Report.MyReports.Title>Ваши отчёты</HaulersDream.Report.MyReports.Title>
-  <HaulersDream.Report.MyReports.Loading>Загрузка ваших отчётов…</HaulersDream.Report.MyReports.Loading>
-  <HaulersDream.Report.MyReports.Empty>Вы ещё не отправили ни одного отчёта.</HaulersDream.Report.MyReports.Empty>
-  <HaulersDream.Report.MyReports.CreateNew>Создать новый отчёт</HaulersDream.Report.MyReports.CreateNew>
-  <HaulersDream.Report.MyReports.Refresh>Обновить</HaulersDream.Report.MyReports.Refresh>
-  <HaulersDream.Report.MyReports.LoadError>Не удалось загрузить ваши отчёты (HTTP {0}).</HaulersDream.Report.MyReports.LoadError>
-  <HaulersDream.Report.MyReports.NetworkError>Не удалось связаться с сервером отчётов: {0}</HaulersDream.Report.MyReports.NetworkError>
-  <HaulersDream.Report.Status.Open>Открыт</HaulersDream.Report.Status.Open>
-  <HaulersDream.Report.Status.Solved>Решён</HaulersDream.Report.Status.Solved>
-  <HaulersDream.Report.Status.Closed>Закрыт</HaulersDream.Report.Status.Closed>
-  <HaulersDream.Report.Status.Submitted>Отправлен</HaulersDream.Report.Status.Submitted>
-  <HaulersDream.Report.Detail.Status>Статус: {0}</HaulersDream.Report.Detail.Status>
-  <HaulersDream.Report.Detail.Loading>Загрузка…</HaulersDream.Report.Detail.Loading>
-  <HaulersDream.Report.Detail.Back>Назад</HaulersDream.Report.Detail.Back>
-  <HaulersDream.Report.Detail.CommentsHeader>Ответы ({0})</HaulersDream.Report.Detail.CommentsHeader>
-  <HaulersDream.Report.Detail.NoComments>Ответов пока нет. Ответы разработчика появятся здесь.</HaulersDream.Report.Detail.NoComments>
-  <HaulersDream.Report.Detail.Unavailable>Сейчас не удалось загрузить ответы. Пожалуйста, попробуйте позже.</HaulersDream.Report.Detail.Unavailable>
-  <HaulersDream.Report.Detail.OpenOnGitHub>Открыть на GitHub</HaulersDream.Report.Detail.OpenOnGitHub>
-  <HaulersDream.Report.Detail.Send>Отправить</HaulersDream.Report.Detail.Send>
-  <HaulersDream.Report.Detail.Sending>Отправка…</HaulersDream.Report.Detail.Sending>
-  <HaulersDream.Report.Detail.CommentPosted>Комментарий отправлен.</HaulersDream.Report.Detail.CommentPosted>
-  <HaulersDream.Report.Detail.CommentFailed>Не удалось отправить (HTTP {0}).</HaulersDream.Report.Detail.CommentFailed>
-  <HaulersDream.Report.Detail.CommentEmpty>Сначала напишите комментарий.</HaulersDream.Report.Detail.CommentEmpty>
-  <HaulersDream.Report.Detail.NoIssue>Комментирование станет доступно, как только этот отчёт будет принят в трекере.</HaulersDream.Report.Detail.NoIssue>
-  <HaulersDream.Report.Role.You>Вы</HaulersDream.Report.Role.You>
-  <HaulersDream.Report.Role.Developer>Разработчик</HaulersDream.Report.Role.Developer>
-<HaulersDream.Report.AddScreenshots>Добавить скриншоты…</HaulersDream.Report.AddScreenshots>
-<HaulersDream.Report.ScreenshotsSelected>выбрано: {0}</HaulersDream.Report.ScreenshotsSelected>
-<HaulersDream.Report.ClearScreenshots>Очистить</HaulersDream.Report.ClearScreenshots>
-<HaulersDream.Report.Uploading>Загрузка скриншота {0}/{1}…</HaulersDream.Report.Uploading>
-<HaulersDream.Report.SentPartial>Некоторые скриншоты не удалось загрузить ({0}).</HaulersDream.Report.SentPartial>
-<HaulersDream.Report.PickTitle>Добавить скриншоты</HaulersDream.Report.PickTitle>
-<HaulersDream.Report.PickSubtitle>выбрано {0} из {1}</HaulersDream.Report.PickSubtitle>
-<HaulersDream.Report.PickEmpty>Скриншоты пока не найдены. Сделайте снимок в игре клавишей скриншота RimWorld (F10, если вы её не переназначали) или через оверлей Steam, затем нажмите «Обновить». Вы также можете положить свои изображения PNG или JPG в папку скриншотов.</HaulersDream.Report.PickEmpty>
-<HaulersDream.Report.PickOpenFolder>Открыть папку скриншотов</HaulersDream.Report.PickOpenFolder>
-<HaulersDream.Report.PickOpenFolder.Help>Открывает собственную папку скриншотов RimWorld в файловом менеджере:\n{0}\n\nИзображения PNG и JPG, положенные туда, появятся в этом списке после нажатия «Обновить» — в том числе созданные вне игры.</HaulersDream.Report.PickOpenFolder.Help>
-<HaulersDream.Report.PickRefresh>Обновить</HaulersDream.Report.PickRefresh>
-<HaulersDream.Report.PickOpenFolderFailed>Не удалось открыть папку скриншотов. Вы можете перейти к ней сами:\n{0}</HaulersDream.Report.PickOpenFolderFailed>
-<HaulersDream.Report.PickConfirm>Добавить ({0})</HaulersDream.Report.PickConfirm>
-<HaulersDream.Report.PickMax>Можно приложить не более {0} скриншотов.</HaulersDream.Report.PickMax>
 <HaulersDream.FeatGroup.Core>Основное</HaulersDream.FeatGroup.Core>
 <HaulersDream.FeatGroup.Loading>Загрузка и носители</HaulersDream.FeatGroup.Loading>
 <HaulersDream.FeatGroup.BuildCraft>Строительство и изготовление</HaulersDream.FeatGroup.BuildCraft>
@@ -773,27 +708,6 @@
   <HaulersDream.ItemUnload.SetCategoryTip>Применить одно правило сразу ко всем предметам этой категории, вместо того чтобы задавать их по одному. Удобно для больших групп, вроде боеприпасов.</HaulersDream.ItemUnload.SetCategoryTip>
   <HaulersDream.Setting.Yield.Fishing>Рыбалка (улов)</HaulersDream.Setting.Yield.Fishing>
   <HaulersDream.Setting.Yield.FishingHelp>Рыба и другой улов, вытащенный из места рыбалки. Требует дополнения Odyssey; без него строка скрыта.</HaulersDream.Setting.Yield.FishingHelp>
-  <!-- Main-menu report notifications -->
-  <HaulersDream.Report.Notify.Source>Hauler's Dream</HaulersDream.Report.Notify.Source>
-  <HaulersDream.Report.Notify.Word.Open>Открыт</HaulersDream.Report.Notify.Word.Open>
-  <HaulersDream.Report.Notify.Word.Comment>Новый комментарий</HaulersDream.Report.Notify.Word.Comment>
-  <HaulersDream.Report.Notify.Word.Resolved>Решён</HaulersDream.Report.Notify.Word.Resolved>
-  <HaulersDream.Report.Notify.Word.Closed>Закрыт</HaulersDream.Report.Notify.Word.Closed>
-  <HaulersDream.Report.Notify.OutOfDate>Доступно обновление (у вас {0})</HaulersDream.Report.Notify.OutOfDate>
-  <HaulersDream.Report.Notify.MoreCount>и ещё {0}</HaulersDream.Report.Notify.MoreCount>
-
-  <HaulersDream.Head.Notifications>Уведомления в главном меню</HaulersDream.Head.Notifications>
-  <HaulersDream.Setting.Notify.Intro>Показывает в углу главного меню новости о ваших отправленных отчётах: когда отчёт открыт, когда разработчик отвечает, когда одна из ваших проблем исправлена и когда исправление доступно в обновлении. Нажмите на карточку, чтобы прочитать или ответить в игре; нажмите x, чтобы закрыть её.</HaulersDream.Setting.Notify.Intro>
-  <HaulersDream.Setting.NotifyThreshold.Lab>Показывать уведомления для</HaulersDream.Setting.NotifyThreshold.Lab>
-  <HaulersDream.Setting.NotifyThreshold.Help>Сколько отображается в главном меню. Чем правее, тем меньше вы видите. Для отчёта, который вы не отправляли, ничего не показывается.</HaulersDream.Setting.NotifyThreshold.Help>
-  <HaulersDream.Setting.NotifyThreshold.All>Любое событие</HaulersDream.Setting.NotifyThreshold.All>
-  <HaulersDream.Setting.NotifyThreshold.All.Desc>Когда отчёт открывается, получает ответ, меняет статус или исправляется.</HaulersDream.Setting.NotifyThreshold.All.Desc>
-  <HaulersDream.Setting.NotifyThreshold.Comments>Ответы</HaulersDream.Setting.NotifyThreshold.Comments>
-  <HaulersDream.Setting.NotifyThreshold.Comments.Desc>Новые ответы и исправления, но не карточки открытия или мелких изменений статуса.</HaulersDream.Setting.NotifyThreshold.Comments.Desc>
-  <HaulersDream.Setting.NotifyThreshold.Fixed>Исправления</HaulersDream.Setting.NotifyThreshold.Fixed>
-  <HaulersDream.Setting.NotifyThreshold.Fixed.Desc>Только когда один из ваших отчётов исправлен, с уведомлением, если доступна более новая версия.</HaulersDream.Setting.NotifyThreshold.Fixed.Desc>
-  <HaulersDream.Setting.NotifyThreshold.Never>Никогда</HaulersDream.Setting.NotifyThreshold.Never>
-  <HaulersDream.Setting.NotifyThreshold.Never.Desc>Полностью отключить уведомления в главном меню.</HaulersDream.Setting.NotifyThreshold.Never.Desc>
 
   <!-- PR #91: multi-target planner + remember-plan toggle + remove-floor route -->
   <HaulersDream.PlanRoute.OptionRemembered>Запланировать приоритетное {0} (запомнено)</HaulersDream.PlanRoute.OptionRemembered>

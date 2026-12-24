@@ -110,7 +110,7 @@ namespace HaulersDream
         /// protection-critical vanilla seam (a) still EXISTS on this RimWorld build and (b) actually carries an
         /// HD guard patch, and logs a LOUD error (not the quiet Warn the resilient apply path uses for ordinary
         /// optional features) the moment one doesn't — so a future RimWorld rename or a regressed patch shows up
-        /// in the player's log and the in-game HD report instead of as silently dropped crops. This never throws
+        /// in the player's log instead of as silently dropped crops. This never throws
         /// and never disables anything; it only makes a silent breakage loud.
         /// </summary>
         private static void VerifyDropProtection(Harmony harmony)
@@ -526,7 +526,7 @@ namespace HaulersDream
         public const string Tag = "[Hauler's Dream] ";
 
         // Every channel — including verbose DBG, which a normal player never sees in the console — is written to an
-        // always-on, disk-backed trail (HDDebugLog) so an in-game issue report carries Hauler's Dream's own recent
+        // always-on, disk-backed trail (HDDebugLog) so a log a player shares carries Hauler's Dream's own recent
         // history WITHOUT the player having to turn verbose logging on first. Disk-backed (size-capped + rotated)
         // rather than RAM so a long session can't grow an unbounded in-memory buffer. Thread-safe: HDDebugLog's
         // queue is lock-free, so the off-main-thread universal exception finalizer (which logs via ErrOnce) is safe.
@@ -536,9 +536,6 @@ namespace HaulersDream
         {
             HDDebugLog.Enqueue(System.DateTime.Now.ToString("MM-dd HH:mm:ss") + " " + level + " " + message);
         }
-
-        /// <summary>The captured HD trail (newest lines) for the in-game issue reporter. Null when empty.</summary>
-        public static string GetReportLog() => HDDebugLog.GetReportTail(HDDebugLog.ReportTailBytes);
 
         /// <summary>Verbose debug line — ALWAYS written to the disk trail (so it appears in a report without the
         /// player enabling verbose logging); printed to the console only with Dev Mode AND the verbose-logging

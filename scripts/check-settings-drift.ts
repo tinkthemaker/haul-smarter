@@ -307,14 +307,13 @@ async function main() {
 	let checkedCollection = 0
 
 	// Profile-management metadata ([ProfileMeta]) is persisted but is NOT a tunable setting: the saved-profile
-	// list, active-profile name, reporter identity, and per-install notification cursor are user/plumbing data
+	// list and active-profile name are user data
 	// that ResetToDefaults must NEVER wipe, so they're exempt from the field==Scribe==Reset triple. The exemption
 	// is driven by the [ProfileMeta] attribute on the field (so a new such field auto-exempts); a small explicit
 	// set covers any meta field that predates / lacks the attribute.
 	const META_FIELDS = new Set([
 		'savedProfiles',
 		'activeProfileName',
-		'reporterId',
 		'settingsSchemaVersion',
 		...fields.filter((f) => f.profileMeta).map((f) => f.name),
 	])

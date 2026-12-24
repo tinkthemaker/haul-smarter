@@ -78,7 +78,7 @@ namespace HaulersDream
                 return; // Mod not loaded — HD's keeps are exactly what they were, no line logged (absent is normal).
             propsType = AccessTools.TypeByName("SurvivalTools.SurvivalToolProperties");
             // The detection line goes through HDLog, not raw Log.Message: HDLog also writes to HD's disk-backed trail,
-            // which is what an in-game issue report ships — so "was this shield live in that session?" stays
+            // which players can share — so "was this shield live in that session?" stays
             // answerable from the report alone (the exact question issue #233 turned on). Init runs once, so the
             // warning is a once-per-session line without a latch.
             if (propsType != null)

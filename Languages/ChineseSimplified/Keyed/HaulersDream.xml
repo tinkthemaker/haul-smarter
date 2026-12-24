@@ -469,71 +469,6 @@
 <HaulersDream.Migration.Step3>3.  游戏重启后，再次读取你的存档，然后再保存一次——被移除的模组现已彻底退出。</HaulersDream.Migration.Step3>
 <HaulersDream.Migration.Step4>4.  确保 Hauler's Dream 已启用，取消征召你的殖民者，然后继续游戏。</HaulersDream.Migration.Step4>
 <HaulersDream.Advanced.DevHint>启用开发者模式时，开发者诊断会显示在这里。</HaulersDream.Advanced.DevHint>
-<HaulersDream.Report.NavLabel>报告问题</HaulersDream.Report.NavLabel>
-<HaulersDream.Report.NavLabel.Help>向开发者发送漏洞报告、功能请求或模组兼容性请求。会附带你已启用的模组列表和游戏版本，以帮助诊断问题。</HaulersDream.Report.NavLabel.Help>
-<HaulersDream.Report.DialogTitle>报告问题</HaulersDream.Report.DialogTitle>
-<HaulersDream.Report.DialogIntro>这是哪一类报告，发生了什么？此内容会直接发送给开发者。</HaulersDream.Report.DialogIntro>
-<HaulersDream.Report.TypeLabel>类型</HaulersDream.Report.TypeLabel>
-<HaulersDream.Report.Type.Bug>漏洞</HaulersDream.Report.Type.Bug>
-<HaulersDream.Report.Type.Feature>功能请求</HaulersDream.Report.Type.Feature>
-<HaulersDream.Report.Type.Compatibility>模组兼容性</HaulersDream.Report.Type.Compatibility>
-<HaulersDream.Report.Type.Other>其他</HaulersDream.Report.Type.Other>
-<HaulersDream.Report.DescribeLabel>请描述（发生了什么、重现步骤，以及你预期的结果）：</HaulersDream.Report.DescribeLabel>
-<HaulersDream.Report.Placeholder.Bug>发生了什么：[哪里出了问题]\n你原本预期的结果：[本应发生什么]\n何时或如何发生：[涉及哪些殖民者、工作、存储区或其他模组]</HaulersDream.Report.Placeholder.Bug>
-<HaulersDream.Report.Placeholder.Feature>你希望有什么：[想要的改动或新选项]\n它有什么帮助：[能解决的问题，或什么时候有用]</HaulersDream.Report.Placeholder.Feature>
-<HaulersDream.Report.Placeholder.Compatibility>哪个模组与 Hauler's Dream 冲突：[另一个模组的名称]\n两者同时启用时出了什么问题：[你看到发生了什么]\n你原本预期的结果：[它本应如何表现]</HaulersDream.Report.Placeholder.Compatibility>
-<HaulersDream.Report.Placeholder.Other>你想告诉我们什么？[任何有助于我们理解并处理的信息]</HaulersDream.Report.Placeholder.Other>
-<HaulersDream.Report.IncludeLog>同时附带完整的游戏日志（Player.log）</HaulersDream.Report.IncludeLog>
-<HaulersDream.Report.IncludeLog.Help>Hauler's Dream 自己的日志始终会被附带。勾选此项可同时附带你完整 Player.log 的末尾部分；它体积更大，可能包含其他模组的信息，但它是诊断漏洞时最有用的附件。</HaulersDream.Report.IncludeLog.Help>
-<HaulersDream.Report.AutoMeta>你已启用的模组列表、游戏版本、操作系统，以及 Hauler's Dream 自己的日志都会自动附带。</HaulersDream.Report.AutoMeta>
-<HaulersDream.Report.Submit>发送报告</HaulersDream.Report.Submit>
-<HaulersDream.Report.Retry>重试</HaulersDream.Report.Retry>
-<HaulersDream.Report.Sending>正在发送…</HaulersDream.Report.Sending>
-<HaulersDream.Report.SentBody>谢谢！你的报告已发送。\n\n如果这是个漏洞，所附的日志将有助于追查它。</HaulersDream.Report.SentBody>
-<HaulersDream.Report.RateLimited>你发送报告太频繁了。请等待一分钟后再试。</HaulersDream.Report.RateLimited>
-<HaulersDream.Report.NetworkError>无法连接到报告服务器：{0}\n请检查你的网络连接，以及可能拦截 RimWorld 的防火墙或杀毒软件，然后再试一次。</HaulersDream.Report.NetworkError>
-<HaulersDream.Report.ServerError>报告服务器返回了一个错误（HTTP {0}）。请稍后再试。</HaulersDream.Report.ServerError>
-  <!-- My reports: the list/detail view that opens from the nav button -->
-  <HaulersDream.Report.MyReports.Title>你的报告</HaulersDream.Report.MyReports.Title>
-  <HaulersDream.Report.MyReports.Loading>正在加载你的报告…</HaulersDream.Report.MyReports.Loading>
-  <HaulersDream.Report.MyReports.Empty>你还没有发送过任何报告。</HaulersDream.Report.MyReports.Empty>
-  <HaulersDream.Report.MyReports.CreateNew>创建新报告</HaulersDream.Report.MyReports.CreateNew>
-  <HaulersDream.Report.MyReports.Refresh>刷新</HaulersDream.Report.MyReports.Refresh>
-  <HaulersDream.Report.MyReports.LoadError>无法加载你的报告（HTTP {0}）。</HaulersDream.Report.MyReports.LoadError>
-  <HaulersDream.Report.MyReports.NetworkError>无法连接到报告服务器：{0}</HaulersDream.Report.MyReports.NetworkError>
-  <HaulersDream.Report.Status.Open>待处理</HaulersDream.Report.Status.Open>
-  <HaulersDream.Report.Status.Solved>已解决</HaulersDream.Report.Status.Solved>
-  <HaulersDream.Report.Status.Closed>已关闭</HaulersDream.Report.Status.Closed>
-  <HaulersDream.Report.Status.Submitted>已提交</HaulersDream.Report.Status.Submitted>
-  <HaulersDream.Report.Detail.Status>状态：{0}</HaulersDream.Report.Detail.Status>
-  <HaulersDream.Report.Detail.Loading>正在加载…</HaulersDream.Report.Detail.Loading>
-  <HaulersDream.Report.Detail.Back>返回</HaulersDream.Report.Detail.Back>
-  <HaulersDream.Report.Detail.CommentsHeader>回复（{0}）</HaulersDream.Report.Detail.CommentsHeader>
-  <HaulersDream.Report.Detail.NoComments>暂无回复。开发者的回应会显示在这里。</HaulersDream.Report.Detail.NoComments>
-  <HaulersDream.Report.Detail.Unavailable>暂时无法加载回复，请稍后再试。</HaulersDream.Report.Detail.Unavailable>
-  <HaulersDream.Report.Detail.OpenOnGitHub>在 GitHub 上查看</HaulersDream.Report.Detail.OpenOnGitHub>
-  <HaulersDream.Report.Detail.Send>发送</HaulersDream.Report.Detail.Send>
-  <HaulersDream.Report.Detail.Sending>正在发送…</HaulersDream.Report.Detail.Sending>
-  <HaulersDream.Report.Detail.CommentPosted>回复已发送。</HaulersDream.Report.Detail.CommentPosted>
-  <HaulersDream.Report.Detail.CommentFailed>发送失败（HTTP {0}）。</HaulersDream.Report.Detail.CommentFailed>
-  <HaulersDream.Report.Detail.CommentEmpty>请先写一条回复。</HaulersDream.Report.Detail.CommentEmpty>
-  <HaulersDream.Report.Detail.NoIssue>此报告被加入跟踪列表后即可回复。</HaulersDream.Report.Detail.NoIssue>
-  <HaulersDream.Report.Role.You>你</HaulersDream.Report.Role.You>
-  <HaulersDream.Report.Role.Developer>开发者</HaulersDream.Report.Role.Developer>
-<HaulersDream.Report.AddScreenshots>添加截图…</HaulersDream.Report.AddScreenshots>
-<HaulersDream.Report.ScreenshotsSelected>已选择 {0} 张</HaulersDream.Report.ScreenshotsSelected>
-<HaulersDream.Report.ClearScreenshots>清除</HaulersDream.Report.ClearScreenshots>
-<HaulersDream.Report.Uploading>正在上传截图 {0}/{1}…</HaulersDream.Report.Uploading>
-<HaulersDream.Report.SentPartial>有些截图未能上传（{0}）。</HaulersDream.Report.SentPartial>
-<HaulersDream.Report.PickTitle>添加截图</HaulersDream.Report.PickTitle>
-<HaulersDream.Report.PickSubtitle>已选择 {0} / {1} 张</HaulersDream.Report.PickSubtitle>
-<HaulersDream.Report.PickEmpty>尚未找到截图。在游戏中用 RimWorld 的截图按键（默认 F10，除非你已重新绑定）或 Steam 覆盖层截一张，然后点击“刷新”。你也可以把自己的 PNG 或 JPG 图片放进截图文件夹。</HaulersDream.Report.PickEmpty>
-<HaulersDream.Report.PickOpenFolder>打开截图文件夹</HaulersDream.Report.PickOpenFolder>
-<HaulersDream.Report.PickOpenFolder.Help>在文件管理器中打开 RimWorld 自己的截图文件夹：\n{0}\n\n放进该文件夹的 PNG 和 JPG 图片，点击“刷新”后就会出现在此列表中——包括在游戏之外制作的图片。</HaulersDream.Report.PickOpenFolder.Help>
-<HaulersDream.Report.PickRefresh>刷新</HaulersDream.Report.PickRefresh>
-<HaulersDream.Report.PickOpenFolderFailed>无法打开截图文件夹。你可以自行前往：\n{0}</HaulersDream.Report.PickOpenFolderFailed>
-<HaulersDream.Report.PickConfirm>添加（{0}）</HaulersDream.Report.PickConfirm>
-<HaulersDream.Report.PickMax>你最多可附带 {0} 张截图。</HaulersDream.Report.PickMax>
 <HaulersDream.FeatGroup.Core>核心</HaulersDream.FeatGroup.Core>
 <HaulersDream.FeatGroup.Loading>装载与运载者</HaulersDream.FeatGroup.Loading>
 <HaulersDream.FeatGroup.BuildCraft>建造与制作</HaulersDream.FeatGroup.BuildCraft>
@@ -773,27 +708,6 @@
   <HaulersDream.ItemUnload.SetCategoryTip>一次性把同一条规则应用到此类别中的每个物品，而不必逐个设置。对弹药之类的大类很方便。</HaulersDream.ItemUnload.SetCategoryTip>
   <HaulersDream.Setting.Yield.Fishing>捕鱼（渔获）</HaulersDream.Setting.Yield.Fishing>
   <HaulersDream.Setting.Yield.FishingHelp>从钓鱼点捕获的鱼和其他渔获。需要 Odyssey 扩展；没有它则此行隐藏。</HaulersDream.Setting.Yield.FishingHelp>
-  <!-- Main-menu report notifications -->
-  <HaulersDream.Report.Notify.Source>Hauler's Dream</HaulersDream.Report.Notify.Source>
-  <HaulersDream.Report.Notify.Word.Open>待处理</HaulersDream.Report.Notify.Word.Open>
-  <HaulersDream.Report.Notify.Word.Comment>新评论</HaulersDream.Report.Notify.Word.Comment>
-  <HaulersDream.Report.Notify.Word.Resolved>已解决</HaulersDream.Report.Notify.Word.Resolved>
-  <HaulersDream.Report.Notify.Word.Closed>已关闭</HaulersDream.Report.Notify.Word.Closed>
-  <HaulersDream.Report.Notify.OutOfDate>有可用更新（你当前为 {0}）</HaulersDream.Report.Notify.OutOfDate>
-  <HaulersDream.Report.Notify.MoreCount>还有 {0} 条</HaulersDream.Report.Notify.MoreCount>
-
-  <HaulersDream.Head.Notifications>主菜单通知</HaulersDream.Head.Notifications>
-  <HaulersDream.Setting.Notify.Intro>在主菜单角落显示你提交的报告的最新动态：报告被打开时、开发者回复时、你的某个问题被修复时，以及该修复在更新中可用时。点击卡片可在游戏内阅读或回复；点击 x 可将其关闭。</HaulersDream.Setting.Notify.Intro>
-  <HaulersDream.Setting.NotifyThreshold.Lab>显示以下通知</HaulersDream.Setting.NotifyThreshold.Lab>
-  <HaulersDream.Setting.NotifyThreshold.Help>主菜单上显示的数量。越往右显示越少。对于不是你提交的报告，永远不会显示任何内容。</HaulersDream.Setting.NotifyThreshold.Help>
-  <HaulersDream.Setting.NotifyThreshold.All>任何事件</HaulersDream.Setting.NotifyThreshold.All>
-  <HaulersDream.Setting.NotifyThreshold.All.Desc>当报告被打开、收到回复、状态变更或被修复时。</HaulersDream.Setting.NotifyThreshold.All.Desc>
-  <HaulersDream.Setting.NotifyThreshold.Comments>回复</HaulersDream.Setting.NotifyThreshold.Comments>
-  <HaulersDream.Setting.NotifyThreshold.Comments.Desc>新的回复和修复，但不包括打开或轻微状态变更的卡片。</HaulersDream.Setting.NotifyThreshold.Comments.Desc>
-  <HaulersDream.Setting.NotifyThreshold.Fixed>修复</HaulersDream.Setting.NotifyThreshold.Fixed>
-  <HaulersDream.Setting.NotifyThreshold.Fixed.Desc>仅当你的某个报告被修复时，如有更新版本会有提示。</HaulersDream.Setting.NotifyThreshold.Fixed.Desc>
-  <HaulersDream.Setting.NotifyThreshold.Never>从不</HaulersDream.Setting.NotifyThreshold.Never>
-  <HaulersDream.Setting.NotifyThreshold.Never.Desc>完全关闭主菜单通知。</HaulersDream.Setting.NotifyThreshold.Never.Desc>
 
   <!-- PR #91: multi-target planner + remember-plan toggle + remove-floor route -->
   <HaulersDream.PlanRoute.OptionRemembered>规划优先{0}（已记住）</HaulersDream.PlanRoute.OptionRemembered>

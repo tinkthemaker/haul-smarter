@@ -599,96 +599,6 @@
   <HaulersDream.Migration.Step4>4. 確認已啟用 Hauler's Dream，取消徵召您的殖民者，即可繼續遊戲。</HaulersDream.Migration.Step4>
   <HaulersDream.Advanced.DevHint>當開啟開發者模式時，開發者診斷資訊會顯示於此。</HaulersDream.Advanced.DevHint>
 
-  <!-- Report issue: bottom nav action + the report dialog -->
-  <HaulersDream.Report.NavLabel>回報問題</HaulersDream.Report.NavLabel>
-  <HaulersDream.Report.NavLabel.Help>向開發者傳送錯誤回報、新功能建議或模組相容性需求。您的啟用模組清單與遊戲版本將一併包含以協助診斷問題。</HaulersDream.Report.NavLabel.Help>
-  <HaulersDream.Report.DialogTitle>回報問題</HaulersDream.Report.DialogTitle>
-  <HaulersDream.Report.DialogIntro>這是哪種類型的回報？發生了什麼事？此內容將直接傳送給開發者。</HaulersDream.Report.DialogIntro>
-  <HaulersDream.Report.TypeLabel>類型</HaulersDream.Report.TypeLabel>
-  <HaulersDream.Report.Type.Bug>錯誤 (Bug)</HaulersDream.Report.Type.Bug>
-  <HaulersDream.Report.Type.Feature>功能建議</HaulersDream.Report.Type.Feature>
-  <HaulersDream.Report.Type.Compatibility>模組相容性</HaulersDream.Report.Type.Compatibility>
-  <HaulersDream.Report.Type.Other>其他事項</HaulersDream.Report.Type.Other>
-  <HaulersDream.Report.DescribeLabel>請描述問題（發生了什麼事、重現步驟以及您的預期行為）：</HaulersDream.Report.DescribeLabel>
-  <!-- Ghost text shown in the empty description box; guides what to write per report type. Swaps with the selected type and disappears once the player types. Use \n for line breaks; keep the bracketed [hints] as fill-in prompts. -->
-  <HaulersDream.Report.Placeholder.Bug>發生的狀況：[哪裡出了問題]\n您的預期行為：[原本應該發生什麼事]\n發生的時機或方式：[涉及哪些殖民者、工作、儲存區或其他模組]</HaulersDream.Report.Placeholder.Bug>
-  <HaulersDream.Report.Placeholder.Feature>您的需求：[建議的變更或新選項]\n為何有所幫助：[能解決什麼問題，或在何種情況下重要]</HaulersDream.Report.Placeholder.Feature>
-  <HaulersDream.Report.Placeholder.Compatibility>與 Hauler's Dream 衝突的模組：[另一個模組的名稱]\n同時開啟時出了什麼問題：[您看到的狀況]\n您的預期行為：[應該如何運作]</HaulersDream.Report.Placeholder.Compatibility>
-  <HaulersDream.Report.Placeholder.Other>想告訴我們什麼？[分享任何有助於我們理解並採取行動的資訊]</HaulersDream.Report.Placeholder.Other>
-  <HaulersDream.Report.IncludeLog>同時附上完整的遊戲日誌 (Player.log)</HaulersDream.Report.IncludeLog>
-  <HaulersDream.Report.IncludeLog.Help>Hauler's Dream 自身的日誌永遠會被包含。勾選此項可額外附上完整 Player.log 的末尾內容；雖然檔案較大且可能包含其他模組的訊息，但這是診斷錯誤最有用的附件。</HaulersDream.Report.IncludeLog.Help>
-  <HaulersDream.Report.AutoMeta>您的啟用模組、遊戲版本、作業系統以及 Hauler's Dream 自身的日誌會自動包含在內。</HaulersDream.Report.AutoMeta>
-  <HaulersDream.Report.AddScreenshots>新增截圖…</HaulersDream.Report.AddScreenshots>
-  <HaulersDream.Report.ScreenshotsSelected>已選取 {0} 張</HaulersDream.Report.ScreenshotsSelected>
-  <HaulersDream.Report.ClearScreenshots>清除</HaulersDream.Report.ClearScreenshots>
-  <HaulersDream.Report.Uploading>正在上傳截圖 {0}/{1}…</HaulersDream.Report.Uploading>
-  <HaulersDream.Report.SentPartial>部分截圖無法上傳 ({0})。</HaulersDream.Report.SentPartial>
-  <HaulersDream.Report.PickTitle>新增截圖</HaulersDream.Report.PickTitle>
-  <HaulersDream.Report.PickSubtitle>已選取 {0} / {1} 張</HaulersDream.Report.PickSubtitle>
-  <HaulersDream.Report.PickEmpty>尚未找到截圖。請在遊戲中使用 RimWorld 的截圖按鍵（預設為 F10，除非您已重新設定）或 Steam 覆蓋介面擷取一張，然後按下「重新整理」。您也可以將自己的 PNG 或 JPG 圖片放入截圖資料夾。</HaulersDream.Report.PickEmpty>
-  <HaulersDream.Report.PickOpenFolder>開啟截圖資料夾</HaulersDream.Report.PickOpenFolder>
-  <HaulersDream.Report.PickOpenFolder.Help>在檔案總管中開啟 RimWorld 自身的截圖資料夾：\n{0}\n\n放入該資料夾的 PNG 與 JPG 圖片，按下「重新整理」後便會顯示於此清單中 — 包含在遊戲之外製作的圖片。</HaulersDream.Report.PickOpenFolder.Help>
-  <HaulersDream.Report.PickRefresh>重新整理</HaulersDream.Report.PickRefresh>
-  <HaulersDream.Report.PickOpenFolderFailed>無法開啟截圖資料夾。您可以自行前往：\n{0}</HaulersDream.Report.PickOpenFolderFailed>
-  <HaulersDream.Report.PickConfirm>新增 ({0})</HaulersDream.Report.PickConfirm>
-  <HaulersDream.Report.PickMax>您最多只能附加 {0} 張截圖。</HaulersDream.Report.PickMax>
-  <HaulersDream.Report.Submit>傳送回報</HaulersDream.Report.Submit>
-  <HaulersDream.Report.Retry>重試</HaulersDream.Report.Retry>
-  <HaulersDream.Report.Sending>傳送中…</HaulersDream.Report.Sending>
-  <HaulersDream.Report.SentBody>感謝您！您的回報已傳送。\n\n若這是錯誤回報，附上的日誌將有助於追蹤問題。</HaulersDream.Report.SentBody>
-  <HaulersDream.Report.RateLimited>您傳送回報的速度過快。請等待一分鐘後重試。</HaulersDream.Report.RateLimited>
-  <HaulersDream.Report.NetworkError>無法連線至回報伺服器：{0}\n請檢查您的網路連線，以及可能阻擋 RimWorld 的防火牆或防毒軟體，然後重試。</HaulersDream.Report.NetworkError>
-  <HaulersDream.Report.ServerError>回報伺服器傳回錯誤 (HTTP {0})。請稍後重試。</HaulersDream.Report.ServerError>
-  <!-- My reports: the list/detail view that opens from the nav button -->
-  <HaulersDream.Report.MyReports.Title>您的回報紀錄</HaulersDream.Report.MyReports.Title>
-  <HaulersDream.Report.MyReports.Loading>正在載入您的回報…</HaulersDream.Report.MyReports.Loading>
-  <HaulersDream.Report.MyReports.Empty>您尚未傳送過任何回報。</HaulersDream.Report.MyReports.Empty>
-  <HaulersDream.Report.MyReports.CreateNew>建立新回報</HaulersDream.Report.MyReports.CreateNew>
-  <HaulersDream.Report.MyReports.Refresh>重新整理</HaulersDream.Report.MyReports.Refresh>
-  <HaulersDream.Report.MyReports.LoadError>無法載入您的回報 (HTTP {0})。</HaulersDream.Report.MyReports.LoadError>
-  <HaulersDream.Report.MyReports.NetworkError>無法連線至回報伺服器：{0}</HaulersDream.Report.MyReports.NetworkError>
-  <HaulersDream.Report.Status.Open>處理中</HaulersDream.Report.Status.Open>
-  <HaulersDream.Report.Status.Solved>已解決</HaulersDream.Report.Status.Solved>
-  <HaulersDream.Report.Status.Closed>已關閉</HaulersDream.Report.Status.Closed>
-  <HaulersDream.Report.Status.Submitted>已送出</HaulersDream.Report.Status.Submitted>
-  <HaulersDream.Report.Detail.Status>狀態：{0}</HaulersDream.Report.Detail.Status>
-  <HaulersDream.Report.Detail.Loading>載入中…</HaulersDream.Report.Detail.Loading>
-  <HaulersDream.Report.Detail.Back>返回</HaulersDream.Report.Detail.Back>
-  <HaulersDream.Report.Detail.CommentsHeader>回覆 ({0})</HaulersDream.Report.Detail.CommentsHeader>
-  <HaulersDream.Report.Detail.NoComments>尚無回覆。開發者的回應將會顯示於此。</HaulersDream.Report.Detail.NoComments>
-  <HaulersDream.Report.Detail.Unavailable>目前無法載入回覆。請稍後重試。</HaulersDream.Report.Detail.Unavailable>
-  <HaulersDream.Report.Detail.OpenOnGitHub>在 GitHub 上檢視</HaulersDream.Report.Detail.OpenOnGitHub>
-  <HaulersDream.Report.Detail.Send>傳送</HaulersDream.Report.Detail.Send>
-  <HaulersDream.Report.Detail.Sending>傳送中…</HaulersDream.Report.Detail.Sending>
-  <HaulersDream.Report.Detail.CommentPosted>留言已傳送。</HaulersDream.Report.Detail.CommentPosted>
-  <HaulersDream.Report.Detail.CommentFailed>無法傳送 (HTTP {0})。</HaulersDream.Report.Detail.CommentFailed>
-  <HaulersDream.Report.Detail.CommentEmpty>請先輸入留言內容。</HaulersDream.Report.Detail.CommentEmpty>
-  <HaulersDream.Report.Detail.NoIssue>一旦此回報在追蹤器上被受理，即可開啟留言功能。</HaulersDream.Report.Detail.NoIssue>
-  <HaulersDream.Report.Role.You>您</HaulersDream.Report.Role.You>
-  <HaulersDream.Report.Role.Developer>開發者</HaulersDream.Report.Role.Developer>
-
-  <!-- Main-menu report notifications -->
-  <HaulersDream.Report.Notify.Source>Hauler's Dream</HaulersDream.Report.Notify.Source>
-  <HaulersDream.Report.Notify.Word.Open>已開啟</HaulersDream.Report.Notify.Word.Open>
-  <HaulersDream.Report.Notify.Word.Comment>新留言</HaulersDream.Report.Notify.Word.Comment>
-  <HaulersDream.Report.Notify.Word.Resolved>已解決</HaulersDream.Report.Notify.Word.Resolved>
-  <HaulersDream.Report.Notify.Word.Closed>已關閉</HaulersDream.Report.Notify.Word.Closed>
-  <HaulersDream.Report.Notify.OutOfDate>有可用更新（目前版本為 {0}）</HaulersDream.Report.Notify.OutOfDate>
-  <HaulersDream.Report.Notify.MoreCount>以及另外 {0} 項</HaulersDream.Report.Notify.MoreCount>
-
-  <HaulersDream.Head.Notifications>主選單通知</HaulersDream.Head.Notifications>
-  <HaulersDream.Setting.Notify.Intro>在主選單角落顯示您所提交回報的最新動態：當回報已開啟、開發者回覆時、您提出的問題已被修正時，以及該修正已於更新中提供時。點選卡片可在遊戲內閱讀或回覆；點選 x 可將其關閉。</HaulersDream.Setting.Notify.Intro>
-  <HaulersDream.Setting.NotifyThreshold.Lab>顯示通知的類型</HaulersDream.Setting.NotifyThreshold.Lab>
-  <HaulersDream.Setting.NotifyThreshold.Help>設定主選單顯示內容的數量。越偏右側，顯示的內容越少。絕不會顯示非您提交的回報通知。</HaulersDream.Setting.NotifyThreshold.Help>
-  <HaulersDream.Setting.NotifyThreshold.All>所有事件</HaulersDream.Setting.NotifyThreshold.All>
-  <HaulersDream.Setting.NotifyThreshold.All.Desc>當回報已開啟、收到回覆、狀態變更或已被修正時顯示。</HaulersDream.Setting.NotifyThreshold.All.Desc>
-  <HaulersDream.Setting.NotifyThreshold.Comments>僅限回覆</HaulersDream.Setting.NotifyThreshold.Comments>
-  <HaulersDream.Setting.NotifyThreshold.Comments.Desc>顯示新回覆與修正，但不顯示已開啟或次要的狀態變更卡片。</HaulersDream.Setting.NotifyThreshold.Comments.Desc>
-  <HaulersDream.Setting.NotifyThreshold.Fixed>僅限修正</HaulersDream.Setting.NotifyThreshold.Fixed>
-  <HaulersDream.Setting.NotifyThreshold.Fixed.Desc>僅在您的回報已被修正時顯示，若有新版本可用也會一併提示。</HaulersDream.Setting.NotifyThreshold.Fixed.Desc>
-  <HaulersDream.Setting.NotifyThreshold.Never>從不</HaulersDream.Setting.NotifyThreshold.Never>
-  <HaulersDream.Setting.NotifyThreshold.Never.Desc>完全關閉主選單通知。</HaulersDream.Setting.NotifyThreshold.Never.Desc>
-
   <!-- Feature hub: group subheaders -->
   <HaulersDream.FeatGroup.Core>核心功能</HaulersDream.FeatGroup.Core>
   <HaulersDream.FeatGroup.Loading>裝載與運輸單位</HaulersDream.FeatGroup.Loading>
@@ -879,7 +789,6 @@
   <HaulersDream.PlanRoute.SelNearest.H>優先選擇距離您點選位置最近的目標。</HaulersDream.PlanRoute.SelNearest.H>
   <HaulersDream.PlanRoute.DistStraight.H>將距離計算為直線距離 — 速度快。</HaulersDream.PlanRoute.DistStraight.H>
   <HaulersDream.PlanRoute.DistWalking.H>沿著實際步行路徑計算距離 — 速度較慢，但更為精準。</HaulersDream.PlanRoute.DistWalking.H>
-
 
 <!-- Per-page top descriptors -->
   <HaulersDream.Cat.Hauling.Intro>設定殖民者如何拾取物品 — 包括負重上限、超載時機以及順手收拾的物件。</HaulersDream.Cat.Hauling.Intro>

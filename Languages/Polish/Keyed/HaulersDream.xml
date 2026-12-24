@@ -469,71 +469,6 @@
 <HaulersDream.Migration.Step3>3.  Po restarcie gry wczytaj swój zapis ponownie, a potem zapisz go jeszcze raz — usunięte mody są teraz całkowicie poza grą.</HaulersDream.Migration.Step3>
 <HaulersDream.Migration.Step4>4.  Upewnij się, że Hauler's Dream jest włączony, usuń wcielenie kolonistów i graj dalej.</HaulersDream.Migration.Step4>
 <HaulersDream.Advanced.DevHint>Diagnostyka deweloperska pojawia się tutaj, gdy włączony jest tryb dewelopera.</HaulersDream.Advanced.DevHint>
-<HaulersDream.Report.NavLabel>Zgłoś problem</HaulersDream.Report.NavLabel>
-<HaulersDream.Report.NavLabel.Help>Wyślij deweloperowi zgłoszenie błędu, prośbę o funkcję lub prośbę o zgodność z modem. Twoja aktywna lista modów i wersja gry są dołączane, aby pomóc zdiagnozować problem.</HaulersDream.Report.NavLabel.Help>
-<HaulersDream.Report.DialogTitle>Zgłoś problem</HaulersDream.Report.DialogTitle>
-<HaulersDream.Report.DialogIntro>Jakiego rodzaju jest to zgłoszenie i co się stało? Trafia ono prosto do dewelopera.</HaulersDream.Report.DialogIntro>
-<HaulersDream.Report.TypeLabel>Rodzaj</HaulersDream.Report.TypeLabel>
-<HaulersDream.Report.Type.Bug>Błąd</HaulersDream.Report.Type.Bug>
-<HaulersDream.Report.Type.Feature>Prośba o funkcję</HaulersDream.Report.Type.Feature>
-<HaulersDream.Report.Type.Compatibility>Zgodność z modem</HaulersDream.Report.Type.Compatibility>
-<HaulersDream.Report.Type.Other>Coś innego</HaulersDream.Report.Type.Other>
-<HaulersDream.Report.DescribeLabel>Opisz to (co się stało, kroki do odtworzenia oraz czego oczekiwałeś):</HaulersDream.Report.DescribeLabel>
-<HaulersDream.Report.Placeholder.Bug>Co się stało: [co poszło nie tak]\nCzego oczekiwałeś zamiast tego: [co powinno się wydarzyć]\nKiedy lub jak to się dzieje: [którzy koloniści, jakie prace, magazyny lub inne mody były zamieszane]</HaulersDream.Report.Placeholder.Bug>
-<HaulersDream.Report.Placeholder.Feature>Co chciałbyś: [zmiana lub nowa opcja]\nDlaczego by pomogło: [problem, który rozwiązuje, lub kiedy ma znaczenie]</HaulersDream.Report.Placeholder.Feature>
-<HaulersDream.Report.Placeholder.Compatibility>Który mod koliduje z Hauler's Dream: [nazwa drugiego moda]\nCo się psuje przy obu włączonych: [co widzisz]\nCzego oczekiwałeś zamiast tego: [jak powinno działać]</HaulersDream.Report.Placeholder.Compatibility>
-<HaulersDream.Report.Placeholder.Other>Co chciałbyś nam przekazać? [napisz cokolwiek, co pomoże nam zrozumieć i zareagować]</HaulersDream.Report.Placeholder.Other>
-<HaulersDream.Report.IncludeLog>Dołącz również pełny dziennik gry (Player.log)</HaulersDream.Report.IncludeLog>
-<HaulersDream.Report.IncludeLog.Help>Własny dziennik Hauler's Dream jest dołączany zawsze. Zaznacz to, aby dołączyć też końcówkę twojego pełnego Player.log; jest on większy i może zawierać komunikaty innych modów, ale to najprzydatniejszy załącznik przy diagnozowaniu błędu.</HaulersDream.Report.IncludeLog.Help>
-<HaulersDream.Report.AutoMeta>Twoja aktywna lista modów, wersja gry, system operacyjny oraz własny dziennik Hauler's Dream są dołączane automatycznie.</HaulersDream.Report.AutoMeta>
-<HaulersDream.Report.Submit>Wyślij zgłoszenie</HaulersDream.Report.Submit>
-<HaulersDream.Report.Retry>Ponów</HaulersDream.Report.Retry>
-<HaulersDream.Report.Sending>Wysyłanie…</HaulersDream.Report.Sending>
-<HaulersDream.Report.SentBody>Dziękujemy! Twoje zgłoszenie zostało wysłane.\n\nJeśli to błąd, dołączony dziennik pomoże go wytropić.</HaulersDream.Report.SentBody>
-<HaulersDream.Report.RateLimited>Wysyłasz zgłoszenia zbyt szybko. Odczekaj minutę i spróbuj ponownie.</HaulersDream.Report.RateLimited>
-<HaulersDream.Report.NetworkError>Nie udało się połączyć z serwerem zgłoszeń: {0}\nSprawdź połączenie z internetem oraz zaporę sieciową lub program antywirusowy, które mogą blokować RimWorld, i spróbuj ponownie.</HaulersDream.Report.NetworkError>
-<HaulersDream.Report.ServerError>Serwer zgłoszeń zwrócił błąd (HTTP {0}). Spróbuj ponownie później.</HaulersDream.Report.ServerError>
-  <!-- My reports: the list/detail view that opens from the nav button -->
-  <HaulersDream.Report.MyReports.Title>Twoje zgłoszenia</HaulersDream.Report.MyReports.Title>
-  <HaulersDream.Report.MyReports.Loading>Wczytywanie twoich zgłoszeń…</HaulersDream.Report.MyReports.Loading>
-  <HaulersDream.Report.MyReports.Empty>Nie wysłałeś jeszcze żadnych zgłoszeń.</HaulersDream.Report.MyReports.Empty>
-  <HaulersDream.Report.MyReports.CreateNew>Utwórz nowe zgłoszenie</HaulersDream.Report.MyReports.CreateNew>
-  <HaulersDream.Report.MyReports.Refresh>Odśwież</HaulersDream.Report.MyReports.Refresh>
-  <HaulersDream.Report.MyReports.LoadError>Nie udało się wczytać twoich zgłoszeń (HTTP {0}).</HaulersDream.Report.MyReports.LoadError>
-  <HaulersDream.Report.MyReports.NetworkError>Nie udało się połączyć z serwerem zgłoszeń: {0}</HaulersDream.Report.MyReports.NetworkError>
-  <HaulersDream.Report.Status.Open>Otwarte</HaulersDream.Report.Status.Open>
-  <HaulersDream.Report.Status.Solved>Rozwiązane</HaulersDream.Report.Status.Solved>
-  <HaulersDream.Report.Status.Closed>Zamknięte</HaulersDream.Report.Status.Closed>
-  <HaulersDream.Report.Status.Submitted>Wysłane</HaulersDream.Report.Status.Submitted>
-  <HaulersDream.Report.Detail.Status>Stan: {0}</HaulersDream.Report.Detail.Status>
-  <HaulersDream.Report.Detail.Loading>Wczytywanie…</HaulersDream.Report.Detail.Loading>
-  <HaulersDream.Report.Detail.Back>Wstecz</HaulersDream.Report.Detail.Back>
-  <HaulersDream.Report.Detail.CommentsHeader>Odpowiedzi ({0})</HaulersDream.Report.Detail.CommentsHeader>
-  <HaulersDream.Report.Detail.NoComments>Brak odpowiedzi. Odpowiedzi dewelopera pojawią się tutaj.</HaulersDream.Report.Detail.NoComments>
-  <HaulersDream.Report.Detail.Unavailable>Nie udało się teraz wczytać odpowiedzi. Spróbuj ponownie później.</HaulersDream.Report.Detail.Unavailable>
-  <HaulersDream.Report.Detail.OpenOnGitHub>Zobacz na GitHub</HaulersDream.Report.Detail.OpenOnGitHub>
-  <HaulersDream.Report.Detail.Send>Wyślij</HaulersDream.Report.Detail.Send>
-  <HaulersDream.Report.Detail.Sending>Wysyłanie…</HaulersDream.Report.Detail.Sending>
-  <HaulersDream.Report.Detail.CommentPosted>Komentarz wysłany.</HaulersDream.Report.Detail.CommentPosted>
-  <HaulersDream.Report.Detail.CommentFailed>Nie udało się wysłać (HTTP {0}).</HaulersDream.Report.Detail.CommentFailed>
-  <HaulersDream.Report.Detail.CommentEmpty>Najpierw napisz komentarz.</HaulersDream.Report.Detail.CommentEmpty>
-  <HaulersDream.Report.Detail.NoIssue>Komentowanie stanie się dostępne, gdy to zgłoszenie zostanie przyjęte w systemie śledzenia.</HaulersDream.Report.Detail.NoIssue>
-  <HaulersDream.Report.Role.You>Ty</HaulersDream.Report.Role.You>
-  <HaulersDream.Report.Role.Developer>Deweloper</HaulersDream.Report.Role.Developer>
-<HaulersDream.Report.AddScreenshots>Dodaj zrzuty ekranu…</HaulersDream.Report.AddScreenshots>
-<HaulersDream.Report.ScreenshotsSelected>wybrano: {0}</HaulersDream.Report.ScreenshotsSelected>
-<HaulersDream.Report.ClearScreenshots>Wyczyść</HaulersDream.Report.ClearScreenshots>
-<HaulersDream.Report.Uploading>Wysyłanie zrzutu ekranu {0}/{1}…</HaulersDream.Report.Uploading>
-<HaulersDream.Report.SentPartial>Niektórych zrzutów ekranu nie udało się wysłać ({0}).</HaulersDream.Report.SentPartial>
-<HaulersDream.Report.PickTitle>Dodaj zrzuty ekranu</HaulersDream.Report.PickTitle>
-<HaulersDream.Report.PickSubtitle>wybrano {0} z {1}</HaulersDream.Report.PickSubtitle>
-<HaulersDream.Report.PickEmpty>Nie znaleziono jeszcze żadnych zrzutów ekranu. Zrób jeden w grze klawiszem zrzutu ekranu RimWorld (F10, o ile go nie zmieniłeś) lub przez nakładkę Steam, a potem kliknij Odśwież. Możesz też wrzucić własne obrazy PNG lub JPG do folderu zrzutów ekranu.</HaulersDream.Report.PickEmpty>
-<HaulersDream.Report.PickOpenFolder>Otwórz folder zrzutów ekranu</HaulersDream.Report.PickOpenFolder>
-<HaulersDream.Report.PickOpenFolder.Help>Otwiera własny folder zrzutów ekranu RimWorld w menedżerze plików:\n{0}\n\nObrazy PNG i JPG, które tam wrzucisz, pojawią się na tej liście po kliknięciu Odśwież — także te zrobione poza grą.</HaulersDream.Report.PickOpenFolder.Help>
-<HaulersDream.Report.PickRefresh>Odśwież</HaulersDream.Report.PickRefresh>
-<HaulersDream.Report.PickOpenFolderFailed>Nie udało się otworzyć folderu zrzutów ekranu. Możesz trafić do niego samodzielnie:\n{0}</HaulersDream.Report.PickOpenFolderFailed>
-<HaulersDream.Report.PickConfirm>Dodaj ({0})</HaulersDream.Report.PickConfirm>
-<HaulersDream.Report.PickMax>Możesz dołączyć najwyżej {0} zrzutów ekranu.</HaulersDream.Report.PickMax>
 <HaulersDream.FeatGroup.Core>Rdzeń</HaulersDream.FeatGroup.Core>
 <HaulersDream.FeatGroup.Loading>Ładowanie i nosiciele</HaulersDream.FeatGroup.Loading>
 <HaulersDream.FeatGroup.BuildCraft>Budowa i wytwarzanie</HaulersDream.FeatGroup.BuildCraft>
@@ -773,27 +708,6 @@
   <HaulersDream.ItemUnload.SetCategoryTip>Zastosuj jedną regułę do każdego przedmiotu w tej kategorii naraz, zamiast ustawiać je po kolei. Przydatne przy dużych grupach, jak amunicja.</HaulersDream.ItemUnload.SetCategoryTip>
   <HaulersDream.Setting.Yield.Fishing>Wędkarstwo (połów)</HaulersDream.Setting.Yield.Fishing>
   <HaulersDream.Setting.Yield.FishingHelp>Ryby i inny połów wyciągnięty z łowiska. Wymaga rozszerzenia Odyssey; bez niego wiersz jest ukryty.</HaulersDream.Setting.Yield.FishingHelp>
-  <!-- Main-menu report notifications -->
-  <HaulersDream.Report.Notify.Source>Hauler's Dream</HaulersDream.Report.Notify.Source>
-  <HaulersDream.Report.Notify.Word.Open>Otwarte</HaulersDream.Report.Notify.Word.Open>
-  <HaulersDream.Report.Notify.Word.Comment>Nowy komentarz</HaulersDream.Report.Notify.Word.Comment>
-  <HaulersDream.Report.Notify.Word.Resolved>Rozwiązane</HaulersDream.Report.Notify.Word.Resolved>
-  <HaulersDream.Report.Notify.Word.Closed>Zamknięte</HaulersDream.Report.Notify.Word.Closed>
-  <HaulersDream.Report.Notify.OutOfDate>Dostępna jest aktualizacja (masz {0})</HaulersDream.Report.Notify.OutOfDate>
-  <HaulersDream.Report.Notify.MoreCount>i {0} więcej</HaulersDream.Report.Notify.MoreCount>
-
-  <HaulersDream.Head.Notifications>Powiadomienia w menu głównym</HaulersDream.Head.Notifications>
-  <HaulersDream.Setting.Notify.Intro>Pokazuje w rogu menu głównego informacje o Twoich zgłoszeniach: gdy zgłoszenie zostaje otwarte, gdy deweloper odpowiada, gdy jeden z Twoich problemów zostaje naprawiony i gdy poprawka jest dostępna w aktualizacji. Kliknij kartę, aby przeczytać lub odpowiedzieć w grze; kliknij x, aby ją zamknąć.</HaulersDream.Setting.Notify.Intro>
-  <HaulersDream.Setting.NotifyThreshold.Lab>Pokazuj powiadomienia dla</HaulersDream.Setting.NotifyThreshold.Lab>
-  <HaulersDream.Setting.NotifyThreshold.Help>Ile pojawia się w menu głównym. Im dalej w prawo, tym mniej widzisz. Nigdy nie jest pokazywane nic dla zgłoszenia, którego nie wysłałeś.</HaulersDream.Setting.NotifyThreshold.Help>
-  <HaulersDream.Setting.NotifyThreshold.All>Dowolne zdarzenie</HaulersDream.Setting.NotifyThreshold.All>
-  <HaulersDream.Setting.NotifyThreshold.All.Desc>Gdy zgłoszenie zostaje otwarte, otrzymuje odpowiedź, zmienia status lub zostaje naprawione.</HaulersDream.Setting.NotifyThreshold.All.Desc>
-  <HaulersDream.Setting.NotifyThreshold.Comments>Odpowiedzi</HaulersDream.Setting.NotifyThreshold.Comments>
-  <HaulersDream.Setting.NotifyThreshold.Comments.Desc>Nowe odpowiedzi i poprawki, ale nie karty otwarcia ani drobnych zmian statusu.</HaulersDream.Setting.NotifyThreshold.Comments.Desc>
-  <HaulersDream.Setting.NotifyThreshold.Fixed>Poprawki</HaulersDream.Setting.NotifyThreshold.Fixed>
-  <HaulersDream.Setting.NotifyThreshold.Fixed.Desc>Tylko gdy jedno z Twoich zgłoszeń zostanie naprawione, z informacją, jeśli dostępna jest nowsza wersja.</HaulersDream.Setting.NotifyThreshold.Fixed.Desc>
-  <HaulersDream.Setting.NotifyThreshold.Never>Nigdy</HaulersDream.Setting.NotifyThreshold.Never>
-  <HaulersDream.Setting.NotifyThreshold.Never.Desc>Całkowicie wyłącz powiadomienia w menu głównym.</HaulersDream.Setting.NotifyThreshold.Never.Desc>
 
   <!-- PR #91: multi-target planner + remember-plan toggle + remove-floor route -->
   <HaulersDream.PlanRoute.OptionRemembered>Zaplanuj spriorytetyzowane {0} (zapamiętane)</HaulersDream.PlanRoute.OptionRemembered>
