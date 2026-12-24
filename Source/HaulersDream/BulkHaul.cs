@@ -890,6 +890,9 @@ namespace HaulersDream
                 BuildPoolInto(pool, pawn, primary, map, searchRadius * PoolRadiusHops,
                     includeCorpses: CorpseSweepPolicy.CanSweepAsNeighbor(s.bulkHaul, s.bulkHaulCorpses,
                         s.autoStripMode == AutoStripMode.DisposalOnly, playerOrdered: forced || forceSweep));
+                // An item paused for looping must not ride along as a neighbour either. Orders still take it.
+                if (!forced && !forceSweep)
+                    pool.RemoveAll(HaulChurnGuard.BackedOff);
 
                 // The grave-overshoot clamp's per-plan set: which containers this sweep has already promised a
                 // body to. UNCONDITIONAL, not gated on the corpse allowance — the gate used to read "at the

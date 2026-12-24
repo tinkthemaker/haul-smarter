@@ -575,8 +575,12 @@ namespace HaulersDream
                         HDLog.Dbg($"unload {pawn.LabelShort}: no storage and no home-area cell within "
                                   + $"{UnloadFallbackPolicy.RadialCellsToTry} radial cells for "
                                   + $"{next.Thing.LabelShort} x{next.Count}; dropping here and backing it off.");
-                        if (InventoryDrop.TryDropPreferHome(pawn, next.Thing, next.Count, "nowhere", out _))
+                        if (InventoryDrop.TryDropPreferHome(pawn, next.Thing, next.Count, "nowhere", out var landed))
                         {
+                            // What reaches the floor often has a different id (split off, or merged into a pile),
+                            // so back off that stack too or it is picked straight up again.
+                            if (landed != null && landed != next.Thing)
+                                HaulChurnGuard.StampBackoff(landed);
                             carried.Remove(next.Thing);
                             pawn.jobs.curDriver.JumpToToil(begin);
                             return;

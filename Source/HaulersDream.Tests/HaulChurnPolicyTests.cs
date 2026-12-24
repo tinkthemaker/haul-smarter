@@ -403,5 +403,68 @@ namespace HaulersDream.Tests
         {
             Assert.That(HaulChurnPolicy.NetZeroBackoffTicks, Is.GreaterThan(HaulChurnPolicy.BackoffTicks));
         }
+
+        // --- Repeated completed trips -------------------------------------------------------------------------
+
+        /// <summary>Drive one item round an endless loop and return how many trips it makes in
+        /// <paramref name="duration"/> ticks when each trip takes <paramref name="tripTicks"/>.</summary>
+        private static int TripsMade(int tripTicks, int duration)
+        {
+            int last = 0, count = 0, trips = 0, tick = 1000, end = 1000 + duration;
+            while (tick < end)
+            {
+                HaulChurnPolicy.RecordTrip(tick, last, count, out last, out count);
+                trips++;
+                int delivered = tick + tripTicks;
+                int freeAt = tick + HaulChurnPolicy.TripBackoffTicks(count);
+                tick = System.Math.Max(delivered, freeAt);
+            }
+            return trips;
+        }
+
+        [Test]
+        public void RepeatedTrips_AnEndlessLoopIsCutToAFewTripsADay()
+        {
+            const int day = 60_000;
+            Assert.That(TripsMade(200, day), Is.LessThanOrEqualTo(12), "a tight loop would make 300 trips");
+            Assert.That(TripsMade(1500, day), Is.LessThanOrEqualTo(12), "a cross-map loop would make 40 trips");
+        }
+
+        [Test]
+        public void RepeatedTrips_OrdinaryRehaulingIsNeverPaused()
+        {
+            int last = 0, count = 0;
+            for (int trip = 1; trip < HaulChurnPolicy.FreeTripsPerThing; trip++)
+            {
+                HaulChurnPolicy.RecordTrip(1000 + trip * 500, last, count, out last, out count);
+                Assert.That(HaulChurnPolicy.TripBackoffTicks(count), Is.Zero, $"trip {trip}");
+            }
+            Assert.That(HaulChurnPolicy.FreeTripsPerThing, Is.GreaterThanOrEqualTo(4),
+                "floor to stockpile to better stockpile, plus an interrupted trip, is ordinary work");
+        }
+
+        [Test]
+        public void RepeatedTrips_WellSpacedTripsNeverAddUp()
+        {
+            int last = 0, count = 0, tick = 1000;
+            for (int trip = 0; trip < 50; trip++)
+            {
+                HaulChurnPolicy.RecordTrip(tick, last, count, out last, out count);
+                Assert.That(count, Is.EqualTo(1));
+                tick += HaulChurnPolicy.TripGapTicks + 1;
+            }
+        }
+
+        [Test]
+        public void RepeatedTrips_ALoopThatResumesAfterItsPauseIsStillTheSameLoop()
+        {
+            for (int count = HaulChurnPolicy.FreeTripsPerThing; count < HaulChurnPolicy.FreeTripsPerThing + 40; count++)
+            {
+                int pause = HaulChurnPolicy.TripBackoffTicks(count);
+                Assert.That(pause, Is.InRange(HaulChurnPolicy.NetZeroBackoffTicks, HaulChurnPolicy.MaxTripBackoffTicks));
+                HaulChurnPolicy.RecordTrip(1000 + pause + 1, 1000, count, out _, out int next);
+                Assert.That(next, Is.EqualTo(count + 1));
+            }
+        }
     }
 }

@@ -204,5 +204,46 @@ namespace HaulersDream.Core
         /// <summary>Backoff after an observed foreign path retarget. The actual runtime retarget
         /// guard uses this longer window; candidate work scans do not count as completed hauling.</summary>
         public const int NetZeroBackoffTicks = 2500;
+
+        // --- Repeated completed trips ----------------------------------------------------------------------
+        //  A loop in which every job succeeds: the item is picked up, put down, and picked up again. Only real
+        //  pickups of a WHOLE item count, never work scans. An item that leaves the ground whole and later
+        //  leaves it again under the same id must have been put back in between, so the second pickup proves
+        //  the first trip achieved nothing lasting. New goods have new ids, so a busy bench or drill never counts.
+
+        /// <summary>Automatic trips of one item, close together, at which the item starts being paused.
+        /// Fewer is ordinary: floor to stockpile, stockpile to a better one, plus an interrupted trip.</summary>
+        public const int FreeTripsPerThing = 5;
+
+        /// <summary>Longest gap between two pickups that still counts as one loop, on top of any pause the
+        /// earlier trip earned. Two in-game hours, enough for a walk across a large map and back.</summary>
+        public const int TripGapTicks = 5000;
+
+        /// <summary>The longest pause a loop can earn: four in-game hours.</summary>
+        public const int MaxTripBackoffTicks = 10000;
+
+        /// <summary>Count one more automatic pickup of a whole item. Starts again at one when the item was
+        /// left alone for longer than <see cref="TripGapTicks"/> beyond its last pause.</summary>
+        public static void RecordTrip(int nowTick, int lastTick, int priorCount, out int newLastTick, out int newCount)
+        {
+            newLastTick = nowTick;
+            newCount = TripsExpired(nowTick, lastTick, priorCount) ? 1 : priorCount + 1;
+        }
+
+        /// <summary>Whether a tally is too old to matter any more.</summary>
+        public static bool TripsExpired(int nowTick, int lastTick, int count)
+            => count <= 0 || nowTick - lastTick > TripGapTicks + TripBackoffTicks(count);
+
+        /// <summary>How long after this pickup the item is left alone: nothing for ordinary re-hauling, then
+        /// 2500 ticks, doubling with each further trip up to <see cref="MaxTripBackoffTicks"/>.</summary>
+        public static int TripBackoffTicks(int count)
+        {
+            if (count < FreeTripsPerThing)
+                return 0;
+            int ticks = NetZeroBackoffTicks;
+            for (int extra = count - FreeTripsPerThing; extra > 0 && ticks < MaxTripBackoffTicks; extra--)
+                ticks *= 2;
+            return ticks < MaxTripBackoffTicks ? ticks : MaxTripBackoffTicks;
+        }
     }
 }

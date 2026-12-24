@@ -340,7 +340,10 @@ namespace HaulersDream
                 System.Exception failure = null;
                 try
                 {
+                    bool whole = count >= t.stackCount;
                     var split = t.SplitOff(count);
+                    if (whole)
+                        HaulChurnGuard.NoteTrip(pawn, t, job.playerForced);
                     if (DepositSwept(split, transfer)) loadedAnything = true;
                 }
                 catch (System.Exception exception) { failure = exception; }
