@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HaulersDream.WhyNotHauled.Line>Hauling: {0}</HaulersDream.WhyNotHauled.Line>
+  <HaulersDream.WhyNotHauled.Forbidden>forbidden</HaulersDream.WhyNotHauled.Forbidden>
+  <HaulersDream.WhyNotHauled.Burning>on fire</HaulersDream.WhyNotHauled.Burning>
+  <HaulersDream.WhyNotHauled.Reserved>reserved by {0}</HaulersDream.WhyNotHauled.Reserved>
+  <HaulersDream.WhyNotHauled.NeedsOrder>needs a haul order first</HaulersDream.WhyNotHauled.NeedsOrder>
+  <HaulersDream.WhyNotHauled.KeptForBill>kept beside its workbench for an unfinished bill</HaulersDream.WhyNotHauled.KeptForBill>
+  <HaulersDream.WhyNotHauled.NoStorage>no stockpile or shelf accepts it</HaulersDream.WhyNotHauled.NoStorage>
+  <HaulersDream.WhyNotHauled.WrongState>storage takes this kind of item, but not this one (check quality, hit points, rot and similar filters)</HaulersDream.WhyNotHauled.WrongState>
+  <HaulersDream.WhyNotHauled.StorageFull>storage is full or blocked ({0})</HaulersDream.WhyNotHauled.StorageFull>
+  <HaulersDream.WhyNotHauled.StoragePromised>the remaining storage space is already promised to other loads</HaulersDream.WhyNotHauled.StoragePromised>
+  <HaulersDream.WhyNotHauled.Paused>paused for {0}, because it kept coming back or could not be put away. A direct order still works.</HaulersDream.WhyNotHauled.Paused>
+  <HaulersDream.WhyNotHauled.NobodyAssigned>nobody here is assigned to hauling</HaulersDream.WhyNotHauled.NobodyAssigned>
+  <HaulersDream.WhyNotHauled.NoHands>no hauler here can use their hands</HaulersDream.WhyNotHauled.NoHands>
+  <HaulersDream.WhyNotHauled.ItemOutsideArea>outside the allowed area of the haulers</HaulersDream.WhyNotHauled.ItemOutsideArea>
+  <HaulersDream.WhyNotHauled.ItemUnreachable>no hauler can safely reach it</HaulersDream.WhyNotHauled.ItemUnreachable>
+  <HaulersDream.WhyNotHauled.PrisonerFood>reserved for prisoners</HaulersDream.WhyNotHauled.PrisonerFood>
+  <HaulersDream.WhyNotHauled.StorageOutsideArea>storage with room is outside the allowed area of the haulers</HaulersDream.WhyNotHauled.StorageOutsideArea>
+  <HaulersDream.WhyNotHauled.StorageUnreachable>no hauler can reach the storage that has room</HaulersDream.WhyNotHauled.StorageUnreachable>
+  <HaulersDream.WhyNotHauled.OnlyUnavailable>only {0} can take it, but is asleep, drafted or otherwise unavailable</HaulersDream.WhyNotHauled.OnlyUnavailable>
+  <HaulersDream.WhyNotHauled.OnlyUnavailableMany>only {0} and {1} more can take it, but all are asleep, drafted or otherwise unavailable</HaulersDream.WhyNotHauled.OnlyUnavailableMany>
+  <HaulersDream.WhyNotHauled.Waiting>waiting until {0} gets to it</HaulersDream.WhyNotHauled.Waiting>
+  <HaulersDream.WhyNotHauled.WaitingMany>waiting until {0} or one of {1} more haulers gets to it</HaulersDream.WhyNotHauled.WaitingMany>
+  <HaulersDream.Setting.ShowHaulReason>Show why a selected item is not being hauled</HaulersDream.Setting.ShowHaulReason>
+  <HaulersDream.Setting.ShowHaulReason.Help>Adds a line to the description of a selected item that says what is keeping it from being hauled, such as full storage, an allowed area or a hauler who is busy. Items that are already stored where they belong show nothing. Display only; it does not change what pawns do.</HaulersDream.Setting.ShowHaulReason.Help>
+</LanguageData>

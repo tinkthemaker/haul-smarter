@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HaulersDream.WhyNotHauled.Line>การขนย้าย: {0}</HaulersDream.WhyNotHauled.Line>
+  <HaulersDream.WhyNotHauled.Forbidden>ถูกห้ามใช้</HaulersDream.WhyNotHauled.Forbidden>
+  <HaulersDream.WhyNotHauled.Burning>กำลังไหม้</HaulersDream.WhyNotHauled.Burning>
+  <HaulersDream.WhyNotHauled.Reserved>{0} จองไว้แล้ว</HaulersDream.WhyNotHauled.Reserved>
+  <HaulersDream.WhyNotHauled.NeedsOrder>ต้องสั่งขนย้ายก่อน</HaulersDream.WhyNotHauled.NeedsOrder>
+  <HaulersDream.WhyNotHauled.KeptForBill>เก็บไว้ข้างโต๊ะทำงานสำหรับงานที่ยังไม่เสร็จ</HaulersDream.WhyNotHauled.KeptForBill>
+  <HaulersDream.WhyNotHauled.NoStorage>ไม่มีคลังหรือชั้นวางใดรับสิ่งนี้</HaulersDream.WhyNotHauled.NoStorage>
+  <HaulersDream.WhyNotHauled.WrongState>คลังรับของประเภทนี้ แต่ไม่รับชิ้นนี้ (ตรวจตัวกรองคุณภาพ ความทนทาน การเน่าเสีย และอื่น ๆ)</HaulersDream.WhyNotHauled.WrongState>
+  <HaulersDream.WhyNotHauled.StorageFull>คลังเต็มหรือถูกกีดขวาง ({0})</HaulersDream.WhyNotHauled.StorageFull>
+  <HaulersDream.WhyNotHauled.StoragePromised>พื้นที่คลังที่เหลือถูกจองไว้ให้ของชุดอื่นแล้ว</HaulersDream.WhyNotHauled.StoragePromised>
+  <HaulersDream.WhyNotHauled.Paused>หยุดพักเป็นเวลา {0} เพราะของถูกย้ายกลับมาซ้ำ ๆ หรือเก็บเข้าที่ไม่ได้ ยังสั่งโดยตรงได้</HaulersDream.WhyNotHauled.Paused>
+  <HaulersDream.WhyNotHauled.NobodyAssigned>ที่นี่ไม่มีใครได้รับมอบหมายให้ขนย้าย</HaulersDream.WhyNotHauled.NobodyAssigned>
+  <HaulersDream.WhyNotHauled.NoHands>ที่นี่ไม่มีผู้ขนย้ายที่ใช้มือได้</HaulersDream.WhyNotHauled.NoHands>
+  <HaulersDream.WhyNotHauled.ItemOutsideArea>อยู่นอกพื้นที่อนุญาตของผู้ขนย้าย</HaulersDream.WhyNotHauled.ItemOutsideArea>
+  <HaulersDream.WhyNotHauled.ItemUnreachable>ไม่มีผู้ขนย้ายที่ไปถึงได้อย่างปลอดภัย</HaulersDream.WhyNotHauled.ItemUnreachable>
+  <HaulersDream.WhyNotHauled.PrisonerFood>สงวนไว้สำหรับนักโทษ</HaulersDream.WhyNotHauled.PrisonerFood>
+  <HaulersDream.WhyNotHauled.StorageOutsideArea>คลังที่มีที่ว่างอยู่นอกพื้นที่อนุญาตของผู้ขนย้าย</HaulersDream.WhyNotHauled.StorageOutsideArea>
+  <HaulersDream.WhyNotHauled.StorageUnreachable>ไม่มีผู้ขนย้ายที่ไปถึงคลังที่มีที่ว่างได้</HaulersDream.WhyNotHauled.StorageUnreachable>
+  <HaulersDream.WhyNotHauled.OnlyUnavailable>มีเพียง {0} ที่ขนได้ แต่กำลังหลับ ถูกเกณฑ์ หรือไม่ว่างด้วยเหตุอื่น</HaulersDream.WhyNotHauled.OnlyUnavailable>
+  <HaulersDream.WhyNotHauled.OnlyUnavailableMany>มีเพียง {0} และอีก {1} คนที่ขนได้ แต่ทุกคนกำลังหลับ ถูกเกณฑ์ หรือไม่ว่างด้วยเหตุอื่น</HaulersDream.WhyNotHauled.OnlyUnavailableMany>
+  <HaulersDream.WhyNotHauled.Waiting>กำลังรอให้ {0} มาขน</HaulersDream.WhyNotHauled.Waiting>
+  <HaulersDream.WhyNotHauled.WaitingMany>กำลังรอให้ {0} หรือผู้ขนย้ายอีก {1} คนมาขน</HaulersDream.WhyNotHauled.WaitingMany>
+  <HaulersDream.Setting.ShowHaulReason>แสดงเหตุผลที่ของที่เลือกไม่ถูกขนย้าย</HaulersDream.Setting.ShowHaulReason>
+  <HaulersDream.Setting.ShowHaulReason.Help>เพิ่มบรรทัดในคำอธิบายของสิ่งของที่เลือกเพื่อบอกว่าอะไรขัดขวางการขนย้าย เช่น คลังเต็ม พื้นที่อนุญาต หรือผู้ขนย้ายไม่ว่าง ของที่เก็บถูกที่แล้วจะไม่แสดงอะไร เป็นการแสดงผลเท่านั้น ไม่เปลี่ยนพฤติกรรมของตัวละคร</HaulersDream.Setting.ShowHaulReason.Help>
+</LanguageData>

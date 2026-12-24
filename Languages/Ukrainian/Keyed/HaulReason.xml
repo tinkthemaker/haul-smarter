@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HaulersDream.WhyNotHauled.Line>Перенесення: {0}</HaulersDream.WhyNotHauled.Line>
+  <HaulersDream.WhyNotHauled.Forbidden>заборонено</HaulersDream.WhyNotHauled.Forbidden>
+  <HaulersDream.WhyNotHauled.Burning>горить</HaulersDream.WhyNotHauled.Burning>
+  <HaulersDream.WhyNotHauled.Reserved>зарезервовано: {0}</HaulersDream.WhyNotHauled.Reserved>
+  <HaulersDream.WhyNotHauled.NeedsOrder>спочатку потрібен наказ на перенесення</HaulersDream.WhyNotHauled.NeedsOrder>
+  <HaulersDream.WhyNotHauled.KeptForBill>залишається біля верстата для незавершеного замовлення</HaulersDream.WhyNotHauled.KeptForBill>
+  <HaulersDream.WhyNotHauled.NoStorage>жоден склад чи стелаж це не приймає</HaulersDream.WhyNotHauled.NoStorage>
+  <HaulersDream.WhyNotHauled.WrongState>склад приймає такі предмети, але не цей (перевірте фільтри якості, міцності, гниття та подібні)</HaulersDream.WhyNotHauled.WrongState>
+  <HaulersDream.WhyNotHauled.StorageFull>склад заповнений або недоступний ({0})</HaulersDream.WhyNotHauled.StorageFull>
+  <HaulersDream.WhyNotHauled.StoragePromised>решту місця на складі вже обіцяно іншим вантажам</HaulersDream.WhyNotHauled.StoragePromised>
+  <HaulersDream.WhyNotHauled.Paused>призупинено на {0}: предмет постійно повертався або його не вдавалося прибрати. Прямий наказ усе одно спрацює.</HaulersDream.WhyNotHauled.Paused>
+  <HaulersDream.WhyNotHauled.NobodyAssigned>тут нікого не призначено на перенесення</HaulersDream.WhyNotHauled.NobodyAssigned>
+  <HaulersDream.WhyNotHauled.NoHands>жоден носій тут не може користуватися руками</HaulersDream.WhyNotHauled.NoHands>
+  <HaulersDream.WhyNotHauled.ItemOutsideArea>поза дозволеною зоною носіїв</HaulersDream.WhyNotHauled.ItemOutsideArea>
+  <HaulersDream.WhyNotHauled.ItemUnreachable>жоден носій не може безпечно дістатися</HaulersDream.WhyNotHauled.ItemUnreachable>
+  <HaulersDream.WhyNotHauled.PrisonerFood>призначено для в'язнів</HaulersDream.WhyNotHauled.PrisonerFood>
+  <HaulersDream.WhyNotHauled.StorageOutsideArea>склад із вільним місцем поза дозволеною зоною носіїв</HaulersDream.WhyNotHauled.StorageOutsideArea>
+  <HaulersDream.WhyNotHauled.StorageUnreachable>жоден носій не може дістатися складу з вільним місцем</HaulersDream.WhyNotHauled.StorageUnreachable>
+  <HaulersDream.WhyNotHauled.OnlyUnavailable>забрати може лише {0}, але спить, призваний або недоступний з іншої причини</HaulersDream.WhyNotHauled.OnlyUnavailable>
+  <HaulersDream.WhyNotHauled.OnlyUnavailableMany>забрати можуть лише {0} і ще {1}, але всі сплять, призвані або недоступні з іншої причини</HaulersDream.WhyNotHauled.OnlyUnavailableMany>
+  <HaulersDream.WhyNotHauled.Waiting>чекає, поки звільниться {0}</HaulersDream.WhyNotHauled.Waiting>
+  <HaulersDream.WhyNotHauled.WaitingMany>чекає, поки звільниться {0} або хтось з інших носіїв ({1})</HaulersDream.WhyNotHauled.WaitingMany>
+  <HaulersDream.Setting.ShowHaulReason>Показувати, чому вибраний предмет не переносять</HaulersDream.Setting.ShowHaulReason>
+  <HaulersDream.Setting.ShowHaulReason.Help>Додає до опису вибраного предмета рядок про те, що заважає його перенести: заповнений склад, дозволена зона або зайнятий носій. Для предметів, які вже лежать на своєму місці, нічого не показується. Лише відображення; поведінка персонажів не змінюється.</HaulersDream.Setting.ShowHaulReason.Help>
+</LanguageData>

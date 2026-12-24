@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HaulersDream.WhyNotHauled.Line>搬運：{0}</HaulersDream.WhyNotHauled.Line>
+  <HaulersDream.WhyNotHauled.Forbidden>已禁用</HaulersDream.WhyNotHauled.Forbidden>
+  <HaulersDream.WhyNotHauled.Burning>正在燃燒</HaulersDream.WhyNotHauled.Burning>
+  <HaulersDream.WhyNotHauled.Reserved>已被{0}預留</HaulersDream.WhyNotHauled.Reserved>
+  <HaulersDream.WhyNotHauled.NeedsOrder>需要先下達搬運命令</HaulersDream.WhyNotHauled.NeedsOrder>
+  <HaulersDream.WhyNotHauled.KeptForBill>為未完成的工作清單留在工作台旁</HaulersDream.WhyNotHauled.KeptForBill>
+  <HaulersDream.WhyNotHauled.NoStorage>沒有儲存區或貨架接受它</HaulersDream.WhyNotHauled.NoStorage>
+  <HaulersDream.WhyNotHauled.WrongState>儲存區接受這類物品，但不接受這一件（請檢查品質、耐久、腐爛等篩選條件）</HaulersDream.WhyNotHauled.WrongState>
+  <HaulersDream.WhyNotHauled.StorageFull>儲存區已滿或被阻擋（{0}）</HaulersDream.WhyNotHauled.StorageFull>
+  <HaulersDream.WhyNotHauled.StoragePromised>剩餘的儲存空間已預定給其他貨物</HaulersDream.WhyNotHauled.StoragePromised>
+  <HaulersDream.WhyNotHauled.Paused>暫停{0}，因為它反覆被搬回或無法存放。直接下令仍然有效。</HaulersDream.WhyNotHauled.Paused>
+  <HaulersDream.WhyNotHauled.NobodyAssigned>這裡沒有人被分配搬運工作</HaulersDream.WhyNotHauled.NobodyAssigned>
+  <HaulersDream.WhyNotHauled.NoHands>這裡沒有搬運者能使用雙手</HaulersDream.WhyNotHauled.NoHands>
+  <HaulersDream.WhyNotHauled.ItemOutsideArea>在搬運者的允許活動區之外</HaulersDream.WhyNotHauled.ItemOutsideArea>
+  <HaulersDream.WhyNotHauled.ItemUnreachable>沒有搬運者能安全到達</HaulersDream.WhyNotHauled.ItemUnreachable>
+  <HaulersDream.WhyNotHauled.PrisonerFood>為囚犯保留</HaulersDream.WhyNotHauled.PrisonerFood>
+  <HaulersDream.WhyNotHauled.StorageOutsideArea>有空位的儲存區在搬運者的允許活動區之外</HaulersDream.WhyNotHauled.StorageOutsideArea>
+  <HaulersDream.WhyNotHauled.StorageUnreachable>沒有搬運者能到達有空位的儲存區</HaulersDream.WhyNotHauled.StorageUnreachable>
+  <HaulersDream.WhyNotHauled.OnlyUnavailable>只有{0}能搬運，但正在睡覺、被徵召或因其他原因無法行動</HaulersDream.WhyNotHauled.OnlyUnavailable>
+  <HaulersDream.WhyNotHauled.OnlyUnavailableMany>只有{0}和另外{1}人能搬運，但都在睡覺、被徵召或因其他原因無法行動</HaulersDream.WhyNotHauled.OnlyUnavailableMany>
+  <HaulersDream.WhyNotHauled.Waiting>等待{0}來搬運</HaulersDream.WhyNotHauled.Waiting>
+  <HaulersDream.WhyNotHauled.WaitingMany>等待{0}或另外{1}名搬運者之一來搬運</HaulersDream.WhyNotHauled.WaitingMany>
+  <HaulersDream.Setting.ShowHaulReason>顯示所選物品未被搬運的原因</HaulersDream.Setting.ShowHaulReason>
+  <HaulersDream.Setting.ShowHaulReason.Help>在所選物品的描述中加入一行，說明是什麼阻礙了搬運，例如儲存區已滿、允許活動區限制或搬運者正忙。已妥善存放的物品不顯示任何內容。僅供顯示，不會改變角色的行為。</HaulersDream.Setting.ShowHaulReason.Help>
+</LanguageData>

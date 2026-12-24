@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HaulersDream.WhyNotHauled.Line>Transport: {0}</HaulersDream.WhyNotHauled.Line>
+  <HaulersDream.WhyNotHauled.Forbidden>forbudt</HaulersDream.WhyNotHauled.Forbidden>
+  <HaulersDream.WhyNotHauled.Burning>brænder</HaulersDream.WhyNotHauled.Burning>
+  <HaulersDream.WhyNotHauled.Reserved>reserveret af {0}</HaulersDream.WhyNotHauled.Reserved>
+  <HaulersDream.WhyNotHauled.NeedsOrder>kræver først en transportordre</HaulersDream.WhyNotHauled.NeedsOrder>
+  <HaulersDream.WhyNotHauled.KeptForBill>holdes ved arbejdsbordet til en ufærdig opgave</HaulersDream.WhyNotHauled.KeptForBill>
+  <HaulersDream.WhyNotHauled.NoStorage>intet lager og ingen hylde accepterer det</HaulersDream.WhyNotHauled.NoStorage>
+  <HaulersDream.WhyNotHauled.WrongState>lageret tager denne slags genstand, men ikke denne (tjek filtre for kvalitet, holdbarhed, forrådnelse og lignende)</HaulersDream.WhyNotHauled.WrongState>
+  <HaulersDream.WhyNotHauled.StorageFull>lageret er fuldt eller blokeret ({0})</HaulersDream.WhyNotHauled.StorageFull>
+  <HaulersDream.WhyNotHauled.StoragePromised>den resterende lagerplads er allerede lovet til andre læs</HaulersDream.WhyNotHauled.StoragePromised>
+  <HaulersDream.WhyNotHauled.Paused>sat på pause i {0}, fordi det blev ved med at komme tilbage eller ikke kunne lægges væk. En direkte ordre virker stadig.</HaulersDream.WhyNotHauled.Paused>
+  <HaulersDream.WhyNotHauled.NobodyAssigned>ingen her er sat til at transportere</HaulersDream.WhyNotHauled.NobodyAssigned>
+  <HaulersDream.WhyNotHauled.NoHands>ingen transportør her kan bruge hænderne</HaulersDream.WhyNotHauled.NoHands>
+  <HaulersDream.WhyNotHauled.ItemOutsideArea>uden for transportørernes tilladte område</HaulersDream.WhyNotHauled.ItemOutsideArea>
+  <HaulersDream.WhyNotHauled.ItemUnreachable>ingen transportør kan nå det sikkert</HaulersDream.WhyNotHauled.ItemUnreachable>
+  <HaulersDream.WhyNotHauled.PrisonerFood>reserveret til fanger</HaulersDream.WhyNotHauled.PrisonerFood>
+  <HaulersDream.WhyNotHauled.StorageOutsideArea>lager med plads ligger uden for transportørernes tilladte område</HaulersDream.WhyNotHauled.StorageOutsideArea>
+  <HaulersDream.WhyNotHauled.StorageUnreachable>ingen transportør kan nå lageret med plads</HaulersDream.WhyNotHauled.StorageUnreachable>
+  <HaulersDream.WhyNotHauled.OnlyUnavailable>kun {0} kan tage det, men sover, er indkaldt eller på anden måde utilgængelig</HaulersDream.WhyNotHauled.OnlyUnavailable>
+  <HaulersDream.WhyNotHauled.OnlyUnavailableMany>kun {0} og {1} mere kan tage det, men alle sover, er indkaldt eller på anden måde utilgængelige</HaulersDream.WhyNotHauled.OnlyUnavailableMany>
+  <HaulersDream.WhyNotHauled.Waiting>venter på, at {0} når til det</HaulersDream.WhyNotHauled.Waiting>
+  <HaulersDream.WhyNotHauled.WaitingMany>venter på, at {0} eller en af {1} andre transportører når til det</HaulersDream.WhyNotHauled.WaitingMany>
+  <HaulersDream.Setting.ShowHaulReason>Vis, hvorfor en valgt genstand ikke bliver transporteret</HaulersDream.Setting.ShowHaulReason>
+  <HaulersDream.Setting.ShowHaulReason.Help>Tilføjer en linje til beskrivelsen af en valgt genstand, der siger, hvad der forhindrer transporten, f.eks. fuldt lager, et tilladt område eller en optaget transportør. Genstande, der allerede ligger rigtigt, viser intet. Kun visning; det ændrer ikke, hvad figurerne gør.</HaulersDream.Setting.ShowHaulReason.Help>
+</LanguageData>

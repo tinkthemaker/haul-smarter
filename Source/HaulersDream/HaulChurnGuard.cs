@@ -390,17 +390,21 @@ namespace HaulersDream
         /// <summary>Whether <paramref name="thing"/> is inside its churn backoff window (suppressed from the
         /// AUTOMATIC haul scan; forced orders never ask). Read-only: expired entries are left for the next
         /// stamp's prune, so this stays safe from any scan thread.</summary>
-        internal static bool IsBackedOff(Thing thing)
+        internal static bool IsBackedOff(Thing thing) => BackoffTicksLeft(thing) > 0;
+
+        /// <summary>How long <see cref="IsBackedOff"/> will keep holding for <paramref name="thing"/>, in ticks;
+        /// 0 when it is not held.</summary>
+        internal static int BackoffTicksLeft(Thing thing)
         {
             // Unlocked fast path: the table is almost always empty, and a torn read of Count can only defer
             // one suppression by a single scan tick (the per-job budget still bounds that job).
             if (thing == null || backoffUntil.Count == 0)
-                return false;
+                return 0;
             int now = Find.TickManager?.TicksGame ?? 0;
             lock (sync)
             {
                 return backoffUntil.TryGetValue(thing.thingIDNumber, out int until)
-                       && HaulChurnPolicy.IsSuppressed(now, until);
+                       && HaulChurnPolicy.IsSuppressed(now, until) ? until - now : 0;
             }
         }
     }

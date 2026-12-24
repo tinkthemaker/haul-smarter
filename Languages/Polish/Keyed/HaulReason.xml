@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HaulersDream.WhyNotHauled.Line>Transport: {0}</HaulersDream.WhyNotHauled.Line>
+  <HaulersDream.WhyNotHauled.Forbidden>zabronione</HaulersDream.WhyNotHauled.Forbidden>
+  <HaulersDream.WhyNotHauled.Burning>płonie</HaulersDream.WhyNotHauled.Burning>
+  <HaulersDream.WhyNotHauled.Reserved>zarezerwowane przez: {0}</HaulersDream.WhyNotHauled.Reserved>
+  <HaulersDream.WhyNotHauled.NeedsOrder>najpierw potrzebny jest rozkaz przeniesienia</HaulersDream.WhyNotHauled.NeedsOrder>
+  <HaulersDream.WhyNotHauled.KeptForBill>pozostaje przy warsztacie dla nieukończonego zlecenia</HaulersDream.WhyNotHauled.KeptForBill>
+  <HaulersDream.WhyNotHauled.NoStorage>żaden magazyn ani regał tego nie przyjmuje</HaulersDream.WhyNotHauled.NoStorage>
+  <HaulersDream.WhyNotHauled.WrongState>magazyny przyjmują ten rodzaj przedmiotu, ale nie ten egzemplarz (sprawdź filtry jakości, wytrzymałości, gnicia i podobne)</HaulersDream.WhyNotHauled.WrongState>
+  <HaulersDream.WhyNotHauled.StorageFull>magazyn jest pełny lub zablokowany ({0})</HaulersDream.WhyNotHauled.StorageFull>
+  <HaulersDream.WhyNotHauled.StoragePromised>pozostałe miejsce w magazynie jest już obiecane innym ładunkom</HaulersDream.WhyNotHauled.StoragePromised>
+  <HaulersDream.WhyNotHauled.Paused>wstrzymane na {0}, bo przedmiot ciągle wracał lub nie dało się go odłożyć. Bezpośredni rozkaz nadal działa.</HaulersDream.WhyNotHauled.Paused>
+  <HaulersDream.WhyNotHauled.NobodyAssigned>nikt tutaj nie jest przydzielony do transportu</HaulersDream.WhyNotHauled.NobodyAssigned>
+  <HaulersDream.WhyNotHauled.NoHands>żaden tragarz tutaj nie może używać rąk</HaulersDream.WhyNotHauled.NoHands>
+  <HaulersDream.WhyNotHauled.ItemOutsideArea>poza dozwolonym obszarem tragarzy</HaulersDream.WhyNotHauled.ItemOutsideArea>
+  <HaulersDream.WhyNotHauled.ItemUnreachable>żaden tragarz nie może bezpiecznie tam dotrzeć</HaulersDream.WhyNotHauled.ItemUnreachable>
+  <HaulersDream.WhyNotHauled.PrisonerFood>zarezerwowane dla więźniów</HaulersDream.WhyNotHauled.PrisonerFood>
+  <HaulersDream.WhyNotHauled.StorageOutsideArea>magazyn z wolnym miejscem jest poza dozwolonym obszarem tragarzy</HaulersDream.WhyNotHauled.StorageOutsideArea>
+  <HaulersDream.WhyNotHauled.StorageUnreachable>żaden tragarz nie może dotrzeć do magazynu z wolnym miejscem</HaulersDream.WhyNotHauled.StorageUnreachable>
+  <HaulersDream.WhyNotHauled.OnlyUnavailable>może to zabrać tylko {0}, ale śpi, jest w poborze lub z innego powodu nie jest w stanie</HaulersDream.WhyNotHauled.OnlyUnavailable>
+  <HaulersDream.WhyNotHauled.OnlyUnavailableMany>mogą to zabrać tylko {0} i jeszcze {1}, ale wszyscy śpią, są w poborze lub z innego powodu nie są w stanie</HaulersDream.WhyNotHauled.OnlyUnavailableMany>
+  <HaulersDream.WhyNotHauled.Waiting>czeka, aż zajmie się tym {0}</HaulersDream.WhyNotHauled.Waiting>
+  <HaulersDream.WhyNotHauled.WaitingMany>czeka, aż zajmie się tym {0} lub ktoś z pozostałych tragarzy ({1})</HaulersDream.WhyNotHauled.WaitingMany>
+  <HaulersDream.Setting.ShowHaulReason>Pokazuj, dlaczego wybrany przedmiot nie jest przenoszony</HaulersDream.Setting.ShowHaulReason>
+  <HaulersDream.Setting.ShowHaulReason.Help>Dodaje do opisu wybranego przedmiotu wiersz z informacją, co wstrzymuje jego przeniesienie, np. pełny magazyn, dozwolony obszar lub zajęty tragarz. Przy przedmiotach leżących już na swoim miejscu nic się nie pojawia. Tylko informacja; nie zmienia zachowania postaci.</HaulersDream.Setting.ShowHaulReason.Help>
+</LanguageData>

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HaulersDream.WhyNotHauled.Line>운반: {0}</HaulersDream.WhyNotHauled.Line>
+  <HaulersDream.WhyNotHauled.Forbidden>사용 금지됨</HaulersDream.WhyNotHauled.Forbidden>
+  <HaulersDream.WhyNotHauled.Burning>불타는 중</HaulersDream.WhyNotHauled.Burning>
+  <HaulersDream.WhyNotHauled.Reserved>{0}이(가) 예약함</HaulersDream.WhyNotHauled.Reserved>
+  <HaulersDream.WhyNotHauled.NeedsOrder>먼저 운반 명령이 필요함</HaulersDream.WhyNotHauled.NeedsOrder>
+  <HaulersDream.WhyNotHauled.KeptForBill>미완성 작업을 위해 작업대 옆에 보관 중</HaulersDream.WhyNotHauled.KeptForBill>
+  <HaulersDream.WhyNotHauled.NoStorage>받아 주는 저장 구역이나 선반이 없음</HaulersDream.WhyNotHauled.NoStorage>
+  <HaulersDream.WhyNotHauled.WrongState>저장소가 이 종류는 받지만 이 물품은 받지 않음 (품질, 내구도, 부패 등의 필터를 확인하세요)</HaulersDream.WhyNotHauled.WrongState>
+  <HaulersDream.WhyNotHauled.StorageFull>저장소가 가득 찼거나 막혀 있음 ({0})</HaulersDream.WhyNotHauled.StorageFull>
+  <HaulersDream.WhyNotHauled.StoragePromised>남은 저장 공간이 이미 다른 짐에 배정됨</HaulersDream.WhyNotHauled.StoragePromised>
+  <HaulersDream.WhyNotHauled.Paused>계속 되돌아오거나 보관할 수 없어 {0} 동안 중지됨. 직접 명령하면 운반합니다.</HaulersDream.WhyNotHauled.Paused>
+  <HaulersDream.WhyNotHauled.NobodyAssigned>운반 작업이 배정된 사람이 없음</HaulersDream.WhyNotHauled.NobodyAssigned>
+  <HaulersDream.WhyNotHauled.NoHands>손을 쓸 수 있는 운반자가 없음</HaulersDream.WhyNotHauled.NoHands>
+  <HaulersDream.WhyNotHauled.ItemOutsideArea>운반자의 허용 구역 밖에 있음</HaulersDream.WhyNotHauled.ItemOutsideArea>
+  <HaulersDream.WhyNotHauled.ItemUnreachable>안전하게 도달할 수 있는 운반자가 없음</HaulersDream.WhyNotHauled.ItemUnreachable>
+  <HaulersDream.WhyNotHauled.PrisonerFood>죄수용으로 지정됨</HaulersDream.WhyNotHauled.PrisonerFood>
+  <HaulersDream.WhyNotHauled.StorageOutsideArea>공간이 있는 저장소가 운반자의 허용 구역 밖에 있음</HaulersDream.WhyNotHauled.StorageOutsideArea>
+  <HaulersDream.WhyNotHauled.StorageUnreachable>공간이 있는 저장소에 도달할 수 있는 운반자가 없음</HaulersDream.WhyNotHauled.StorageUnreachable>
+  <HaulersDream.WhyNotHauled.OnlyUnavailable>{0}만 옮길 수 있지만 수면, 소집 또는 다른 이유로 움직일 수 없음</HaulersDream.WhyNotHauled.OnlyUnavailable>
+  <HaulersDream.WhyNotHauled.OnlyUnavailableMany>{0} 외 {1}명만 옮길 수 있지만 모두 수면, 소집 또는 다른 이유로 움직일 수 없음</HaulersDream.WhyNotHauled.OnlyUnavailableMany>
+  <HaulersDream.WhyNotHauled.Waiting>{0}이(가) 옮기기를 기다리는 중</HaulersDream.WhyNotHauled.Waiting>
+  <HaulersDream.WhyNotHauled.WaitingMany>{0} 또는 다른 운반자 {1}명 중 한 명이 옮기기를 기다리는 중</HaulersDream.WhyNotHauled.WaitingMany>
+  <HaulersDream.Setting.ShowHaulReason>선택한 물품이 운반되지 않는 이유 표시</HaulersDream.Setting.ShowHaulReason>
+  <HaulersDream.Setting.ShowHaulReason.Help>선택한 물품의 설명에 가득 찬 저장소, 허용 구역, 바쁜 운반자 등 운반을 막는 원인을 알려 주는 줄을 추가합니다. 이미 제자리에 보관된 물품에는 아무것도 표시되지 않습니다. 표시 전용이며 정착민의 행동은 바뀌지 않습니다.</HaulersDream.Setting.ShowHaulReason.Help>
+</LanguageData>

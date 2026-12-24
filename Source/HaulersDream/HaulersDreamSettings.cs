@@ -692,6 +692,8 @@ namespace HaulersDream
         // opposite with its own bench toggle — it ignores the per-bench flag while its gizmo setting is off. HD's
         // convention is the safe one and is the one to follow.)
         public bool showBenchGatherGizmo = true;
+        // Say in the inspect pane why the selected item is not being hauled. Display only.
+        public bool showHaulReason = true;
         public bool verboseLogging = false;
 
         // --- settings profiles (named presets) ---
@@ -923,6 +925,7 @@ namespace HaulersDream
             Scribe_Values.Look(ref hideGizmo, "hideGizmo", false);
             Scribe_Values.Look(ref showAutoHaulGizmo, "showAutoHaulGizmo", false);
             Scribe_Values.Look(ref showBenchGatherGizmo, "showBenchGatherGizmo", true);
+            Scribe_Values.Look(ref showHaulReason, "showHaulReason", true);
             Scribe_Values.Look(ref verboseLogging, "verboseLogging", false);
 
             // Profile list + active name. Skipped while serializing a profile's own snapshot (the recursion guard),
@@ -1103,6 +1106,7 @@ namespace HaulersDream
             hideGizmo = false;
             showAutoHaulGizmo = false;
             showBenchGatherGizmo = true;
+            showHaulReason = true;
             verboseLogging = false;
         }
 

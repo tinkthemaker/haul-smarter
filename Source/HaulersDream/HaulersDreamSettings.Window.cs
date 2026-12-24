@@ -1312,6 +1312,8 @@ namespace HaulersDream
                 : "HaulersDream.Setting.ItemUnloadButton".Translate();
             HDSettingsUI.Button(c, itemBtn, () => Find.WindowStack.Add(new Dialog_ItemUnloadSettings(this)),
                 "HaulersDream.Setting.ItemUnload.Help".Translate());
+            showHaulReason = HDSettingsUI.Checkbox(c, "HaulersDream.Setting.ShowHaulReason".Translate(),
+                showHaulReason, "HaulersDream.Setting.ShowHaulReason.Help".Translate());
             // The two per-pawn gizmo toggles both read as "Show the … button". hideGizmo's binding is INVERTED so the
             // checkbox means "show": checked => button shown. Field default unchanged (hideGizmo=false => box checked).
             HDSettingsUI.Note(c, "HaulersDream.Setting.PerPawnButtonsNote".Translate());

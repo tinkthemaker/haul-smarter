@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HaulersDream.WhyNotHauled.Line>Переноска: {0}</HaulersDream.WhyNotHauled.Line>
+  <HaulersDream.WhyNotHauled.Forbidden>запрещено</HaulersDream.WhyNotHauled.Forbidden>
+  <HaulersDream.WhyNotHauled.Burning>горит</HaulersDream.WhyNotHauled.Burning>
+  <HaulersDream.WhyNotHauled.Reserved>зарезервировано: {0}</HaulersDream.WhyNotHauled.Reserved>
+  <HaulersDream.WhyNotHauled.NeedsOrder>сначала нужен приказ на переноску</HaulersDream.WhyNotHauled.NeedsOrder>
+  <HaulersDream.WhyNotHauled.KeptForBill>остаётся у верстака для незавершённого заказа</HaulersDream.WhyNotHauled.KeptForBill>
+  <HaulersDream.WhyNotHauled.NoStorage>ни один склад или стеллаж это не принимает</HaulersDream.WhyNotHauled.NoStorage>
+  <HaulersDream.WhyNotHauled.WrongState>склад принимает такие предметы, но не этот (проверьте фильтры качества, прочности, гниения и подобные)</HaulersDream.WhyNotHauled.WrongState>
+  <HaulersDream.WhyNotHauled.StorageFull>склад заполнен или недоступен ({0})</HaulersDream.WhyNotHauled.StorageFull>
+  <HaulersDream.WhyNotHauled.StoragePromised>оставшееся место на складе уже обещано другим грузам</HaulersDream.WhyNotHauled.StoragePromised>
+  <HaulersDream.WhyNotHauled.Paused>приостановлено на {0}: предмет постоянно возвращался или его не удавалось убрать. Прямой приказ всё равно сработает.</HaulersDream.WhyNotHauled.Paused>
+  <HaulersDream.WhyNotHauled.NobodyAssigned>здесь никто не назначен на переноску</HaulersDream.WhyNotHauled.NobodyAssigned>
+  <HaulersDream.WhyNotHauled.NoHands>ни один носильщик здесь не может пользоваться руками</HaulersDream.WhyNotHauled.NoHands>
+  <HaulersDream.WhyNotHauled.ItemOutsideArea>вне разрешённой зоны носильщиков</HaulersDream.WhyNotHauled.ItemOutsideArea>
+  <HaulersDream.WhyNotHauled.ItemUnreachable>ни один носильщик не может безопасно добраться</HaulersDream.WhyNotHauled.ItemUnreachable>
+  <HaulersDream.WhyNotHauled.PrisonerFood>предназначено для заключённых</HaulersDream.WhyNotHauled.PrisonerFood>
+  <HaulersDream.WhyNotHauled.StorageOutsideArea>склад со свободным местом вне разрешённой зоны носильщиков</HaulersDream.WhyNotHauled.StorageOutsideArea>
+  <HaulersDream.WhyNotHauled.StorageUnreachable>ни один носильщик не может добраться до склада со свободным местом</HaulersDream.WhyNotHauled.StorageUnreachable>
+  <HaulersDream.WhyNotHauled.OnlyUnavailable>забрать может только {0}, но спит, призван или недоступен по другой причине</HaulersDream.WhyNotHauled.OnlyUnavailable>
+  <HaulersDream.WhyNotHauled.OnlyUnavailableMany>забрать могут только {0} и ещё {1}, но все спят, призваны или недоступны по другой причине</HaulersDream.WhyNotHauled.OnlyUnavailableMany>
+  <HaulersDream.WhyNotHauled.Waiting>ожидает, пока освободится {0}</HaulersDream.WhyNotHauled.Waiting>
+  <HaulersDream.WhyNotHauled.WaitingMany>ожидает, пока освободится {0} или кто-то из других носильщиков ({1})</HaulersDream.WhyNotHauled.WaitingMany>
+  <HaulersDream.Setting.ShowHaulReason>Показывать, почему выбранный предмет не переносят</HaulersDream.Setting.ShowHaulReason>
+  <HaulersDream.Setting.ShowHaulReason.Help>Добавляет в описание выбранного предмета строку о том, что мешает его перенести: заполненный склад, разрешённая зона или занятый носильщик. Для предметов, которые уже лежат на своём месте, ничего не показывается. Только отображение; поведение персонажей не меняется.</HaulersDream.Setting.ShowHaulReason.Help>
+</LanguageData>

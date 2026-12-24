@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HaulersDream.WhyNotHauled.Line>Transport: {0}</HaulersDream.WhyNotHauled.Line>
+  <HaulersDream.WhyNotHauled.Forbidden>verboten</HaulersDream.WhyNotHauled.Forbidden>
+  <HaulersDream.WhyNotHauled.Burning>brennt</HaulersDream.WhyNotHauled.Burning>
+  <HaulersDream.WhyNotHauled.Reserved>reserviert von {0}</HaulersDream.WhyNotHauled.Reserved>
+  <HaulersDream.WhyNotHauled.NeedsOrder>braucht zuerst einen Transportbefehl</HaulersDream.WhyNotHauled.NeedsOrder>
+  <HaulersDream.WhyNotHauled.KeptForBill>bleibt für einen unfertigen Auftrag an der Werkbank</HaulersDream.WhyNotHauled.KeptForBill>
+  <HaulersDream.WhyNotHauled.NoStorage>kein Lager oder Regal nimmt es an</HaulersDream.WhyNotHauled.NoStorage>
+  <HaulersDream.WhyNotHauled.WrongState>Lager nehmen diese Art von Gegenstand an, aber nicht diesen (Filter für Qualität, Trefferpunkte, Verwesung usw. prüfen)</HaulersDream.WhyNotHauled.WrongState>
+  <HaulersDream.WhyNotHauled.StorageFull>Lager ist voll oder blockiert ({0})</HaulersDream.WhyNotHauled.StorageFull>
+  <HaulersDream.WhyNotHauled.StoragePromised>der restliche Lagerplatz ist bereits für andere Ladungen vorgesehen</HaulersDream.WhyNotHauled.StoragePromised>
+  <HaulersDream.WhyNotHauled.Paused>pausiert für {0}, weil es immer wieder zurückkam oder nicht eingelagert werden konnte. Ein direkter Befehl funktioniert weiterhin.</HaulersDream.WhyNotHauled.Paused>
+  <HaulersDream.WhyNotHauled.NobodyAssigned>hier ist niemand zum Transportieren eingeteilt</HaulersDream.WhyNotHauled.NobodyAssigned>
+  <HaulersDream.WhyNotHauled.NoHands>kein Träger hier kann seine Hände benutzen</HaulersDream.WhyNotHauled.NoHands>
+  <HaulersDream.WhyNotHauled.ItemOutsideArea>außerhalb des erlaubten Bereichs der Träger</HaulersDream.WhyNotHauled.ItemOutsideArea>
+  <HaulersDream.WhyNotHauled.ItemUnreachable>kein Träger kann es sicher erreichen</HaulersDream.WhyNotHauled.ItemUnreachable>
+  <HaulersDream.WhyNotHauled.PrisonerFood>für Gefangene reserviert</HaulersDream.WhyNotHauled.PrisonerFood>
+  <HaulersDream.WhyNotHauled.StorageOutsideArea>Lager mit freiem Platz liegt außerhalb des erlaubten Bereichs der Träger</HaulersDream.WhyNotHauled.StorageOutsideArea>
+  <HaulersDream.WhyNotHauled.StorageUnreachable>kein Träger kann das Lager mit freiem Platz erreichen</HaulersDream.WhyNotHauled.StorageUnreachable>
+  <HaulersDream.WhyNotHauled.OnlyUnavailable>nur {0} kann es holen, schläft aber, ist eingezogen oder anderweitig nicht verfügbar</HaulersDream.WhyNotHauled.OnlyUnavailable>
+  <HaulersDream.WhyNotHauled.OnlyUnavailableMany>nur {0} und {1} weitere können es holen, aber alle schlafen, sind eingezogen oder anderweitig nicht verfügbar</HaulersDream.WhyNotHauled.OnlyUnavailableMany>
+  <HaulersDream.WhyNotHauled.Waiting>wartet, bis {0} dazu kommt</HaulersDream.WhyNotHauled.Waiting>
+  <HaulersDream.WhyNotHauled.WaitingMany>wartet, bis {0} oder einer von {1} weiteren Trägern dazu kommt</HaulersDream.WhyNotHauled.WaitingMany>
+  <HaulersDream.Setting.ShowHaulReason>Anzeigen, warum ein ausgewählter Gegenstand nicht transportiert wird</HaulersDream.Setting.ShowHaulReason>
+  <HaulersDream.Setting.ShowHaulReason.Help>Fügt der Beschreibung eines ausgewählten Gegenstands eine Zeile hinzu, die sagt, was den Transport verhindert, etwa volles Lager, ein erlaubter Bereich oder ein beschäftigter Träger. Bei bereits richtig gelagerten Gegenständen erscheint nichts. Nur Anzeige; das Verhalten der Figuren ändert sich nicht.</HaulersDream.Setting.ShowHaulReason.Help>
+</LanguageData>

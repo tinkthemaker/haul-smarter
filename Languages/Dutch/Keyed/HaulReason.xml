@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HaulersDream.WhyNotHauled.Line>Transport: {0}</HaulersDream.WhyNotHauled.Line>
+  <HaulersDream.WhyNotHauled.Forbidden>verboden</HaulersDream.WhyNotHauled.Forbidden>
+  <HaulersDream.WhyNotHauled.Burning>staat in brand</HaulersDream.WhyNotHauled.Burning>
+  <HaulersDream.WhyNotHauled.Reserved>gereserveerd door {0}</HaulersDream.WhyNotHauled.Reserved>
+  <HaulersDream.WhyNotHauled.NeedsOrder>heeft eerst een transportopdracht nodig</HaulersDream.WhyNotHauled.NeedsOrder>
+  <HaulersDream.WhyNotHauled.KeptForBill>blijft bij de werkbank voor een onvoltooide opdracht</HaulersDream.WhyNotHauled.KeptForBill>
+  <HaulersDream.WhyNotHauled.NoStorage>geen opslagplaats of plank accepteert het</HaulersDream.WhyNotHauled.NoStorage>
+  <HaulersDream.WhyNotHauled.WrongState>opslag accepteert dit soort voorwerp, maar dit exemplaar niet (controleer filters voor kwaliteit, conditie, bederf en dergelijke)</HaulersDream.WhyNotHauled.WrongState>
+  <HaulersDream.WhyNotHauled.StorageFull>opslag is vol of geblokkeerd ({0})</HaulersDream.WhyNotHauled.StorageFull>
+  <HaulersDream.WhyNotHauled.StoragePromised>de resterende opslagruimte is al toegezegd aan andere ladingen</HaulersDream.WhyNotHauled.StoragePromised>
+  <HaulersDream.WhyNotHauled.Paused>gepauzeerd voor {0}, omdat het steeds terugkwam of niet kon worden opgeborgen. Een directe opdracht werkt nog wel.</HaulersDream.WhyNotHauled.Paused>
+  <HaulersDream.WhyNotHauled.NobodyAssigned>niemand hier is aangewezen voor transport</HaulersDream.WhyNotHauled.NobodyAssigned>
+  <HaulersDream.WhyNotHauled.NoHands>geen enkele drager hier kan de handen gebruiken</HaulersDream.WhyNotHauled.NoHands>
+  <HaulersDream.WhyNotHauled.ItemOutsideArea>buiten het toegestane gebied van de dragers</HaulersDream.WhyNotHauled.ItemOutsideArea>
+  <HaulersDream.WhyNotHauled.ItemUnreachable>geen enkele drager kan het veilig bereiken</HaulersDream.WhyNotHauled.ItemUnreachable>
+  <HaulersDream.WhyNotHauled.PrisonerFood>gereserveerd voor gevangenen</HaulersDream.WhyNotHauled.PrisonerFood>
+  <HaulersDream.WhyNotHauled.StorageOutsideArea>opslag met ruimte ligt buiten het toegestane gebied van de dragers</HaulersDream.WhyNotHauled.StorageOutsideArea>
+  <HaulersDream.WhyNotHauled.StorageUnreachable>geen enkele drager kan de opslag met ruimte bereiken</HaulersDream.WhyNotHauled.StorageUnreachable>
+  <HaulersDream.WhyNotHauled.OnlyUnavailable>alleen {0} kan het ophalen, maar slaapt, is opgeroepen of is anderszins niet beschikbaar</HaulersDream.WhyNotHauled.OnlyUnavailable>
+  <HaulersDream.WhyNotHauled.OnlyUnavailableMany>alleen {0} en {1} anderen kunnen het ophalen, maar allen slapen, zijn opgeroepen of zijn anderszins niet beschikbaar</HaulersDream.WhyNotHauled.OnlyUnavailableMany>
+  <HaulersDream.WhyNotHauled.Waiting>wacht tot {0} eraan toekomt</HaulersDream.WhyNotHauled.Waiting>
+  <HaulersDream.WhyNotHauled.WaitingMany>wacht tot {0} of een van {1} andere dragers eraan toekomt</HaulersDream.WhyNotHauled.WaitingMany>
+  <HaulersDream.Setting.ShowHaulReason>Tonen waarom een geselecteerd voorwerp niet wordt vervoerd</HaulersDream.Setting.ShowHaulReason>
+  <HaulersDream.Setting.ShowHaulReason.Help>Voegt aan de beschrijving van een geselecteerd voorwerp een regel toe die zegt wat het vervoer tegenhoudt, zoals volle opslag, een toegestaan gebied of een drager die bezig is. Voorwerpen die al goed zijn opgeborgen tonen niets. Alleen weergave; het verandert niets aan wat pionnen doen.</HaulersDream.Setting.ShowHaulReason.Help>
+</LanguageData>

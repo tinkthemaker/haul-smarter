@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HaulersDream.WhyNotHauled.Line>Transport : {0}</HaulersDream.WhyNotHauled.Line>
+  <HaulersDream.WhyNotHauled.Forbidden>interdit</HaulersDream.WhyNotHauled.Forbidden>
+  <HaulersDream.WhyNotHauled.Burning>en feu</HaulersDream.WhyNotHauled.Burning>
+  <HaulersDream.WhyNotHauled.Reserved>réservé par {0}</HaulersDream.WhyNotHauled.Reserved>
+  <HaulersDream.WhyNotHauled.NeedsOrder>nécessite d'abord un ordre de transport</HaulersDream.WhyNotHauled.NeedsOrder>
+  <HaulersDream.WhyNotHauled.KeptForBill>gardé près de son établi pour une tâche inachevée</HaulersDream.WhyNotHauled.KeptForBill>
+  <HaulersDream.WhyNotHauled.NoStorage>aucune réserve ni étagère ne l'accepte</HaulersDream.WhyNotHauled.NoStorage>
+  <HaulersDream.WhyNotHauled.WrongState>le stockage accepte ce type d'objet, mais pas celui-ci (vérifiez les filtres de qualité, points de vie, pourriture, etc.)</HaulersDream.WhyNotHauled.WrongState>
+  <HaulersDream.WhyNotHauled.StorageFull>le stockage est plein ou bloqué ({0})</HaulersDream.WhyNotHauled.StorageFull>
+  <HaulersDream.WhyNotHauled.StoragePromised>l'espace de stockage restant est déjà promis à d'autres chargements</HaulersDream.WhyNotHauled.StoragePromised>
+  <HaulersDream.WhyNotHauled.Paused>en pause pendant {0}, car il revenait sans cesse ou ne pouvait pas être rangé. Un ordre direct fonctionne toujours.</HaulersDream.WhyNotHauled.Paused>
+  <HaulersDream.WhyNotHauled.NobodyAssigned>personne ici n'est affecté au transport</HaulersDream.WhyNotHauled.NobodyAssigned>
+  <HaulersDream.WhyNotHauled.NoHands>aucun transporteur ici ne peut se servir de ses mains</HaulersDream.WhyNotHauled.NoHands>
+  <HaulersDream.WhyNotHauled.ItemOutsideArea>hors de la zone autorisée des transporteurs</HaulersDream.WhyNotHauled.ItemOutsideArea>
+  <HaulersDream.WhyNotHauled.ItemUnreachable>aucun transporteur ne peut l'atteindre sans danger</HaulersDream.WhyNotHauled.ItemUnreachable>
+  <HaulersDream.WhyNotHauled.PrisonerFood>réservé aux prisonniers</HaulersDream.WhyNotHauled.PrisonerFood>
+  <HaulersDream.WhyNotHauled.StorageOutsideArea>le stockage disponible est hors de la zone autorisée des transporteurs</HaulersDream.WhyNotHauled.StorageOutsideArea>
+  <HaulersDream.WhyNotHauled.StorageUnreachable>aucun transporteur ne peut atteindre le stockage disponible</HaulersDream.WhyNotHauled.StorageUnreachable>
+  <HaulersDream.WhyNotHauled.OnlyUnavailable>{0} est seul à pouvoir le prendre, mais dort, est mobilisé ou indisponible</HaulersDream.WhyNotHauled.OnlyUnavailable>
+  <HaulersDream.WhyNotHauled.OnlyUnavailableMany>seuls {0} et {1} autres peuvent le prendre, mais tous dorment, sont mobilisés ou indisponibles</HaulersDream.WhyNotHauled.OnlyUnavailableMany>
+  <HaulersDream.WhyNotHauled.Waiting>en attente que {0} s'en occupe</HaulersDream.WhyNotHauled.Waiting>
+  <HaulersDream.WhyNotHauled.WaitingMany>en attente que {0} ou l'un des {1} autres transporteurs s'en occupe</HaulersDream.WhyNotHauled.WaitingMany>
+  <HaulersDream.Setting.ShowHaulReason>Afficher pourquoi un objet sélectionné n'est pas transporté</HaulersDream.Setting.ShowHaulReason>
+  <HaulersDream.Setting.ShowHaulReason.Help>Ajoute à la description d'un objet sélectionné une ligne indiquant ce qui empêche son transport, comme un stockage plein, une zone autorisée ou un transporteur occupé. Rien ne s'affiche pour les objets déjà bien rangés. Affichage seulement ; le comportement des personnages ne change pas.</HaulersDream.Setting.ShowHaulReason.Help>
+</LanguageData>

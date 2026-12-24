@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HaulersDream.WhyNotHauled.Line>運搬: {0}</HaulersDream.WhyNotHauled.Line>
+  <HaulersDream.WhyNotHauled.Forbidden>使用禁止</HaulersDream.WhyNotHauled.Forbidden>
+  <HaulersDream.WhyNotHauled.Burning>燃えている</HaulersDream.WhyNotHauled.Burning>
+  <HaulersDream.WhyNotHauled.Reserved>{0}が予約済み</HaulersDream.WhyNotHauled.Reserved>
+  <HaulersDream.WhyNotHauled.NeedsOrder>先に運搬指示が必要</HaulersDream.WhyNotHauled.NeedsOrder>
+  <HaulersDream.WhyNotHauled.KeptForBill>未完成の作業のため作業台のそばに保管中</HaulersDream.WhyNotHauled.KeptForBill>
+  <HaulersDream.WhyNotHauled.NoStorage>受け入れる備蓄ゾーンや棚がない</HaulersDream.WhyNotHauled.NoStorage>
+  <HaulersDream.WhyNotHauled.WrongState>備蓄先はこの種類を受け入れるが、この品は対象外（品質、耐久度、腐敗などのフィルターを確認）</HaulersDream.WhyNotHauled.WrongState>
+  <HaulersDream.WhyNotHauled.StorageFull>備蓄先が満杯か塞がっている（{0}）</HaulersDream.WhyNotHauled.StorageFull>
+  <HaulersDream.WhyNotHauled.StoragePromised>残りの備蓄スペースは他の荷物に割り当て済み</HaulersDream.WhyNotHauled.StoragePromised>
+  <HaulersDream.WhyNotHauled.Paused>何度も戻ってきたか収納できなかったため、{0}の間停止中。直接指示すれば運搬できます。</HaulersDream.WhyNotHauled.Paused>
+  <HaulersDream.WhyNotHauled.NobodyAssigned>ここには運搬担当者がいない</HaulersDream.WhyNotHauled.NobodyAssigned>
+  <HaulersDream.WhyNotHauled.NoHands>ここには手を使える運搬担当者がいない</HaulersDream.WhyNotHauled.NoHands>
+  <HaulersDream.WhyNotHauled.ItemOutsideArea>運搬担当者の制限エリアの外にある</HaulersDream.WhyNotHauled.ItemOutsideArea>
+  <HaulersDream.WhyNotHauled.ItemUnreachable>安全にたどり着ける運搬担当者がいない</HaulersDream.WhyNotHauled.ItemUnreachable>
+  <HaulersDream.WhyNotHauled.PrisonerFood>囚人用に確保されている</HaulersDream.WhyNotHauled.PrisonerFood>
+  <HaulersDream.WhyNotHauled.StorageOutsideArea>空きのある備蓄先が運搬担当者の制限エリアの外にある</HaulersDream.WhyNotHauled.StorageOutsideArea>
+  <HaulersDream.WhyNotHauled.StorageUnreachable>空きのある備蓄先にたどり着ける運搬担当者がいない</HaulersDream.WhyNotHauled.StorageUnreachable>
+  <HaulersDream.WhyNotHauled.OnlyUnavailable>運べるのは{0}だけだが、睡眠中、徴兵中、または他の理由で動けない</HaulersDream.WhyNotHauled.OnlyUnavailable>
+  <HaulersDream.WhyNotHauled.OnlyUnavailableMany>運べるのは{0}と他{1}人だけだが、全員が睡眠中、徴兵中、または他の理由で動けない</HaulersDream.WhyNotHauled.OnlyUnavailableMany>
+  <HaulersDream.WhyNotHauled.Waiting>{0}の手が空くのを待っている</HaulersDream.WhyNotHauled.Waiting>
+  <HaulersDream.WhyNotHauled.WaitingMany>{0}または他{1}人の運搬担当者の手が空くのを待っている</HaulersDream.WhyNotHauled.WaitingMany>
+  <HaulersDream.Setting.ShowHaulReason>選択したアイテムが運搬されない理由を表示</HaulersDream.Setting.ShowHaulReason>
+  <HaulersDream.Setting.ShowHaulReason.Help>選択したアイテムの説明に、運搬を妨げている原因（満杯の備蓄先、制限エリア、担当者が作業中など）を示す行を追加します。すでに適切に保管されているアイテムには何も表示されません。表示のみで、ポーンの行動は変わりません。</HaulersDream.Setting.ShowHaulReason.Help>
+</LanguageData>
