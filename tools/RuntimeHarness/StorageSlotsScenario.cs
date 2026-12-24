@@ -480,7 +480,7 @@ namespace HaulersDream.RuntimeHarness
             var type = FindType(typeName);
             var info = target == null ? null : Harmony.GetPatchInfo(target);
             var patches = prefix ? info?.Prefixes : info?.Postfixes;
-            bool exact = type.Assembly == production && patches?.Count(p => p.owner == "giwaffed.HaulersDream"
+            bool exact = type.Assembly == production && patches?.Count(p => p.owner == "tinkthemaker.HaulersDream"
                 && p.PatchMethod.DeclaringType == type && p.PatchMethod.Name == (prefix ? "Prefix" : "Postfix")
                 && p.PatchMethod.Module.Assembly == production) == 1;
             Require("patch-" + id, exact, "target=" + target + "; patch=" + typeName + "; assembly=" + production.FullName

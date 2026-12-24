@@ -2,7 +2,7 @@
 <ModMetaData>
   <name>Hauler's Dream</name>
   <author>I'm A Giraffe</author>
-  <packageId>giwaffed.HaulersDream</packageId>
+  <packageId>tinkthemaker.HaulersDream</packageId>
   <modVersion IgnoreIfNoMatchingField="True">1.25.0</modVersion>
   <url>https://github.com/refzlund/haulers-dream</url>
   <supportedVersions>
@@ -25,6 +25,10 @@
          Soft rule: it only orders HD after CE when CE is installed, and never requires CE. -->
     <li>CETeam.CombatExtended</li>
   </loadAfter>
+  <!-- The original mod. Both ship the same assembly and type names, so only one may be active. -->
+  <incompatibleWith>
+    <li>giwaffed.HaulersDream</li>
+  </incompatibleWith>
   <description>Colonists use their inventories smartly when moving items, and carry out their tasks more efficiently: fewer round-trips, less walking back and forth, more time actually working.
 
 Also adds small micro-management improvements that build on these changes.

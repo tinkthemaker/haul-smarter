@@ -282,7 +282,7 @@ namespace HaulersDream.RuntimeHarness
             Bg01Observers.RequireExactPatch(typeof(JobDriver_DoBill).GetMethod("MakeNewToils", BindingFlags.NonPublic | BindingFlags.Instance),
                 "prefix", "net.avilmask.rimworld.mod.CommonSense", csPatch, "Prefix");
             Bg01Observers.RequireExactPatch(typeof(WorkGiver_DoBill).GetMethod("JobOnThing"),
-                "postfix", "giwaffed.HaulersDream", hdPatch, "Postfix");
+                "postfix", "tinkthemaker.HaulersDream", hdPatch, "Postfix");
         }
 
         private int CountInventory(ThingDef def) => cook.inventory.innerContainer.Where(x => x.def == def).Sum(x => x.stackCount);

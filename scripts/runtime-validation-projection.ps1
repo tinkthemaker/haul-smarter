@@ -195,8 +195,8 @@ function Test-ProjectionPatchInventory($P,$Problems) {
         $Problems.Add('CAP02 HD patch tokens have not been independently reviewed for this product module.');return
     }
     $taskExpected=@(
-        ('RimWorld.StoreUtility.IsGoodStoreCell <- giwaffed.HaulersDream:HaulersDream.Patch_IsGoodStoreCell_HonourCommitments.Postfix;kind=Postfix;mvid='+$taskMvid+';token=100665072'),
-        ('RimWorld.StoreUtility.IsGoodStoreCell <- giwaffed.HaulersDream:HaulersDream.HDLog.UniversalExceptionFinalizer;kind=Finalizer;mvid='+$taskMvid+';token=100664009')
+        ('RimWorld.StoreUtility.IsGoodStoreCell <- tinkthemaker.HaulersDream:HaulersDream.Patch_IsGoodStoreCell_HonourCommitments.Postfix;kind=Postfix;mvid='+$taskMvid+';token=100665072'),
+        ('RimWorld.StoreUtility.IsGoodStoreCell <- tinkthemaker.HaulersDream:HaulersDream.HDLog.UniversalExceptionFinalizer;kind=Finalizer;mvid='+$taskMvid+';token=100664009')
     )
     if($P.patchInventory.Count-ne2){$Problems.Add('CAP02 requires exactly the two reviewed native HD patch registrations.')}
     foreach($taskPatch in $taskExpected){if(@($P.patchInventory|Where-Object{$_-ceq$taskPatch}).Count-ne1){$Problems.Add('CAP02 lacks a unique exact reviewed patch owner/target/method/kind/module/token: '+$taskPatch)}}

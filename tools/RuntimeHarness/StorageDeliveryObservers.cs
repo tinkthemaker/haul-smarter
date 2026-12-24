@@ -64,7 +64,7 @@ namespace HaulersDream.RuntimeHarness
             HarmonyMethod Hook(string name)
             {
                 if (name == null) return null;
-                return new HarmonyMethod(typeof(StorageDeliveryObservers), name) { priority = Priority.Last, after = new[] { "giwaffed.HaulersDream" } };
+                return new HarmonyMethod(typeof(StorageDeliveryObservers), name) { priority = Priority.Last, after = new[] { "tinkthemaker.HaulersDream" } };
             }
             harmony.Patch(target, Hook(prefix), Hook(postfix), null, Hook(finalizer));
             targets.Add(target);

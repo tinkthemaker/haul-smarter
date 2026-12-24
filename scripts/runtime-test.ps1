@@ -471,8 +471,8 @@ if ($Action -eq 'Prepare') {
         $taskMods.Add([pscustomobject]@{ packageId = 'adaptive.storage.framework'; rootPath = $taskAsfRoot })
         $taskMods.Add([pscustomobject]@{ packageId = 'sbz.neatstorage'; rootPath = $taskNeatRoot })
     }
-    $taskMods.Add([pscustomobject]@{ packageId = 'giwaffed.haulersdream'; rootPath = $taskHdDestination })
-    $taskMods.Add([pscustomobject]@{ packageId = 'giwaffed.haulersdream.runtimeharness'; rootPath = $taskHarnessRoot })
+    $taskMods.Add([pscustomobject]@{ packageId = 'tinkthemaker.haulersdream'; rootPath = $taskHdDestination })
+    $taskMods.Add([pscustomobject]@{ packageId = 'tinkthemaker.haulersdream.runtimeharness'; rootPath = $taskHarnessRoot })
     $taskKnownExpansions = @()
     foreach ($taskDataDir in Get-ChildItem -LiteralPath (Join-Path $taskRuntime 'Data') -Directory) {
         if ($taskDataDir.Name -eq 'Core') { continue }

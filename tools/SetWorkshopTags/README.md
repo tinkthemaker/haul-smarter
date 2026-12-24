@@ -38,21 +38,20 @@ Prerequisites:
 ```sh
 dotnet build tools/SetWorkshopTags/SetWorkshopTags.csproj -c Release
 cd tools/SetWorkshopTags/bin/Release
-./SetWorkshopTags.exe                       # defaults: item 3742459652, tags "Mod" "1.6"
-./SetWorkshopTags.exe 3742459652 Mod 1.6    # explicit
-./SetWorkshopTags.exe 3742459652 Mod 1.6 1.7  # e.g. when adding a new game version later
+./SetWorkshopTags.exe <publishedFileId>          # default tags: "Mod" "1.7"
+./SetWorkshopTags.exe <publishedFileId> Mod 1.7  # explicit
 ```
 
 Verify afterwards (tags are metadata, so `time_updated` will NOT change):
 
 ```sh
 curl -s -X POST "https://api.steampowered.com/ISteamRemoteStorage/GetPublishedFileDetails/v1/" \
-  -d 'itemcount=1&publishedfileids[0]=3742459652' | python -m json.tool | grep -A6 '"tags"'
+  -d 'itemcount=1&publishedfileids[0]=<publishedFileId>' | python -m json.tool | grep -A6 '"tags"'
 ```
 
 ## Notes
 
 - The `.csproj` references RimWorld at `C:\Steam\steamapps\common\RimWorld` (this machine's install).
   Adjust the two `HintPath`/`None Include` paths if RimWorld lives elsewhere.
-- Exit codes: `0` OK, `2` Init failed, `3` SetItemTags rejected (invalid tag for the app),
+- Exit codes: `0` OK, `1` missing item id, `2` Init failed, `3` SetItemTags rejected (invalid tag for the app),
   `4` timeout/IO, `5` Steam returned a non-OK result, `6` client not logged on (offline).

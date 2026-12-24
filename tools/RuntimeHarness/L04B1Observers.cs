@@ -43,7 +43,7 @@ namespace HaulersDream.RuntimeHarness
         {
             if (target == null) throw new MissingMethodException("B1 observation target missing.");
             HarmonyMethod Hook(string name) => name == null ? null : new HarmonyMethod(typeof(L04B1Observers), name)
-                { priority = Priority.Last, after = new[] { "giwaffed.HaulersDream" } };
+                { priority = Priority.Last, after = new[] { "tinkthemaker.HaulersDream" } };
             targets.Add(target);
             harmony.Patch(target, Hook(pre), Hook(post), null, Hook(fin));
             var installed = Harmony.GetPatchInfo(target);

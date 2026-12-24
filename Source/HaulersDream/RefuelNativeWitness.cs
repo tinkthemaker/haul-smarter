@@ -67,7 +67,7 @@ namespace HaulersDream
 			MethodInfo methodInfo = AccessTools.Method(owner, name);
 			foreach (Patch item in readOnlyCollection)
 			{
-				if (item.owner == "giwaffed.HaulersDream" && item.PatchMethod == methodInfo)
+				if (item.owner == HaulersDreamMod.HarmonyId && item.PatchMethod == methodInfo)
 				{
 					return true;
 				}

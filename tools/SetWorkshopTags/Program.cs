@@ -10,8 +10,8 @@ namespace SetWorkshopTags
     /// Sets the Steam Workshop display tags on a published item via the Steamworks SetItemTags API.
     /// SetItemTags REPLACES the full tag set, so pass every tag you want.
     ///
-    /// Usage:  SetWorkshopTags.exe [publishedFileId] [tag1 tag2 ...]
-    /// Default: publishedFileId 3742459652, tags "Mod" "1.6" (Hauler's Dream).
+    /// Usage:  SetWorkshopTags.exe <publishedFileId> [tag1 tag2 ...]
+    /// The item id is required. Default tags: "Mod" "1.7".
     ///
     /// Requires: the Steam client running and logged into the account that OWNS the item, and
     /// steam_api64.dll + steam_appid.txt (294100) sitting next to this exe. No content is
@@ -20,8 +20,7 @@ namespace SetWorkshopTags
     internal static class Program
     {
         private const uint AppId = 294100; // RimWorld
-        private const ulong DefaultFileId = 3742459652UL;
-        private static readonly string[] DefaultTags = { "Mod", "1.6" };
+        private static readonly string[] DefaultTags = { "Mod", "1.7" };
 
         private static volatile bool _done;
         private static SubmitItemUpdateResult_t _result;
@@ -30,17 +29,13 @@ namespace SetWorkshopTags
 
         private static int Main(string[] args)
         {
-            ulong fileId = DefaultFileId;
             var tags = new List<string>();
-            if (args != null && args.Length > 0 && ulong.TryParse(args[0], out var parsed))
+            if (args == null || args.Length == 0 || !ulong.TryParse(args[0], out ulong fileId))
             {
-                fileId = parsed;
-                for (int i = 1; i < args.Length; i++) tags.Add(args[i]);
+                Console.Error.WriteLine("Usage: SetWorkshopTags.exe <publishedFileId> [tag1 tag2 ...]");
+                return 1;
             }
-            else if (args != null)
-            {
-                tags.AddRange(args); // all args are tags; keep default file id
-            }
+            for (int i = 1; i < args.Length; i++) tags.Add(args[i]);
             if (tags.Count == 0) tags.AddRange(DefaultTags);
 
             Console.WriteLine($"Setting tags on item {fileId} (app {AppId}): [{string.Join(", ", tags)}]");

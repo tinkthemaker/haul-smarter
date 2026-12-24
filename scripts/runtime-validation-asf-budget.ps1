@@ -282,8 +282,8 @@ function Get-ABPatchCatalog {
     return @(
         'Verse.GridsUtility.GetMaxItemsAllowedInCell <- adaptive.storage.framework:AdaptiveStorage.HarmonyPatches.StorageLimit.Transpiler;kind=Transpiler;mvid=d7c605b3-e59a-4b26-af97-594bc5417053;token=100664475',
         'RimWorld.StoreUtility.NoStorageBlockersIn <- adaptive.storage.framework:AdaptiveStorage.HarmonyPatches.StoreUtilityPatches+FixMissingValidStackDestinationCheck.Transpiler;kind=Transpiler;mvid=d7c605b3-e59a-4b26-af97-594bc5417053;token=100666382',
-        'RimWorld.StoreUtility.IsGoodStoreCell <- giwaffed.HaulersDream:HaulersDream.Patch_IsGoodStoreCell_HonourCommitments.Postfix;kind=Postfix;mvid=e52f9ce7-fd03-4a99-895a-858063863298;token=100665072',
-        'RimWorld.StoreUtility.IsGoodStoreCell <- giwaffed.HaulersDream:HaulersDream.HDLog.UniversalExceptionFinalizer;kind=Finalizer;mvid=e52f9ce7-fd03-4a99-895a-858063863298;token=100664009',
+        'RimWorld.StoreUtility.IsGoodStoreCell <- tinkthemaker.HaulersDream:HaulersDream.Patch_IsGoodStoreCell_HonourCommitments.Postfix;kind=Postfix;mvid=e52f9ce7-fd03-4a99-895a-858063863298;token=100665072',
+        'RimWorld.StoreUtility.IsGoodStoreCell <- tinkthemaker.HaulersDream:HaulersDream.HDLog.UniversalExceptionFinalizer;kind=Finalizer;mvid=e52f9ce7-fd03-4a99-895a-858063863298;token=100664009',
         'RimWorld.StoreUtility.TryFindBestBetterStoreCellForWorker <- adaptive.storage.framework:AdaptiveStorage.HarmonyPatches.StoreUtilityPatches+PreventStorageLookupFaster.Prefix;kind=Prefix;mvid=d7c605b3-e59a-4b26-af97-594bc5417053;token=100666381'
     )
 }
@@ -298,7 +298,7 @@ function Get-ABGlobalAssertions($Value,$Problems){
     $map=Get-ABOne $Value.assertions id real-map-initialized $Problems
     if($null-ne$map){if($map.observed-cnotmatch'^size=\(([1-9][0-9]*), 1, ([1-9][0-9]*)\); maps=([1-9][0-9]*)$'){$Problems.Add('CAP03-B actual initialized map dimensions/count malformed.')}else{$sx=0;$sz=0;$maps=0;$ax=$Matches[1];$az=$Matches[2];$am=$Matches[3];if(-not[int]::TryParse($ax,[ref]$sx) -or -not[int]::TryParse($az,[ref]$sz) -or -not[int]::TryParse($am,[ref]$maps) -or $maps-ne$Value.storageProjectionBudget.gameMapIds.Count){$Problems.Add('CAP03-B map census/dimension exceeds native range or differs.')}else{$xy=Read-ABCell $Value.storageProjectionBudget.initialPhysical.cell $Problems;if($null-ne$xy -and ($xy.x-ne[math]::Floor($sx/2) -or $xy.z-ne[math]::Floor($sz/2) -or $xy.x-lt10 -or $xy.z-lt8 -or $xy.x+10-ge$sx -or $xy.z+8-ge$sz)){$Problems.Add('CAP03-B scene is not the bounded native map-center fixture.')}}};$result.Add([pscustomobject]@{id='real-map-initialized';observed=$map.observed})}
     $result.Add([pscustomobject]@{id='exact-active-mod-count';observed='actual=6; expected=6'})
-    $mods=@(@('brrainz.harmony','Mods/Harmony'),@('ludeon.rimworld','Data/Core'),@('adaptive.storage.framework','Mods/AdaptiveStorageFramework'),@('sbz.neatstorage','Mods/NeatStorage'),@('giwaffed.haulersdream','Mods/HaulersDream'),@('giwaffed.haulersdream.runtimeharness','Mods/HaulersDreamRuntimeHarness'))
+    $mods=@(@('brrainz.harmony','Mods/Harmony'),@('ludeon.rimworld','Data/Core'),@('adaptive.storage.framework','Mods/AdaptiveStorageFramework'),@('sbz.neatstorage','Mods/NeatStorage'),@('tinkthemaker.haulersdream','Mods/HaulersDream'),@('tinkthemaker.haulersdream.runtimeharness','Mods/HaulersDreamRuntimeHarness'))
     if($Value.mods.Count-ne6){$Problems.Add('CAP03-B requires exactly six active mods.')}
     for($i=0;$i-lt6;$i++){$mod=$mods[$i];$root=($runtime+'/'+$mod[1]).Replace('/','\');if($i-ge$Value.mods.Count -or $Value.mods[$i].packageId-cne$mod[0] -or $Value.mods[$i].rootPath-cne$root){$Problems.Add('CAP03-B actual package/root order differs.')};$result.Add([pscustomobject]@{id='mod-order-root-'+$i;observed=$mod[0]+' @ '+$root})}
     $catalog=Get-ABAssemblyCatalog

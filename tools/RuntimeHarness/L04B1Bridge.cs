@@ -58,7 +58,7 @@ namespace HaulersDream.RuntimeHarness
             foreach (var patchType in new[] { "HaulersDream.Patch_WorkGiver_HaulGeneral_BulkHaul", "HaulersDream.Patch_WorkGiver_HaulGeneral_ChurnBackoff" })
             {
                 var method = AccessTools.Method(TypeNamed(patchType), "Postfix");
-                if (patches == null || !patches.Postfixes.Any(p => p.owner == "giwaffed.HaulersDream" && p.PatchMethod == method && method.Module.Assembly == Bulk.Assembly))
+                if (patches == null || !patches.Postfixes.Any(p => p.owner == "tinkthemaker.HaulersDream" && p.PatchMethod == method && method.Module.Assembly == Bulk.Assembly))
                     throw new MissingMethodException("Actual automatic production postfix absent: " + patchType);
                 Bindings.Add("installed=" + patchType + ".Postfix;token=" + method.MetadataToken + ";mvid=" + method.Module.ModuleVersionId);
             }

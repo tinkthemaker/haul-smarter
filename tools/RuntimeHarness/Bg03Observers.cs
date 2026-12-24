@@ -15,7 +15,7 @@ namespace HaulersDream.RuntimeHarness
     internal sealed class Bg03Observers : IDisposable
     {
         private const string Owner = "HaulersDream.RuntimeHarness.BG03P1.observers";
-        private const string HdOwner = "giwaffed.HaulersDream";
+        private const string HdOwner = "tinkthemaker.HaulersDream";
         private static Bg03Observers current;
         private readonly Harmony harmony = new Harmony(Owner);
         private readonly Bg03Scenario scenario;

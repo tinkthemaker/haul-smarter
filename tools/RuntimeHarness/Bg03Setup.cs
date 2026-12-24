@@ -245,7 +245,7 @@ namespace HaulersDream.RuntimeHarness
             Bg03Observers.RequireExactPatch(typeof(JobDriver_DoBill).GetMethod("MakeNewToils", BindingFlags.NonPublic | BindingFlags.Instance),
                 "prefix", "net.avilmask.rimworld.mod.CommonSense", csPatch, "Prefix");
             Bg03Observers.RequireExactPatch(typeof(WorkGiver_DoBill).GetMethod("JobOnThing"),
-                "postfix", "giwaffed.HaulersDream", hdPatch, "Postfix");
+                "postfix", "tinkthemaker.HaulersDream", hdPatch, "Postfix");
         }
 
 

@@ -89,7 +89,8 @@ jobs:
           username: ${{ secrets.STEAM_USERNAME }}
           configVdf: ${{ secrets.STEAM_CONFIG_VDF }}
           appId: 294100
-          publishedFileId: 3742459652
+          # This mod's own Workshop item, set as a repository variable once that page exists.
+          publishedFileId: ${{ vars.WORKSHOP_FILE_ID }}
           path: dist/HaulersDream
           changeNote: ${{ steps.notes.outputs.note }}
 
