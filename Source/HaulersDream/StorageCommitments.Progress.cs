@@ -30,7 +30,8 @@ namespace HaulersDream
             // An escaping compatibility exception keeps the conservative reservation.
             var result = StorageResourceAllocator.Allocate(cells, baseline, requests, compatible, eligible,
                 new StorageAllocationOptions(options.ObservationComplete, maximum, 4096,
-                    work.Lane == StorageWorkLane.Mandatory || work.Entry?.Larger == true ? 512 : 256));
+                    work.Lane == StorageWorkLane.Mandatory || work.Entry?.Larger == true ? 512 : 256,
+                    options.SettleForPartial));
             charge.Returned(result.Work);
             work.Attempts[(int)StorageWorkKind.Matching] -= maximum - result.Work;
             if (result.Status == StorageAllocationStatus.BudgetExhausted && work.Entry != null)

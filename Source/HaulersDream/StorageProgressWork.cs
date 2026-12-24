@@ -365,7 +365,7 @@ namespace HaulersDream
                 var owner = StorageWorkFor(map);
                 if (owner != null) owner.FairGroup = null;
                 var next = owner?.Queue.TakeTurn();
-                if (!(next?.Group is ISlotGroup group)) continue;
+                if (!(next?.Group is ISlotGroup group) || !next.DueAt(Find.TickManager.TicksGame)) continue;
                 owner.FairGroup = group;
                 StorageCommitments.ContinueStorageGroup(owner, next, group);
             }

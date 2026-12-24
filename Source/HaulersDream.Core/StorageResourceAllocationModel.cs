@@ -118,12 +118,16 @@ namespace HaulersDream.Core
         public int MaximumWork { get; }
         public int MaximumNewSlots { get; }
         public int MaximumRequests { get; }
+        /// <summary>Rearranging only improves an already valid answer. When set, stop rearranging while there is
+        /// still budget to finish, so crowded storage gives a cautious answer instead of none at all.</summary>
+        public bool SettleForPartial { get; }
         public StorageAllocationOptions(bool observationComplete = true, int maximumWork = 100000,
-            int maximumNewSlots = 4096, int maximumRequests = 256)
+            int maximumNewSlots = 4096, int maximumRequests = 256, bool settleForPartial = false)
         {
             if (maximumWork <= 0 || maximumNewSlots <= 0 || maximumRequests <= 0) throw new ArgumentOutOfRangeException();
             ObservationComplete = observationComplete; MaximumWork = maximumWork;
             MaximumNewSlots = maximumNewSlots; MaximumRequests = maximumRequests;
+            SettleForPartial = settleForPartial;
         }
     }
 

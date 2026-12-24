@@ -139,6 +139,7 @@ namespace HaulersDream.Core
                     var order = Enumerable.Range(0, demands.Count).OrderBy(i => demands[i].Cells.Count).ThenBy(i => i).ToArray();
                     foreach (int i in order)
                     {
+                        if (options.SettleForPartial && work > options.MaximumWork / 2) break;
                         while (Remaining(i) > 0)
                         {
                             Step();
@@ -149,7 +150,7 @@ namespace HaulersDream.Core
                             {
                                 // Reassign only tentative top-ups/tails. Published leases remain
                                 // fixed, and constrained cell matching is still the final fallback.
-                                Fill(i, Remaining(i), new HashSet<Resource>(), 0);
+                                FillReassigning(i, Remaining(i), null);
                                 if (Remaining(i) == 0) break;
                                 cell = FindVacancy(i, true);
                                 if (cell == null && EmptyTentativeSlot(i)) cell = FindVacancy(i, true);
@@ -289,6 +290,33 @@ namespace HaulersDream.Core
                 }
                 return wanted - left;
             }
+            private int FillReassigning(int i, int wanted, Resource excluded)
+            {
+                int left = wanted;
+                if (!AnyRoomLeft(excluded)) return 0;
+                while (left > 0)
+                {
+                    // Dead ends hold only until something moves, so each round that made progress starts clean.
+                    var blocked = new HashSet<Resource>();
+                    if (excluded != null) blocked.Add(excluded);
+                    int moved = Fill(i, left, blocked, 0);
+                    if (moved <= 0) break;
+                    left -= moved;
+                }
+                return wanted - left;
+            }
+            // Every chain of moves ends by using free room somewhere, so without any there is nothing to search.
+            private bool AnyRoomLeft(Resource excluded)
+            {
+                if (AnyFreeSlot()) return true;
+                foreach (var node in resources) { Step(); if (node != excluded && node.Free > 0) return true; }
+                return false;
+            }
+            private bool AnyFreeSlot()
+            {
+                foreach (var cell in cells) { Step(); if (cell.FreeSlots > 0) return true; }
+                return false;
+            }
             private int Fill(int i, int wanted, HashSet<Resource> blocked, int depth)
             {
                 if (wanted <= 0) return 0;
@@ -310,6 +338,7 @@ namespace HaulersDream.Core
                     var node = resources[n];
                     if (blocked.Contains(node) || !Eligible(i, node)) continue;
                     blocked.Add(node);
+                    int before = left;
                     foreach (var pair in node.NewUnits.OrderBy(p => p.Key).ToArray())
                     {
                         Step();
@@ -320,7 +349,9 @@ namespace HaulersDream.Core
                         Add(node, i, moved); left -= moved;
                         if (left == 0) break;
                     }
-                    blocked.Remove(node);
+                    // Nothing here could move, by any route. Leave it blocked: trying it again from every other
+                    // node makes the search exponential, and it ran out of budget whenever storage was short.
+                    if (left != before) blocked.Remove(node);
                     if (left == 0) break;
                 }
                 return wanted - left;
@@ -357,12 +388,11 @@ namespace HaulersDream.Core
                     var node = resources[n];
                     if (node.Fixed || node.Kind != StorageAllocationResourceKind.VacantSlot
                         || !demands[request].Cells.Contains(node.Cell.Value.Key)) continue;
-                    var blocked = new HashSet<Resource> { node };
                     foreach (var pair in node.NewUnits.OrderBy(p => p.Key).ToArray())
                     {
                         Step();
                         if (pair.Value <= 0) continue;
-                        int moved = Fill(pair.Key, pair.Value, blocked, 0);
+                        int moved = FillReassigning(pair.Key, pair.Value, node);
                         node.NewUnits[pair.Key] -= moved; node.Free += moved;
                     }
                     if (node.Free == node.Limit) return true;
@@ -382,17 +412,19 @@ namespace HaulersDream.Core
                 }
                 var free = FindFreeCell(request);
                 if (free != null) return free;
-                if (!reassign) return null;
+                if (!reassign || !AnyFreeSlot()) return null;
+                // Shared by every attempt: a failed one changes nothing, so its dead ends stay dead.
+                var tried = new HashSet<Cell>();
                 foreach (var cell in cells)
-                    if (demands[request].Cells.Contains(cell.Value.Key) && MakeVacancy(cell, new HashSet<Cell>())) return cell;
+                    if (demands[request].Cells.Contains(cell.Value.Key) && MakeVacancy(cell, tried, 0)) return cell;
                 return null;
             }
-            private bool MakeVacancy(Cell wanted, HashSet<Cell> path)
+            private bool MakeVacancy(Cell wanted, HashSet<Cell> tried, int depth)
             {
                 Step();
                 if (wanted.FreeSlots > 0) return true;
-                if (path.Count >= options.MaximumRequests) throw new WorkExhausted();
-                if (!path.Add(wanted)) return false;
+                if (depth >= options.MaximumRequests) throw new WorkExhausted();
+                if (!tried.Add(wanted)) return false;
                 foreach (var node in resources)
                 {
                     Step();
@@ -400,16 +432,16 @@ namespace HaulersDream.Core
                     foreach (var alternative in cells)
                     {
                         Step();
-                        if (path.Contains(alternative)) continue;
+                        if (tried.Contains(alternative)) continue;
                         bool all = true;
                         foreach (var pair in node.NewUnits)
                         { Step(); if (pair.Value > 0 && !demands[pair.Key].Cells.Contains(alternative.Value.Key)) { all = false; break; } }
-                        if (!all || !MakeVacancy(alternative, path)) continue;
+                        if (!all || !MakeVacancy(alternative, tried, depth + 1)) continue;
                         wanted.FreeSlots++; alternative.FreeSlots--; node.Cell = alternative;
-                        path.Remove(wanted); return true;
+                        return true;
                     }
                 }
-                path.Remove(wanted); return false;
+                return false;
             }
         }
     }

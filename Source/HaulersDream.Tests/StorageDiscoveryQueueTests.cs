@@ -47,5 +47,19 @@ namespace HaulersDream.Tests
             q.Complete(a, e.RequestVersion); q.Remove(a);
             Assert.That(q.Count, Is.EqualTo(1)); Assert.That(q.TakeTurn().Group, Is.SameAs(b));
         }
+
+        [Test]
+        public void ARequestThatKeepsFailingIsRetriedOnlyNowAndThen()
+        {
+            var queue = new StorageProgressQueue(); var group = new object();
+            queue.Request(group);
+            int spent = 0;
+            for (int tick = 1; tick <= 6000; tick++) if (queue.TakeTurn().DueAt(tick)) spent++;
+            Assert.That(spent, Is.InRange(StorageProgressQueue.Entry.QuickTurns, StorageProgressQueue.Entry.QuickTurns + 100));
+            // A new request after completion searches quickly again.
+            queue.Complete(group, queue.Get(group).RequestVersion);
+            queue.Request(group);
+            Assert.That(queue.TakeTurn().DueAt(6001), Is.True);
+        }
     }
 }

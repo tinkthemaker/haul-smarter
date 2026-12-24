@@ -177,6 +177,31 @@ namespace HaulersDream
         }
     }
 
+    /// <summary>
+    /// Marks the "does this item have a haul job?" probe. To pick an item, the game asks that of every closer
+    /// candidate it meets, and the stock answer builds the whole job and throws it away. Planning a full bulk
+    /// sweep each time froze large colonies for over a second per decision. A sweep only ever replaces a haul
+    /// that already exists, so leaving it out of the probe cannot change the answer; the item finally chosen
+    /// still gets its sweep from the real JobOnThing call.
+    /// </summary>
+    [HarmonyPatch(typeof(WorkGiver_Scanner), nameof(WorkGiver_Scanner.HasJobOnThing))]
+    internal static class Patch_WorkGiver_Scanner_HaulProbe
+    {
+        [ThreadStatic] private static bool probing;
+        internal static bool Probing => probing;
+
+        private static void Prefix(out bool __state)
+        {
+            __state = !probing;
+            if (__state) probing = true;
+        }
+
+        private static void Finalizer(bool __state)
+        {
+            if (__state) probing = false;
+        }
+    }
+
     [HarmonyPatch(typeof(StoreUtility), nameof(StoreUtility.TryFindBestBetterStoreCellFor))]
     internal static class Patch_StorageQuery_SearchScope
     {

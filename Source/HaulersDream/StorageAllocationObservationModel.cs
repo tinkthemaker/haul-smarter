@@ -57,13 +57,15 @@ namespace HaulersDream
         internal int Demands { get; }
         internal int StartMember { get; }
         internal int StartCell { get; }
+        /// <summary>Stop looking once a parcel has this many cells to choose from; 0 looks at all of them.</summary>
+        internal int ChoicesPerDemand { get; }
         internal StorageAllocationObservationLimits(int members = 64, int cells = 200, int gridThings = 4096,
-            int predicates = 8192, int demands = 256, int startMember = 0, int startCell = 0)
+            int predicates = 8192, int demands = 256, int startMember = 0, int startCell = 0, int choicesPerDemand = 0)
         {
-            if (members <= 0 || cells <= 0 || gridThings <= 0 || predicates <= 0 || demands <= 0 || startMember < 0 || startCell < 0)
+            if (members <= 0 || cells <= 0 || gridThings <= 0 || predicates <= 0 || demands <= 0 || startMember < 0 || startCell < 0 || choicesPerDemand < 0)
                 throw new ArgumentOutOfRangeException();
             Members = members; Cells = cells; GridThings = gridThings; Predicates = predicates; Demands = demands;
-            StartMember = startMember; StartCell = startCell;
+            StartMember = startMember; StartCell = startCell; ChoicesPerDemand = choicesPerDemand;
         }
     }
 

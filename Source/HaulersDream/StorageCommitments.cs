@@ -631,6 +631,7 @@ namespace HaulersDream
         /// rebuilds on the janitor's first pass, and its rows hold the previous session's pawns.</summary>
         private static void ClearCaches()
         {
+            tickAnswers.Clear();
             spaceMemo?.Clear();
             spaceMemoTick = -1;
             evidenceMemo?.Clear();

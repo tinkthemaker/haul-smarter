@@ -164,7 +164,10 @@ namespace HaulersDream
                     Live();
                     phase = "topology";
                     if (!selectedCellsOnly) CopyMembers();
-                    pageBudget = new StorageObservationPageBudget(limits.Predicates, demands.Count,
+                    // With limited choices most parcels never look at most cells, so a page sized for "every parcel
+                    // against every cell" would leave room for only a few cells. The hard counters still apply.
+                    pageBudget = new StorageObservationPageBudget(limits.Predicates,
+                        LimitedChoices ? Math.Min(demands.Count, limits.ChoicesPerDemand) : demands.Count,
                         selectedCellsOnly ? 0 : members.Count);
                     // Existing leases and exact destinations are observed first, before the bounded
                     // ordinary page. A late shelf is not hidden by 200 earlier blocked cells.
@@ -181,7 +184,7 @@ namespace HaulersDream
                     phase = "physical";
                     foreach (var cell in owned) { activeCell = cell.Position; ObservePhysical(cell); }
                     phase = "eligibility"; activeCell = null;
-                    foreach (var demand in demands) ObserveDemand(demand);
+                    for (int i = 0; i < demands.Count; i++) ObserveDemand(demands[i], i);
                     phase = "initial-freshness"; activeCell = null;
                     CheckUnchanged();
                     validated = true;
@@ -313,7 +316,7 @@ namespace HaulersDream
                     {
                         var position = source[i];
                         activeCell = position;
-                        if (inspected >= limits.Cells)
+                        if (inspected >= (LimitedChoices ? limits.Cells * 8 : limits.Cells))
                         {
                             complete = false; nextMember = member; nextCell = i;
                             stop = new StorageObservationStop(StorageObservationLimit.Cells, phase, position, 1, 0);
@@ -330,6 +333,7 @@ namespace HaulersDream
                         }
                         if (!position.InBounds(map) || !ReferenceEquals(map.haulDestinationManager.SlotGroupAt(position), slot))
                             throw new ObservationChanged();
+                        if (LimitedChoices && LooksFull(position)) { complete = false; continue; }
                         // An unaffordable dense cell must not hide a later cheap one. This
                         // scan itself is bounded above, independently of retained cells.
                         AddCell(slot, position);
@@ -337,6 +341,23 @@ namespace HaulersDream
                 }
             }
             private static readonly IntVec3 nullCell = IntVec3.Invalid;
+            private bool LimitedChoices => limits.ChoicesPerDemand > 0;
+            // No free slot and no stack left to top up. Skipping such a cell can only understate the room.
+            private bool LooksFull(IntVec3 position)
+            {
+                var grid = map.thingGrid.ThingsListAt(position);
+                GridWork(grid.Count);
+                int items = 0;
+                for (int i = 0; i < grid.Count; i++)
+                    if (grid[i].def.category == ThingCategory.Item)
+                    {
+                        if (grid[i].stackCount < grid[i].def.stackLimit) return false;
+                        items++;
+                    }
+                if (items == 0) return false;
+                Predicate();
+                return items >= position.GetMaxItemsAllowedInCell(map);
+            }
             private bool AddCell(SlotGroup slot, IntVec3 position)
             {
                 StorageProgressWork.Charge(StorageWorkKind.Topology);
@@ -427,13 +448,17 @@ namespace HaulersDream
                 if (!subjects.ContainsKey(demand.Subject)) subjects.Add(demand.Subject, new ProjectionThingGuard(demand.Subject));
                 return true;
             }
-            private void ObserveDemand(StorageAllocationObservationDemand demand)
+            private void ObserveDemand(StorageAllocationObservationDemand demand, int ordinal)
             {
                 if (!ValidDemand(demand)) return;
                 var eligibleCells = new List<string>(); var eligibleStacks = new List<string>();
                 using (StorageBuildingFilter.PushContext(demand.Context))
-                    foreach (var cell in owned)
+                    for (int i = 0; i < owned.Count; i++)
                     {
+                        // With limited choices, start each parcel at a different cell so they do not all
+                        // compete for the same few.
+                        if (LimitedChoices && eligibleCells.Count >= limits.ChoicesPerDemand) { complete = false; break; }
+                        var cell = owned[LimitedChoices ? (i + ordinal) % owned.Count : i];
                         if (cell.Value == null || (demand.Destination.HasValue && demand.Destination.Value != cell.Position)) continue;
                         if (!Eligible(demand, cell)) continue;
                         eligibleCells.Add(cell.Key);

@@ -176,6 +176,9 @@ namespace HaulersDream
         {
             if (pawn == null || primary == null)
                 return null;
+            // Only asked whether this item has a job at all: the plain haul already answers that.
+            if (Patch_WorkGiver_Scanner_HaulProbe.Probing && vanillaJob != null)
+                return null;
             // Per-pawn "Auto-haul yields" opt-out (the #1 gizmo): on the AUTOMATIC path (the haul work-scan
             // postfix and the animal hook, both forced:false) a pawn toggled OFF must NOT have its ordinary
             // hauls transformed into nearby-loot inventory sweeps — same gate IsCandidate applies to the

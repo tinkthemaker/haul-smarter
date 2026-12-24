@@ -111,7 +111,7 @@ namespace HaulersDream
             {
                 try
                 {
-                    var status = ResourceUnitsForLoadCore(pawn, group, requested, planned, preferredCells, ticket, out allowed);
+                    var status = NearbyOrFullUnits(pawn, group, requested, planned, preferredCells, ticket, out allowed);
                     if (status == ResourceAllowance.Deferred) StorageProgressWork.NeedDiscovery(pawn?.Map, group, "admission-deferred");
                     return status;
                 }
@@ -123,7 +123,7 @@ namespace HaulersDream
             {
                 try
                 {
-                    var status = ResourceUnitsForLoadCore(pawn, group, requested, planned, preferredCells, ticket, out allowed);
+                    var status = NearbyOrFullUnits(pawn, group, requested, planned, preferredCells, ticket, out allowed);
                     if (status == ResourceAllowance.Deferred) StorageProgressWork.NeedDiscovery(pawn?.Map, group, "admission-deferred");
                     return status;
                 }
@@ -132,9 +132,76 @@ namespace HaulersDream
             }
         }
 
-        private static ResourceAllowance ResourceUnitsForLoadCore(Pawn pawn, ISlotGroup group,
+        // The first, cheap look reads this many cells, and stops at this many possible cells per parcel. Checking a
+        // parcel against a cell is the expensive part, and a hauler can carry two dozen parcels.
+        private const int QuickCells = 64;
+        private const int QuickChoices = 3;
+
+        // Look at a few cells first. If everything already promised AND this whole request fit in those, they fit
+        // in the full storage too, since more cells and choices can only add room; so a complete yes from the small look is
+        // final. Any other answer (partly, no, or unsure) is decided by the full look exactly as before.
+        // The full look costs several milliseconds and one hauling decision can ask dozens of times.
+        private static ResourceAllowance NearbyOrFullUnits(Pawn pawn, ISlotGroup group,
             StorageAllocationObservationDemand requested, IReadOnlyList<StorageAllocationObservationDemand> planned,
             IReadOnlyList<IntVec3> preferredCells, LoadRecoveryTicket ticket, out int allowed)
+        {
+            var status = ResourceUnitsForLoadCore(pawn, group, requested, planned, preferredCells, ticket, true, out allowed);
+            return status == ResourceAllowance.Observed && allowed >= requested.Units ? status
+                : ResourceUnitsForLoadCore(pawn, group, requested, planned, preferredCells, ticket, false, out allowed);
+        }
+
+        private static StorageAllocationObservationLimits QuickLimits(StorageAllocationObservationLimits full)
+            => new StorageAllocationObservationLimits(full.Members, QuickCells, full.GridThings, full.Predicates, full.Demands,
+                choicesPerDemand: QuickChoices);
+
+        // The more parcels are promised, the fewer cells the ordinary look can afford: with 46 parcels it saw only 16
+        // cells, could not place them all, and refused every pawn. Looking at many cells but only a few choices per
+        // parcel costs about the same and scales with large mixed loads.
+        private const int CrowdedDemands = 12;
+        private const int FewestChoices = 6;
+        private static StorageAllocationObservationLimits RoomyLimits(StorageAllocationObservationLimits full, int demands)
+            => demands <= CrowdedDemands ? full : new StorageAllocationObservationLimits(full.Members, full.Cells,
+                full.GridThings, full.Predicates, full.Demands, full.StartMember, full.StartCell,
+                Math.Max(FewestChoices, full.Predicates / (demands * 24)));
+
+        // A pawn's chosen cell can stop working while it is on its way (filled, reserved, burning). It will then use
+        // another cell of the same storage, so its promise needs room somewhere here, not in that one cell. Holding
+        // on to the dead cell made the promise impossible to keep, which refused every other hauler until it arrived.
+        private static StorageAllocationObservationResult ObservePromises(Map map, ISlotGroup group,
+            List<StorageAllocationObservationDemand> demands, StorageAllocationObservationLimits limits,
+            IReadOnlyList<IntVec3> preferred, LoadRecoveryTicket ticket, Func<int, bool> isPromise)
+        {
+            var observation = StorageAllocationObservation.ObserveForLoad(map, group, demands, limits, preferred, ticket);
+            if (observation.Invalidated || !observation.CertifiedSubset || observation.Requests.Count != demands.Count)
+                return observation;
+            bool changed = false;
+            for (int i = 0; i < demands.Count; i++)
+            {
+                var demand = demands[i];
+                if (!demand.Destination.HasValue || !isPromise(i) || observation.Requests[i].EligibleCells.Count > 0) continue;
+                demands[i] = new StorageAllocationObservationDemand(demand.Owner, demand.Parcel, demand.Subject, demand.Pawn,
+                    demand.Units, demand.Context, null, demand.OwnJob, demand.PriorityFloor, demand.RequireBetterPriority,
+                    demand.StartsRefill);
+                changed = true;
+            }
+            return changed ? StorageAllocationObservation.ObserveForLoad(map, group, demands, limits, preferred, ticket)
+                : observation;
+        }
+
+        // Exact destinations must be read; remembered cells only help, so they fill up to half of what is left.
+        private static List<IntVec3> QuickPreferred(List<IntVec3> required, List<IntVec3> hints)
+        {
+            var result = new List<IntVec3>();
+            foreach (var cell in required) if (!result.Contains(cell)) result.Add(cell);
+            int room = Math.Max(0, QuickCells - result.Count) / 2;
+            for (int i = 0; i < hints.Count && room > 0; i++)
+                if (!result.Contains(hints[i])) { result.Add(hints[i]); room--; }
+            return result;
+        }
+
+        private static ResourceAllowance ResourceUnitsForLoadCore(Pawn pawn, ISlotGroup group,
+            StorageAllocationObservationDemand requested, IReadOnlyList<StorageAllocationObservationDemand> planned,
+            IReadOnlyList<IntVec3> preferredCells, LoadRecoveryTicket ticket, bool quick, out int allowed)
         {
             allowed = 0;
             if (!UnityData.IsInMainThread) return ResourceAllowance.Deferred;
@@ -152,7 +219,8 @@ namespace HaulersDream
             var work = StorageProgressWork.ActiveFor(map);
             var progress = work?.Owner.Queue.Get(group);
             if (progress != null) work.Owner.Members(group, progress);
-            var preferred = progress == null ? new List<IntVec3>() : work.Owner.Hints(progress);
+            var hints = progress == null ? new List<IntVec3>() : work.Owner.Hints(progress);
+            var preferred = quick ? new List<IntVec3>() : hints;
             if (preferredCells != null) preferred.AddRange(preferredCells);
             if (requested.Destination.HasValue && !preferred.Contains(requested.Destination.Value))
                 preferred.Add(requested.Destination.Value);
@@ -165,7 +233,14 @@ namespace HaulersDream
             // Its exact physical owner retains the immediate, freshly observed delivery path.
             if (UnresolvedResourceBlocks(responsibility, group, pawn, subject)) return ResourceAllowance.Deferred;
             if (!responsibility.Current) return ResourceAllowance.Deferred;
-            if ((planned == null || planned.Count == 0)
+            if (quick)
+            {
+                // Cargo already in hand is settled by its own full reading below; never pay for that twice.
+                foreach (var portion in responsibility.Portions)
+                    if (portion.Entry.Held && ReferenceEquals(portion.Row.Group, group)
+                        && SameResourceParcel(portion, pawn, subject)) return ResourceAllowance.Deferred;
+            }
+            else if ((planned == null || planned.Count == 0)
                 && TryHeldDeliveryAllowance(pawn, group, requested, responsibility, preferred, ticket,
                     out ResourceAllowance deliveryStatus, out allowed)) return deliveryStatus;
             foreach (var portion in responsibility.Portions)
@@ -190,8 +265,19 @@ namespace HaulersDream
             if (planned != null) demands.AddRange(planned);
             int requestedIndex = demands.Count;
             demands.Add(requested);
-            var observation = StorageAllocationObservation.ObserveForLoad(map, group, demands, work == null ? null : StorageProgressWork.Limits(progress), preferred, ticket);
-            work?.Owner.ObserveProgress(progress, observation);
+            var limits = work == null ? new StorageAllocationObservationLimits() : StorageProgressWork.Limits(progress);
+            if (quick)
+            {
+                foreach (var demand in demands)
+                    if (demand?.Destination is IntVec3 exact) preferred.Add(exact);
+                preferred = QuickPreferred(preferred, hints);
+                if (preferred.Count > QuickCells) return ResourceAllowance.Deferred;
+                limits = QuickLimits(limits);
+            }
+            else limits = RoomyLimits(limits, demands.Count);
+            var observation = ObservePromises(map, group, demands, limits, preferred, ticket, i => i < existingCount);
+            // The small look must leave the search position and work estimates of the full one alone.
+            if (!quick) work?.Owner.ObserveProgress(progress, observation);
             if (observation.Invalidated || !responsibility.Current) return ResourceAllowance.Deferred;
             // Never reinterpret an unreviewed provider as native spare capacity. Native callers keep
             // their whole-cell reservation when this seam cannot take responsibility.
@@ -238,10 +324,10 @@ namespace HaulersDream
                     result = rematched;
             }
             using var finalPass = work?.FinalPass();
-            if (!result.CanPublish || !FreshProgress(observation, group)
+            if (!result.CanPublish || !(quick ? observation.StillCurrent() : FreshProgress(observation, group))
                 || !responsibility.Current || ResourceQueriesBlocked(ticket) || resourceTransferDepth > 0)
                 return ResourceAllowance.Deferred;
-            work?.Owner.ObserveProgress(progress, observation);
+            if (!quick) work?.Owner.ObserveProgress(progress, observation);
             work?.Owner.Remember(progress, observation.CellLocations, result.State);
             allowed = (int)Math.Min(int.MaxValue, AdmittedResourceUnits(result, finalRequest));
             return allowed > 0 || observation.Complete ? ResourceAllowance.Observed : ResourceAllowance.Deferred;
@@ -303,8 +389,10 @@ namespace HaulersDream
             }
             var work = StorageProgressWork.Active;
             var progress = work?.Owner.Queue.Get(group);
-            var observation = StorageAllocationObservation.ObserveForLoad(pawn.Map, group, demands,
-                work == null ? null : StorageProgressWork.Limits(progress), preferred, ticket);
+            var observation = ObservePromises(pawn.Map, group, demands, RoomyLimits(work == null
+                    ? new StorageAllocationObservationLimits() : StorageProgressWork.Limits(progress), demands.Count),
+                preferred, ticket, i => !(portions[i].Entry.Held && ReferenceEquals(portions[i].Row.Pawn, pawn)
+                    && ReferenceEquals(portions[i].Entry.Subject, requested.Subject)));
             work?.Owner.ObserveProgress(progress, observation);
             if (observation.Invalidated || !snapshot.Current || ResourceQueriesBlocked(ticket)) return true;
             foreach (var issue in observation.Issues)
@@ -313,7 +401,7 @@ namespace HaulersDream
             if (!observation.CertifiedSubset || observation.Requests.Count != demands.Count) return true;
             var allocation = AllocateResources(observation.Cells, StorageAllocationState.Empty,
                 observation.Requests, CompatibleResource, observation.ObservedEligible,
-                new StorageAllocationOptions(observationComplete: observation.Complete));
+                new StorageAllocationOptions(observationComplete: observation.Complete, settleForPartial: true));
             using var finalPass = work?.FinalPass();
             if (!allocation.CanPublish || !FreshProgress(observation, group)
                 || !snapshot.Current || ResourceQueriesBlocked(ticket) || resourceTransferDepth > 0) return true;

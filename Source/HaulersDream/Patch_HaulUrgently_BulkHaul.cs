@@ -93,6 +93,8 @@ namespace HaulersDream
             var s = HaulersDreamMod.Settings;
             if (s == null)
                 return; // settings not loaded yet, leave vanilla's single urgent haul untouched
+            if (__result != null && Patch_WorkGiver_Scanner_HaulProbe.Probing)
+                return; // only asked whether there is a job; there is
             // Feature 1 (independent of the general bulkHaul toggle): pocket the nearby urgent-marked cluster into
             // the backpack in one trip. When it builds a job it wins outright and no further conversion runs.
             if (s.bulkHaulUrgent)

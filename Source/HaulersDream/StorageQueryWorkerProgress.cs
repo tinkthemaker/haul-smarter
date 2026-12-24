@@ -32,6 +32,8 @@ namespace HaulersDream
             ref IntVec3 __6, ref float __7, ref StoragePriority __8,
             out StorageCommitments.StorageAdmissionQueryScope.WorkerCall __state)
         {
+            __state = null;
+            if (StorageCommitments.PlainAvailabilitySearch(__1)) return true;
             __state = StorageCommitments.BeginProgressWorker(__0, __1, __2, __6, __7, __8);
             bool replaced = ExactBody && StorageCommitments.TryProgressWorker(__0, __1, __2, __3, __4, __5,
                 ref __6, ref __7, ref __8);

@@ -142,6 +142,12 @@ namespace HaulersDream.Core
             public bool Larger;
             public string Reason;
             public long Turns { get; internal set; }
+            // Turns taken since this request was made without completing it.
+            public int WaitingTurns { get; internal set; }
+            /// <summary>Whether to spend this turn. A request that keeps failing is waiting for the colony to
+            /// change, not for more searching, so after the first tries it is only looked at now and then.</summary>
+            public bool DueAt(int tick) => WaitingTurns <= QuickTurns || tick % SlowInterval == 0;
+            public const int QuickTurns = 16, SlowInterval = 60;
             public bool Pending { get; internal set; }
             public long RequestVersion { get; internal set; }
             private readonly List<int> hints = new List<int>();
@@ -171,7 +177,7 @@ namespace HaulersDream.Core
         public Entry Request(object group)
         {
             var entry = Get(group); entry.RequestVersion++;
-            if (!entry.Pending) { order.AddLast(entries[group]); entry.Pending = true; }
+            if (!entry.Pending) { order.AddLast(entries[group]); entry.Pending = true; entry.WaitingTurns = 0; }
             return entry;
         }
         public bool Complete(object group, long requestVersion)
@@ -183,7 +189,7 @@ namespace HaulersDream.Core
         public Entry TakeTurn()
         {
             if (order.First == null) return null;
-            var node = order.First; order.RemoveFirst(); order.AddLast(node); node.Value.Turns++;
+            var node = order.First; order.RemoveFirst(); order.AddLast(node); node.Value.Turns++; node.Value.WaitingTurns++;
             return node.Value;
         }
         public void Remove(object group)

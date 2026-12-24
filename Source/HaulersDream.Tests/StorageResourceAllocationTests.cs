@@ -760,5 +760,39 @@ namespace HaulersDream.Tests
                 new[] { Request(new Cargo("steel")) }, (a, b) => throw new InvalidOperationException("native callback"), s => true));
             Assert.That(initial.State.Slices, Is.EqualTo(before));
         }
+
+        [Test]
+        public void MorePromisesThanRoomStillFillsTheRoomWithinBudget()
+        {
+            // A pawn unloading a big mixed load beside other haulers: far more parcels than free cells. Retrying
+            // known dead ends used up the whole budget here, so nobody was allowed to put anything down.
+            var keys = Enumerable.Range(0, 16).Select(i => "c" + i).ToArray();
+            var cells = keys.Select(k => new StorageAllocationCell(k, 1)).ToArray();
+            var requests = Enumerable.Range(0, 46).Select(i => new StorageAllocationRequest(new object(), new object(),
+                new object(), 25, 75, keys)).ToArray();
+            var result = StorageResourceAllocator.Allocate(cells, StorageAllocationState.Empty, requests,
+                ReferenceEquals, slice => true, new StorageAllocationOptions());
+            Assert.That(result.Status, Is.EqualTo(StorageAllocationStatus.CapacityLimited));
+            Assert.That(requests.Count(r => result.AdmittedUnits(r) == r.Units), Is.EqualTo(16));
+        }
+
+        [Test]
+        public void MoreStackableParcelsThanRoomStillGivesAPartialAnswerWhenAsked()
+        {
+            // Same, with parcels that can share stacks, so quantities can move between many partial stacks.
+            var keys = Enumerable.Range(0, 16).Select(i => "c" + i).ToArray();
+            var cells = keys.Select(k => new StorageAllocationCell(k, 1)).ToArray();
+            var kinds = Enumerable.Range(0, 4).Select(i => new object()).ToArray();
+            var kindOf = new Dictionary<object, object>();
+            var requests = Enumerable.Range(0, 60).Select(i =>
+            {
+                var subject = new object(); kindOf[subject] = kinds[i % 4];
+                return new StorageAllocationRequest(new object(), new object(), subject, 40, 75, keys);
+            }).ToArray();
+            var result = StorageResourceAllocator.Allocate(cells, StorageAllocationState.Empty, requests,
+                (a, b) => ReferenceEquals(kindOf[a], kindOf[b]), slice => true, new StorageAllocationOptions(settleForPartial: true));
+            Assert.That(result.Status, Is.EqualTo(StorageAllocationStatus.CapacityLimited));
+            Assert.That(requests.Sum(r => (long)result.AdmittedUnits(r)), Is.InRange(15 * 75, 16 * 75));
+        }
     }
 }

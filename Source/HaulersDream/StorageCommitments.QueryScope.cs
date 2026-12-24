@@ -12,6 +12,10 @@ namespace HaulersDream
     {
         [ThreadStatic] private static StorageAdmissionQueryScope currentStorageQuery;
 
+        /// <summary>Whether a cell search is a plain availability question that needs no bookkeeping.</summary>
+        internal static bool PlainAvailabilitySearch(Pawn pawn)
+            => pawn == null && currentStorageQuery == null && StorageProgressWork.Active == null;
+
         internal static bool QueryFactoryHasView(Pawn pawn, Map map, Thing subject, ISlotGroup group)
             => currentStorageQuery?.Applies(pawn, map, subject) == true
                 && currentStorageQuery.FactoryHasView(group);
@@ -29,7 +33,194 @@ namespace HaulersDream
                 && scope.TryCandidate(group, cell, out ResourceAllowance status, out allowed)) return status;
             // Standalone predicates and excluded compositions get a new complete immediate
             // observation. Never borrow the enclosing/previous query's physical certificate.
-            return ResourceUnitsFor(pawn, group, subject, 1, cell, pawn.CurJob, out allowed);
+            var answers = StorageProgressWork.PersistentAllowed ? tickAnswers : scope?.Answers;
+            bool delivering = IsDelivering(pawn, subject);
+            // Cargo already being carried may hold a promise of its own, so its refusals say nothing about others.
+            object kind = delivering ? (object)subject : subject.def;
+            if (answers != null)
+            {
+                answers.Refresh();
+                if (answers.Refused(group, map, cell, kind)) return ResourceAllowance.Deferred;
+                if (answers.Free(pawn, map, group, subject, cell, delivering)) { allowed = 1; return ResourceAllowance.Observed; }
+            }
+            var answer = ResourceUnitsFor(pawn, group, subject, 1, cell, pawn.CurJob, out allowed);
+            if (answers == null || answer == ResourceAllowance.Unsupported) return answer;
+            if (allowed > 0) { answers.Accept(map, cell, subject.def); return answer; }
+            answers.Refuse(map, cell, kind);
+            // Is it only this cell, or is all remaining room already promised to other haulers?
+            if (answers.FirstRefusal(group, kind)
+                && ResourceUnitsFor(pawn, group, subject, 1, null, pawn.CurJob, out int anywhere) != ResourceAllowance.Unsupported
+                && anywhere <= 0)
+                answers.RefuseGroup(group, kind);
+            return answer;
+        }
+
+        private static readonly StorageAnswers tickAnswers = new StorageAnswers();
+
+        /// <summary>
+        /// Answers to "may this item go in this cell?", kept until the next tick or until any storage promise
+        /// changes. To pick a target the game asks that for every loose item about many cells of every stockpile,
+        /// and each full answer re-solves everything already promised there; one tick could take over a minute.
+        ///
+        /// <para>Instead, the promises to a stockpile are solved once. That solution shows one way to keep all of
+        /// them, so any cell it leaves unused can take a new item without breaking a promise. Cells it does use
+        /// still get the full answer. These answers only steer the search: reserving and picking up always ask
+        /// afresh, so a stale one can cost a pawn a tick but can never promise the same room twice.</para>
+        /// </summary>
+        internal sealed class StorageAnswers
+        {
+            private int tick = -1;
+            private StorageClaimRow[] rows;
+            private readonly HashSet<(ISlotGroup, object)> refusedGroups = new HashSet<(ISlotGroup, object)>();
+            private readonly HashSet<(ISlotGroup, object)> asked = new HashSet<(ISlotGroup, object)>();
+            private readonly HashSet<(Map, IntVec3, object)> refused = new HashSet<(Map, IntVec3, object)>();
+            private readonly HashSet<(Map, IntVec3, ThingDef)> accepted = new HashSet<(Map, IntVec3, ThingDef)>();
+            // Storage and item kinds the full answer has already handled, so it is known to support them.
+            private readonly HashSet<SlotGroup> knownStorage = new HashSet<SlotGroup>();
+            private readonly HashSet<ThingDef> knownDefs = new HashSet<ThingDef>();
+            // How the promises to each storage were solved; null when they could not be.
+            private readonly Dictionary<ISlotGroup, SolvedPromises> promised = new Dictionary<ISlotGroup, SolvedPromises>();
+
+            internal void Clear()
+            {
+                tick = -1; rows = null;
+                refusedGroups.Clear(); asked.Clear(); refused.Clear(); accepted.Clear();
+                knownStorage.Clear(); knownDefs.Clear(); promised.Clear();
+            }
+
+            internal void Refresh()
+            {
+                int now = Find.TickManager?.TicksGame ?? -1;
+                if (now == tick && ReferenceEquals(rows, HaulersDreamGameComponent.storageClaims)) return;
+                Clear();
+                tick = now; rows = HaulersDreamGameComponent.storageClaims;
+            }
+
+            internal bool Refused(ISlotGroup group, Map map, IntVec3 cell, object kind)
+                => refusedGroups.Contains((group, kind)) || refused.Contains((map, cell, kind));
+            internal void Refuse(Map map, IntVec3 cell, object kind) => refused.Add((map, cell, kind));
+            internal bool FirstRefusal(ISlotGroup group, object kind) => asked.Add((group, kind));
+            internal void RefuseGroup(ISlotGroup group, object kind) => refusedGroups.Add((group, kind));
+
+            internal void Accept(Map map, IntVec3 cell, ThingDef def)
+            {
+                accepted.Add((map, cell, def));
+                knownDefs.Add(def);
+                var slot = map.haulDestinationManager.SlotGroupAt(cell);
+                if (slot != null) knownStorage.Add(slot);
+            }
+
+            // The caller is the native cell check, which has just passed this item and cell.
+            internal bool Free(Pawn pawn, Map map, ISlotGroup group, Thing subject, IntVec3 cell, bool delivering)
+            {
+                var slot = map.haulDestinationManager.SlotGroupAt(cell);
+                if (slot == null || !knownDefs.Contains(subject.def) || !knownStorage.Contains(slot)
+                    || !AcceptsNow(pawn, map, slot, subject, cell, delivering)) return false;
+                if (accepted.Contains((map, cell, subject.def))) return true;
+                // Other storage providers have capacity rules of their own.
+                var type = slot.parent.GetType();
+                if (type != typeof(Zone_Stockpile) && type != typeof(Building_Storage)) return false;
+                if (!promised.TryGetValue(group, out var solved))
+                    promised.Add(group, solved = SolvedPromises.For(pawn, map, group));
+                return solved != null && solved.CanSpare(cell);
+            }
+
+            // The parts of the full answer that depend on this very item, always read live.
+            private static bool AcceptsNow(Pawn pawn, Map map, SlotGroup slot, Thing subject,
+                IntVec3 cell, bool delivering)
+            {
+                var parent = slot.parent;
+                if (!parent.HaulDestinationEnabled || parent is Thing building && building.Faction != pawn.Faction
+                    || slot.Settings?.AllowedToAccept(subject) != true) return false;
+                var fixedSettings = parent.GetParentStoreSettings();
+                return (fixedSettings == null || fixedSettings.AllowedToAccept(subject)) && parent.Accepts(subject)
+                    && (delivering || StorageRefillHysteresisCompat.AllowsRefill(slot))
+                    && !(StorageBuildingFilter.Enabled && HaulersDreamMod.Settings?.storageBuildingFilter?.IsGroupAllowed(slot) == false)
+                    && !(subject.Spawned && subject.Position == cell)
+                    && !(pawn.CurJob != null && map.reservationManager.ReservedBy(cell, pawn, pawn.CurJob))
+                    && !ExplicitShelfCellHeldByOther(pawn, cell);
+            }
+        }
+
+        /// <summary>One way to keep every promise made to a storage, as the cells it uses.</summary>
+        private sealed class SolvedPromises
+        {
+            private readonly HashSet<string> used = new HashSet<string>();
+            private readonly Dictionary<IntVec3, string> keys = new Dictionary<IntVec3, string>();
+            private readonly HashSet<IntVec3> needed = new HashSet<IntVec3>();
+            private StorageAllocationObservationResult observation;
+
+            internal static SolvedPromises For(Pawn pawn, Map map, ISlotGroup group)
+            {
+                var responsibility = ObserveResourceResponsibilities(map);
+                if (!responsibility.Current || UnresolvedResourceBlocks(responsibility, group, pawn, null)) return null;
+                var solved = new SolvedPromises();
+                var demands = new List<StorageAllocationObservationDemand>();
+                var exact = new List<IntVec3>();
+                foreach (var portion in responsibility.Portions)
+                {
+                    if (!ReferenceEquals(portion.Row.Group, group)) continue;
+                    demands.Add(PriorResourceDemand(portion));
+                    if (portion.Entry.Destination is IntVec3 cell && !exact.Contains(cell)) exact.Add(cell);
+                }
+                if (demands.Count == 0) return solved;
+                using (var work = StorageProgressWork.Begin(map, group, StorageWorkLane.Mandatory, "solved-promises"))
+                using (StorageProgressWork.Enter(work))
+                {
+                    try
+                    {
+                        solved.observation = ObservePromises(map, group, demands, RoomyLimits(work == null
+                            ? new StorageAllocationObservationLimits() : StorageProgressWork.SelectedLimits(), demands.Count),
+                            exact, null, i => true);
+                        if (!Usable(solved.observation, demands.Count)) return null;
+                        var first = Solve(solved.observation, null);
+                        if (first == null || !solved.observation.StillCurrent() || !responsibility.Current) return null;
+                        solved.used.UnionWith(first);
+                        foreach (var pair in solved.observation.CellLocations) solved.keys[pair.Value] = pair.Key;
+                        return solved;
+                    }
+                    catch (StorageWorkExhausted) { return null; }
+                }
+            }
+
+            /// <summary>Whether every promise can still be kept without this cell.</summary>
+            internal bool CanSpare(IntVec3 cell)
+            {
+                if (!keys.TryGetValue(cell, out var key) || !used.Contains(key)) return true;
+                if (needed.Contains(cell)) return false;
+                try
+                {
+                    if (Solve(observation, key) != null) { used.Remove(key); return true; }
+                }
+                catch (StorageWorkExhausted) { }
+                needed.Add(cell);
+                return false;
+            }
+
+            // The cells used when every promise fits, optionally without one cell; null when they do not all fit.
+            private static HashSet<string> Solve(StorageAllocationObservationResult observation, string without)
+            {
+                var cells = new List<StorageAllocationCell>();
+                foreach (var cell in observation.Cells) if (cell.Key != without) cells.Add(cell);
+                var result = AllocateResources(cells, StorageAllocationState.Empty, observation.Requests,
+                    CompatibleResource, observation.ObservedEligible,
+                    new StorageAllocationOptions(observationComplete: observation.Complete));
+                if (!result.CanPublish) return null;
+                foreach (var request in observation.Requests)
+                    if (AdmittedResourceUnits(result, request) != request.Units) return null;
+                var used = new HashSet<string>();
+                foreach (var slice in result.State.Slices) used.Add(slice.CellKey);
+                return used;
+            }
+        }
+
+        private static bool Usable(StorageAllocationObservationResult observation, int demands)
+        {
+            if (observation.Invalidated || !observation.CertifiedSubset || observation.Requests.Count != demands) return false;
+            foreach (var issue in observation.Issues)
+                if (issue.Status == StorageAllocationObservationStatus.Deferred
+                    || issue.Status == StorageAllocationObservationStatus.Unsupported) return false;
+            return true;
         }
 
         internal sealed partial class StorageAdmissionQueryScope : IDisposable
@@ -37,6 +228,8 @@ namespace HaulersDream
             internal static StorageAdmissionQueryScope Open(Pawn pawn, Map map, Thing subject, MethodBase boundary)
             {
                 if (!UnityData.IsInMainThread) return null;
+                // Nobody is being sent anywhere (the haulables list, alerts), so no commitment applies.
+                if (pawn == null && currentStorageQuery == null) return null;
                 if (currentStorageQuery == null && (ResourceQueriesBlocked()
                     || resourceTransferDepth > 0 || InsideSpaceScan || InForcedOrder
                     || StorageAllocationObservation.InProgress)) return null;
@@ -68,6 +261,8 @@ namespace HaulersDream
             private readonly List<QueryGroupView> groupOrder = new List<QueryGroupView>();
             private ResourceResponsibilitySnapshot snapshot;
             private bool disposed, invalid, operating;
+            private StorageAnswers answers;
+            internal StorageAnswers Answers => answers ?? (answers = new StorageAnswers());
 
             private StorageAdmissionQueryScope(Pawn pawn, Map map, Thing subject, MethodBase boundary)
             {
@@ -246,15 +441,6 @@ namespace HaulersDream
                 work?.Owner.Remember(progress, observation.CellLocations, result.State);
                 view.Initialize(result.State, observation.CellLocations);
                 return view;
-            }
-
-            private static bool Usable(StorageAllocationObservationResult observation, int demands)
-            {
-                if (observation.Invalidated || !observation.CertifiedSubset || observation.Requests.Count != demands) return false;
-                foreach (var issue in observation.Issues)
-                    if (issue.Status == StorageAllocationObservationStatus.Deferred
-                        || issue.Status == StorageAllocationObservationStatus.Unsupported) return false;
-                return true;
             }
 
             private static bool InspectedResources(StorageAllocationObservationResult observation)
