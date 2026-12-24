@@ -36,7 +36,8 @@ function toBBCode(text: string): string {
 	)
 }
 
-const REPO = 'https://github.com/Refzlund/haulers-dream'
+// Set by GitHub Actions. Without it (a local run) there is no release page to link to.
+const REPO = process.env.GITHUB_REPOSITORY
 
 /** Steam rejects a change note past this; the cap is on the finished BBCode, footer included. */
 const STEAM_MAX = 7000
@@ -48,7 +49,7 @@ function emit(text: string) {
 		// Point Steam readers at the release for the full notes. Only the Steam variant gets this — on the
 		// GitHub release you are already looking at the page it would link to. A bare URL is deliberate:
 		// Steam auto-links it, and it stays readable if the note is ever copied somewhere that does not.
-		const footer = `\n\nFull changelog: ${REPO}/releases/tag/v${version}`
+		const footer = REPO ? `\n\nFull changelog: https://github.com/${REPO}/releases/tag/v${version}` : ''
 
 		// Budget for the footer BEFORE trimming, never append after. It is the reader's only way out to the
 		// complete notes, so it has to be the last thing dropped rather than the first — and appending past a

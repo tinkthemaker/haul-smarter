@@ -1,17 +1,19 @@
 # Hauler's Dream
 
-A RimWorld **1.6** mod. Colonists use their inventories smartly when moving items, and carry out
+A RimWorld **1.7** mod. Colonists use their inventories smartly when moving items, and carry out
 their tasks more efficiently: fewer round-trips, less walking back and forth, more time actually
 working. On top of that core idea it adds planning tools and a layer of quality-of-life
 micro-management — all optional and tunable.
 
-- **Steam Workshop:** https://steamcommunity.com/sharedfiles/filedetails/?id=3742459652
+- **Author of this version:** tinkxiu
+- **Based on:** [Hauler's Dream](https://github.com/Refzlund/haulers-dream) by I'm A Giraffe (Refzlund), on the
+  [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3742459652). See [credits](#credits).
 - **Requires:** [Harmony](https://github.com/pardeike/HarmonyRimWorld) (`brrainz.harmony`)
 - **Safe to add to existing saves**, and safe to remove (carried goods are never stranded).
 - Everything is behind mod-settings toggles; defaults preserve or improve vanilla behaviour.
 
 > **How this mod is made:** Hauler's Dream is largely implemented by AI models (Fable 5 and Opus
-> 4.8), human-reviewed, and developed in the open. See [the disclaimer](#how-this-mod-is-made) below
+> 4.8), and so are the changes in this version. See [the disclaimer](#how-this-mod-is-made) below
 > or [About/Disclaimer.md](About/Disclaimer.md) for the full note.
 
 This README is the long-form documentation. The
@@ -306,12 +308,11 @@ also describe the source and destination; that needs its own investigation.
 
 ## How this mod is made
 
-This mod is largely implemented by **Fable 5** and **Opus 4.8** (Anthropic's Claude models), with
-relatively few direct interventions from a human developer (me). For many users this is an important
-distinction, so it is stated plainly here.
-
-All code is human-reviewed by me, is fully available in this repository, and every update ships
-through a Pull Request — so the complete history and every change are open to inspection.
+This is tinkxiu's modified version of [Hauler's Dream](https://github.com/Refzlund/haulers-dream) by I'm A Giraffe
+(Refzlund). The original mod was largely implemented by **Fable 5** and **Opus 4.8** (Anthropic's
+Claude models) under Refzlund's direction, and the changes in this version are also written largely
+by Claude models, under tinkxiu's direction. For many users this is an important distinction, so it
+is stated plainly here.
 
 Hauler's Dream covers a great many features, with the deliberate goal of intertwining them into a
 single, unified system backed by optimized algorithms that improve colonist efficiency. Compatibility
@@ -329,10 +330,8 @@ of those features stay light and don't stutter even in big, heavily-modded colon
 
 ## Installing
 
-- **Steam:** subscribe on the [Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3742459652).
-- **Manual:** download `HaulersDream-vX.Y.Z.zip` from the
-  [latest release](https://github.com/refzlund/haulers-dream/releases/latest) and extract it into
-  your `RimWorld/Mods` folder.
+This version has not been published yet. Until it is, [build it from source](#building-from-source).
+Turn the original Hauler's Dream off first: the two cannot run together.
 
 ## Building from source
 
@@ -376,6 +375,13 @@ HaulersDream/
 See [CONTRIBUTING.md](CONTRIBUTING.md). Releases are fully automated: PRs carry
 [changesets](https://github.com/changesets/changesets), merging the release PR publishes to
 GitHub Releases and the Steam Workshop.
+
+## Credits
+
+- **I'm A Giraffe (Refzlund)** made the original [Hauler's Dream](https://github.com/Refzlund/haulers-dream), including its
+  design, code, artwork and translations. Contributions by **kkosos** are part of it too.
+- **tinkxiu** maintains this modified version. The [changelog](CHANGELOG.md) and commit history show
+  what has changed. The original author has not reviewed or endorsed it.
 
 ## License
 

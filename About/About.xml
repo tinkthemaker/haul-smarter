@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <name>Hauler's Dream</name>
-  <author>I'm A Giraffe</author>
+  <author>tinkxiu</author>
   <packageId>tinkthemaker.HaulersDream</packageId>
   <modVersion IgnoreIfNoMatchingField="True">1.25.0</modVersion>
-  <url>https://github.com/refzlund/haulers-dream</url>
+  <!-- No <url> until this version has a page of its own. The original's page is credited in the description. -->
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
@@ -33,5 +33,9 @@
 
 Also adds small micro-management improvements that build on these changes.
 
-Requires Harmony. Safe to add to existing saves.</description>
+Requires Harmony. Safe to add to existing saves.
+
+A modified version by tinkxiu of Hauler's Dream by I'm A Giraffe (Refzlund). It is not made or endorsed by the original author. Do not run both at once.
+Original: https://github.com/Refzlund/haulers-dream
+License: CC BY-NC-SA 4.0</description>
 </ModMetaData>

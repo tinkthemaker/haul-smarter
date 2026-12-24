@@ -1,12 +1,10 @@
 # Disclaimer — how this mod is made
 
-This mod is largely implemented by **Fable 5** and **Opus 4.8** (Anthropic's Claude models), with
-relatively few direct interventions from a human developer (me). For many users this is an important
-distinction, so it is stated plainly here.
-
-All code is human-reviewed by me, is fully available in the
-[GitHub repository](https://github.com/Refzlund/haulers-dream), and every update ships through a Pull
-Request — so the complete history and every change are open to inspection.
+This is tinkxiu's modified version of [Hauler's Dream](https://github.com/Refzlund/haulers-dream) by I'm A Giraffe
+(Refzlund). The original mod was largely implemented by **Fable 5** and **Opus 4.8** (Anthropic's
+Claude models) under Refzlund's direction, and the changes in this version are also written largely
+by Claude models, under tinkxiu's direction. For many users this is an important distinction, so it
+is stated plainly here.
 
 Hauler's Dream covers a great many features, with the deliberate goal of intertwining them into a
 single, unified system backed by optimized algorithms that improve colonist efficiency. Compatibility

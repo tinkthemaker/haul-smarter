@@ -20,8 +20,8 @@ permissions:
 
 jobs:
   release:
-    # Forks have no secrets and must not attempt to publish.
-    if: github.repository == 'refzlund/haulers-dream'
+    # Off until this mod has its own Workshop page and that id is set as a repository variable.
+    if: vars.WORKSHOP_FILE_ID != ''
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -75,7 +75,7 @@ jobs:
             echo 'note<<CHANGENOTE_EOF'
             cat steam-note.txt
             echo
-            echo "Full changelog: https://github.com/refzlund/haulers-dream/releases/tag/v${{ steps.ver.outputs.version }}"
+            echo "Full changelog: https://github.com/${{ github.repository }}/releases/tag/v${{ steps.ver.outputs.version }}"
             echo 'CHANGENOTE_EOF'
           } >> "$GITHUB_OUTPUT"
 

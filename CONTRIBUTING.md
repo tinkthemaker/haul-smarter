@@ -129,7 +129,7 @@ Releases are fully automated with [changesets](https://github.com/changesets/cha
    `About/About.xml` (`<modVersion>`), `Source/Directory.Build.props` (`<Version>`) and
    `CHANGELOG.md`.
 3. **Merging that PR is the release.** The workflow then:
-   - builds and publishes the mod to the **Steam Workshop** (item `3742459652`) with the
+   - builds and publishes the mod to the **Steam Workshop** (the item in the `WORKSHOP_FILE_ID` repository variable) with the
      changelog as the change note, and
    - tags `vX.Y.Z` and creates a GitHub Release with the packaged zip attached.
 

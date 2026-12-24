@@ -8,7 +8,8 @@ namespace HaulersDream.Tests
 {
     /// <summary>
     /// This rewrite must never be mistaken for the original mod, by the game, by Harmony or by Steam.
-    /// The original stays named in exactly one place: the metadata that stops both being enabled together.
+    /// The original's package ID appears in one place only, the metadata that stops both being enabled together;
+    /// its author is credited wherever this version describes itself.
     /// </summary>
     [TestFixture]
     public class PackageIdentityTests
@@ -49,6 +50,22 @@ namespace HaulersDream.Tests
             if (File.Exists(path)) // absent until this mod has its own Workshop page
                 Assert.That(File.ReadAllText(path).Trim(), Is.Not.EqualTo("3742459652"));
         }
+
+        // The CC BY-NC-SA license asks for this credit wherever the mod is shared, so an edit must not lose it.
+        [TestCase("About/About.xml")]
+        [TestCase("About/SteamDescription.txt")]
+        [TestCase("About/Disclaimer.md")]
+        [TestCase("README.md")]
+        public void TheOriginalAuthorIsCredited(string file)
+        {
+            string text = File.ReadAllText(Path.Combine(RepoRoot(), file));
+            Assert.That(text, Does.Contain("I'm A Giraffe").And.Contain("https://github.com/Refzlund/haulers-dream")
+                .And.Contain("tinkxiu"));
+        }
+
+        [Test]
+        public void TheOriginalAuthorIsNotListedAsThisVersionsAuthor()
+            => Assert.That(About().Element("author")?.Value, Is.EqualTo("tinkxiu"));
 
         private static string Constant(string source, string name)
             => Regex.Match(source, "const string " + name + " = \"([^\"]+)\"").Groups[1].Value;
