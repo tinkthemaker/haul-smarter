@@ -106,9 +106,13 @@ namespace HaulersDream
             //       working" bug for every allowIncapable pawn — the exact regression the NOTE above records.
             // WorkCapabilityProbe (not a raw WorkTypeIsDisabled) keeps a malformed modded pawn from throwing out of
             // this sweep, and routes through the allPawnsCanHaul override for free.
+            //   (c) for a MECH, the allow-mechanoids setting and nothing else, exactly like that gate: a Tunneler or
+            //       Agrihand has no Hauling work type, yet scoops and unloads like any other pawn.
+            var s = HaulersDreamMod.Settings;
             bool drop = SoftlockDropPolicy.ShouldDrop(
-                haulingDisabled: WorkCapabilityProbe.IsDisabled(pawn, WorkTypeDefOf.Hauling)
-                                 && !(HaulersDreamMod.Settings?.allowIncapable ?? false),
+                haulingDisabled: SoftlockDropPolicy.UnloadRefuses(pawn.RaceProps.IsMechanoid,
+                    WorkCapabilityProbe.IsDisabled(pawn, WorkTypeDefOf.Hauling),
+                    s?.allowIncapable ?? false, s?.allowMechanoids ?? true),
                 isMech: pawn.RaceProps.IsMechanoid,
                 mechState: MechStateOf(pawn),
                 taggedCount: liveTagged,

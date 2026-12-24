@@ -52,6 +52,13 @@ namespace HaulersDream
             dropPawn = null;
             if (map == null || thing == null || thing.Destroyed || thing.def == null)
                 return true;
+            // A tunneler's drilled units are gathered first; the finished stacks come back through here.
+            if (TunnelerDrillCompat.TryGather(thing, center, map, mode, out var gathered))
+            {
+                lastResultingThing = gathered;
+                result = true;
+                return false;
+            }
             if (!InferencePolicy.IsRoutablePlacement(routing, mode == ThingPlaceMode.Near, thing.def.category == ThingCategory.Item))
                 return true;
 
@@ -883,7 +890,9 @@ namespace HaulersDream
                 // colony yield), so scooping it would make a Haul-trained bear pocket/haul its meal before eating.
                 // The animal's catch is left alone.
                 case JobDriver_Fish _: type = HaulSourceType.Fishing; return true;
-                default: type = default; return false;
+                default:
+                    type = HaulSourceType.DeepDrill;
+                    return driver != null && TunnelerDrillCompat.IsDrillDriver(driver.GetType());
             }
         }
 

@@ -26,6 +26,12 @@ namespace HaulersDream.Core
     /// <c>CarryingCapacity</c> will get a correspondingly large kg ceiling — intended (that mech is built to haul a
     /// lot), and a player can lower the multiplier.</para>
     ///
+    /// <para>Some mods build a hauler by raising <c>MassUtility.Capacity</c> for it and leave the
+    /// <c>CarryingCapacity</c> stat alone (Logistics Mechanoid: 385 kg against a stat of 120). Reading only the stat
+    /// ignores that, so a mass capacity ABOVE what the game itself gives a body of that size is taken as the mod's
+    /// word on what the mech can carry, whenever it is the larger number. An unraised mass capacity never counts,
+    /// so a damaged mech whose stat has fallen below it still carries less.</para>
+    ///
     /// <para>Pure, so it is unit-tested headlessly; the game-coupled stat reads live in
     /// <c>HaulersDream.CarryCapacity</c>, which feeds this the resolved inputs.</para>
     /// </summary>
@@ -36,8 +42,11 @@ namespace HaulersDream.Core
         /// <param name="statCarryingCapacity"><c>pawn.GetStatValue(StatDefOf.CarryingCapacity)</c> — the UI value.</param>
         /// <param name="massUtilityCapacity"><c>MassUtility.Capacity(pawn)</c> — vanilla <c>BodySize × 35</c> (CE CarryWeight under CE).</param>
         /// <param name="mechMultiplier">The optional per-mech multiplier (<c>HaulersDreamSettings.mechHaulMultiplier</c>); ≤ 0 is treated as 1.</param>
+        /// <param name="unmoddedMassCapacity">What vanilla alone gives this body (<c>BodySize × 35</c>). A
+        /// <paramref name="massUtilityCapacity"/> above it was raised by a mod.</param>
         public static float BaseCapacity(bool isPlayerMech, bool ceActive,
-            float statCarryingCapacity, float massUtilityCapacity, float mechMultiplier)
+            float statCarryingCapacity, float massUtilityCapacity, float mechMultiplier,
+            float unmoddedMassCapacity)
         {
             // CE owns the capacity model end to end — never mix CarryingCapacity into it.
             if (ceActive)
@@ -45,7 +54,10 @@ namespace HaulersDream.Core
             if (isPlayerMech)
             {
                 float mult = mechMultiplier > 0f ? mechMultiplier : 1f;
-                return statCarryingCapacity * mult;
+                bool raisedByMod = massUtilityCapacity > unmoddedMassCapacity + 0.01f;
+                float own = raisedByMod && massUtilityCapacity > statCarryingCapacity
+                    ? massUtilityCapacity : statCarryingCapacity;
+                return own * mult;
             }
             return massUtilityCapacity;
         }

@@ -184,6 +184,7 @@ namespace HaulersDream
             => typeof(JobDriver_PlantWork).IsAssignableFrom(dc)
                 || typeof(JobDriver_Mine).IsAssignableFrom(dc)
                 || typeof(JobDriver_OperateDeepDrill).IsAssignableFrom(dc)
+                || TunnelerDrillCompat.IsDrillDriver(dc)
                 || typeof(JobDriver_GatherAnimalBodyResources).IsAssignableFrom(dc)
                 || typeof(JobDriver_Strip).IsAssignableFrom(dc)
                 || typeof(JobDriver_Deconstruct).IsAssignableFrom(dc);

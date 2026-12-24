@@ -13,7 +13,9 @@ namespace HaulersDream
     /// every pawn, so a mech's load ignored its actual hauling stat and every mech hauled the same tiny amount; the
     /// previous multiplier-only fix just scaled that wrong base. For humanlikes/animals (and everyone under Combat
     /// Extended) this stays <see cref="MassUtility.Capacity"/> — the inventory-mass model the overload break-even
-    /// math and the move-speed StatPart are tuned around. The selection rule is the pure
+    /// math and the move-speed StatPart are tuned around. A mod can instead give its mech a larger
+    /// <see cref="MassUtility.Capacity"/> (Logistics Mechanoid: 385 kg, with a carrying capacity stat of only 120);
+    /// that raised figure is then the mech's real limit and is used. The selection rule is the pure
     /// <see cref="Core.CarryCapacityPolicy"/>.</para>
     ///
     /// <para>Every HD carry/overload decision reads capacity through here (the live ceilings in
@@ -47,7 +49,8 @@ namespace HaulersDream
             float statCap = pawn.GetStatValue(StatDefOf.CarryingCapacity);
             float mult = s != null ? s.mechHaulMultiplier : 1f;
             return Core.CarryCapacityPolicy.BaseCapacity(isPlayerMech: true, ceActive: false,
-                statCarryingCapacity: statCap, massUtilityCapacity: massCap, mechMultiplier: mult);
+                statCarryingCapacity: statCap, massUtilityCapacity: massCap, mechMultiplier: mult,
+                unmoddedMassCapacity: pawn.BodySize * MassUtility.MassCapacityPerBodySize);
         }
     }
 }

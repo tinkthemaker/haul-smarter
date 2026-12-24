@@ -6,6 +6,26 @@ namespace HaulersDream.Tests
     [TestFixture]
     public class SoftlockDropPolicyTests
     {
+        // A Tunneler or Agrihand has no Hauling work type but does collect and unload, so it is not stranded.
+        [TestCase(true)]
+        [TestCase(false)]
+        public void Mech_WithoutHaulingWork_IsNotRefused_WhenMechsAreAllowed(bool haulingWorkDisabled)
+            => Assert.That(SoftlockDropPolicy.UnloadRefuses(true, haulingWorkDisabled, false, true), Is.False);
+
+        // The drop check and the unload gate must give the same answer for every mech and undrafted colonist.
+        [Test]
+        public void UnloadRefuses_MatchesTheUnloadGate()
+        {
+            var both = new[] { true, false };
+            foreach (bool mech in both)
+            foreach (bool disabled in both)
+            foreach (bool allowIncapable in both)
+            foreach (bool allowMechs in both)
+                Assert.That(SoftlockDropPolicy.UnloadRefuses(mech, disabled, allowIncapable, allowMechs),
+                    Is.EqualTo(!EligibilityPolicy.IsEligible(mech, !mech, false, disabled, allowMechs, true, allowIncapable)),
+                    $"mech {mech} disabled {disabled} allowIncapable {allowIncapable} allowMechs {allowMechs}");
+        }
+
         // A capable hauler (nothing disabled, not a stuck mech) keeps its cargo: it will unload on its own,
         // so never yank items out from under it.
         [Test]

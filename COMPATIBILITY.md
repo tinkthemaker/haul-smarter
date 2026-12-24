@@ -525,8 +525,13 @@ custom Misc. Robots definition family. The component tracks carried goods; work 
 remain separate. Automatic pickup and unloading retain the shared pawn eligibility checks.
 
 - **Mechanoids** — an intended, `allowMechanoids`-gated target (default **on**). A colony hauler/lifter
-  mech scoops, bulk-hauls (at its plain carry limit — the slowdown overload model is skipped for
-  non-humanlikes), and auto-unloads coherently. `allowMechanoids = off` disables all of it.
+  mech scoops, bulk-hauls (past its carry limit under the smart-overload setting, slowed like a
+  colonist), and auto-unloads coherently. `allowMechanoids = off` disables all of it.
+- **Logistics Mechanoid** (`Pal5k.LogisticsMechanoid`) — raises `MassUtility.Capacity` to 385 and leaves the
+  carrying capacity stat at 120. HD uses a mech's mass capacity when a mod has raised it above the stat.
+- **Tunnelers ARE deep drills** (`MrKociak.BiotechTunnelersAreDeepDrills`) — its own drilling job creates
+  ore one unit at a time. HD gathers one job's units into normal stacks before placing them, and handles
+  them under the deep-drill setting.
 - **Animals (vanilla + modded, e.g. Vanilla Animals Expanded)** — they *get* the comp but are
   structurally unreachable by HD's bulk haul: a trained-haul animal hauls via the animal think tree's
   `JobGiver_Haul → HaulAIUtility.HaulToStorageJob`, never through `WorkGiver_HaulGeneral.JobOnThing`

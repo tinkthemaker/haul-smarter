@@ -31,6 +31,21 @@ namespace HaulersDream.Core
     public static class SoftlockDropPolicy
     {
         /// <summary>
+        /// Will HD's own unload refuse this pawn because of what it is? Must agree with
+        /// <see cref="EligibilityPolicy.IsEligible"/>, the gate that unload uses.
+        ///
+        /// <para>A MECH is decided by the "allow mechanoids" setting alone. Only a Lifter-type mech has the Hauling
+        /// work type at all, so asking for it called every Tunneler, Agrihand and Constructoid incapable and dropped
+        /// what each had just collected, every time the check came round, while it was still working.</para>
+        /// </summary>
+        /// <param name="isMech">The pawn is a mechanoid.</param>
+        /// <param name="haulingWorkDisabled">The Hauling WORK TYPE is disabled for the pawn.</param>
+        /// <param name="allowIncapable">The "allow incapable pawns" setting.</param>
+        /// <param name="allowMechanoids">The "allow mechanoids" setting.</param>
+        public static bool UnloadRefuses(bool isMech, bool haulingWorkDisabled, bool allowIncapable, bool allowMechanoids)
+            => isMech ? !allowMechanoids : haulingWorkDisabled && !allowIncapable;
+
+        /// <summary>
         /// Should this pawn's HD-tagged cargo be force-dropped?
         ///
         /// Decision order (first match wins):
@@ -52,7 +67,7 @@ namespace HaulersDream.Core
         /// reported bug: such a pawn would scoop yields while working and then drop them on the ground as it
         /// carried on with its task (e.g. sowing). Only genuine incapability (or a stuck mech) strands cargo.
         /// </summary>
-        /// <param name="haulingDisabled">The Hauling work tag is disabled (incapable type / forced off).</param>
+        /// <param name="haulingDisabled">HD's own unload refuses this pawn (<see cref="UnloadRefuses"/>).</param>
         /// <param name="isMech">The pawn is a mechanoid (only then is <paramref name="mechState"/> consulted).</param>
         /// <param name="mechState">The mech's stuck-state classification (ignored when <paramref name="isMech"/> is false).</param>
         /// <param name="taggedCount">How many HD-tagged stacks the pawn currently holds.</param>
