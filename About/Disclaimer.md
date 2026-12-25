@@ -4,7 +4,9 @@ This mod is largely implemented by **Fable 5** and **Opus 4.8** (Anthropic's Cla
 relatively few direct interventions from a human developer (me). For many users this is an important
 distinction, so it is stated plainly here.
 
-All code is human-reviewed by me.
+All code is human-reviewed by me, is fully available in the
+[GitHub repository](https://github.com/tinkthemaker/haul-smarter), and every update ships through a Pull
+Request — so the complete history and every change are open to inspection.
 
 Haul Smarter is a modified version, by tinkxiu, of
 [Hauler's Dream](https://github.com/Refzlund/haulers-dream) by I'm A Giraffe (Refzlund).

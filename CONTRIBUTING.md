@@ -4,7 +4,7 @@ Thanks for helping out! This page covers the local setup, the workflow, and how 
 
 ## Setup
 
-1. Install [Bun](https://bun.sh) and the [.NET SDK](https://dotnet.microsoft.com/download) 8.0+.
+1. Install [Bun](https://bun.sh) and the [.NET SDK](https://dotnet.microsoft.com/download) 10.0+.
    No RimWorld install is needed to build or test (the game API comes from the
    `Krafs.Rimworld.Ref` reference assemblies).
 2. `bun install`

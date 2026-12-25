@@ -13,7 +13,7 @@ micro-management — all optional and tunable.
 - Everything is behind mod-settings toggles; defaults preserve or improve vanilla behaviour.
 
 > **How this mod is made:** Haul Smarter is largely implemented by AI models (Fable 5 and Opus
-> 4.8) and human-reviewed. See [the disclaimer](#how-this-mod-is-made) below
+> 4.8), human-reviewed, and developed in the open. See [the disclaimer](#how-this-mod-is-made) below
 > or [About/Disclaimer.md](About/Disclaimer.md) for the full note.
 
 This README is the long-form documentation. The
@@ -312,7 +312,9 @@ This mod is largely implemented by **Fable 5** and **Opus 4.8** (Anthropic's Cla
 relatively few direct interventions from a human developer (me). For many users this is an important
 distinction, so it is stated plainly here.
 
-All code is human-reviewed by me.
+All code is human-reviewed by me, is fully available in the
+[GitHub repository](https://github.com/tinkthemaker/haul-smarter), and every update ships through a Pull
+Request — so the complete history and every change are open to inspection.
 
 Haul Smarter is a modified version, by tinkxiu, of
 [Hauler's Dream](https://github.com/Refzlund/haulers-dream) by I'm A Giraffe (Refzlund).
@@ -339,7 +341,7 @@ Turn the original Hauler's Dream off first: the two cannot run together.
 ## Building from source
 
 Prerequisites: [Bun](https://bun.sh) and the [.NET SDK](https://dotnet.microsoft.com/download)
-8.0+ (the mod targets `net48` and builds via reference assemblies — no RimWorld install or Visual
+10.0+ (the mod targets `net10.0` and builds via reference assemblies — no RimWorld install or Visual
 Studio required; `Krafs.Rimworld.Ref` provides the game API).
 
 ```sh

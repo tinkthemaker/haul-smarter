@@ -101,6 +101,7 @@ Right-click → "Plan prioritized [task]…" to set up a whole job at once.
 Original mod, artwork and translations by I'm A Giraffe (Refzlund): [url=https://github.com/Refzlund/haulers-dream]source on GitHub[/url]. Changes in this version by tinkxiu.
 Shared under [url=https://creativecommons.org/licenses/by-nc-sa/4.0/]CC BY-NC-SA 4.0[/url], the same license as the original.
 
-Development accelerated via Opus 4.8 and Fable 5. All code is human-reviewed by me.
+Development accelerated via Opus 4.8 and Fable 5. All code is human-reviewed by me. Read more [url=https://github.com/tinkthemaker/haul-smarter/blob/main/About/Disclaimer.md]here[/url].
+Full feature list, compatibility notes etc. can be seen on [url=https://github.com/tinkthemaker/haul-smarter]GitHub[/url].
 
 Thanks to the authors of every mod mentioned above for the inspiration. Leave your suggestions in the comments!
