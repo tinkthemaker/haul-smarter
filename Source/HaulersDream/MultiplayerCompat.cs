@@ -96,22 +96,22 @@ namespace HaulersDream
             if (!Active)
                 return;
             try { ordinaryRouteRegistered = MpHooks.RegisterOrdinaryRoute(); }
-            catch (Exception e) { Log.Warning("[Hauler's Dream] Planned route sync unavailable: " + e); }
+            catch (Exception e) { Log.Warning("[Haul Smarter] Planned route sync unavailable: " + e); }
             try { sowRouteRegistered = MpHooks.RegisterSowRoute(); }
-            catch (Exception e) { Log.Warning("[Hauler's Dream] Planned sow route sync unavailable: " + e); }
+            catch (Exception e) { Log.Warning("[Haul Smarter] Planned sow route sync unavailable: " + e); }
             try { removeFloorRouteRegistered = MpHooks.RegisterRemoveFloorRoute(); }
-            catch (Exception e) { Log.Warning("[Hauler's Dream] Planned floor route sync unavailable: " + e); }
+            catch (Exception e) { Log.Warning("[Haul Smarter] Planned floor route sync unavailable: " + e); }
             try { refuelRecoveryRegistered = MpHooks.RegisterRefuelRecovery(); }
-            catch (Exception e) { Log.Warning("[Hauler's Dream] Refuel recovery sync unavailable: " + e); }
+            catch (Exception e) { Log.Warning("[Haul Smarter] Refuel recovery sync unavailable: " + e); }
             try { explicitHaulRegistered = MpHooks.RegisterExplicitHaul(); }
-            catch (Exception e) { Log.Warning("[Hauler's Dream] Explicit hauling sync unavailable: " + e); }
+            catch (Exception e) { Log.Warning("[Haul Smarter] Explicit hauling sync unavailable: " + e); }
             try
             {
                 transporterRegistered = MpHooks.RegisterTransporter();
             }
             catch (Exception e)
             {
-                Log.Warning("[Hauler's Dream] Transporter command sync registration failed; "
+                Log.Warning("[Haul Smarter] Transporter command sync registration failed; "
                     + "these actions are unavailable in multiplayer. " + e);
             }
             try
@@ -120,7 +120,7 @@ namespace HaulersDream
             }
             catch (Exception e)
             {
-                Log.Warning("[Hauler's Dream] Nearby hauling sync registration failed; "
+                Log.Warning("[Haul Smarter] Nearby hauling sync registration failed; "
                     + "this action is unavailable in multiplayer. " + e);
             }
             // Keep this command's readiness independent of registration failures in other features.
@@ -130,13 +130,13 @@ namespace HaulersDream
             }
             catch (Exception e)
             {
-                Log.Warning("[Hauler's Dream] Inventory quantity drop sync registration failed; "
+                Log.Warning("[Haul Smarter] Inventory quantity drop sync registration failed; "
                     + "this action is unavailable in multiplayer. " + e);
             }
             try { billBatchModeRegistered = MpHooks.RegisterBillBatchMode(); }
             catch (Exception e)
             {
-                Log.Warning("[Hauler's Dream] Bill batch mode sync unavailable: " + e);
+                Log.Warning("[Haul Smarter] Bill batch mode sync unavailable: " + e);
             }
             // Register the remaining small-arity handlers separately from the guarded route commands above.
             // A route registration failure leaves that route unavailable during an active MP session.
@@ -148,7 +148,7 @@ namespace HaulersDream
             }
             catch (Exception e)
             {
-                Log.Warning("[Hauler's Dream] Multiplayer sync registration failed; "
+                Log.Warning("[Haul Smarter] Multiplayer sync registration failed; "
                             + "player-initiated toggles may desync in MP. " + e);
             }
         }

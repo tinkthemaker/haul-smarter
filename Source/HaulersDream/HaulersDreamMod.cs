@@ -121,7 +121,7 @@ namespace HaulersDream
                 if (method == null)
                 {
                     HDLog.Err($"DROP-PROTECTION TRIPWIRE: vanilla {type.Name}.{methodName} was not found on this "
-                        + "RimWorld build (renamed or removed). Hauler's Dream can no longer stop pawns from "
+                        + "RimWorld build (renamed or removed). Haul Smarter can no longer stop pawns from "
                         + "dropping the crops / milk / drugs it scooped into their inventory — this needs a code "
                         + "update. Please report it with this log attached.");
                     continue;
@@ -211,7 +211,7 @@ namespace HaulersDream
                 {
                     StorageCommitments.Disable();
                     HDLog.Err($"STORAGE-SEAM TRIPWIRE: vanilla {type.Name}.{methodName} was not found on this "
-                        + "RimWorld build (renamed or removed). Hauler's Dream cannot arbitrate how much each "
+                        + "RimWorld build (renamed or removed). Haul Smarter cannot arbitrate how much each "
                         + "hauler may take to a stockpile without it, so the whole storage-sharing feature is "
                         + "now OFF and hauling falls back to the base game's own behaviour — this needs a code "
                         + "update. Please report it with this log attached.");
@@ -228,9 +228,9 @@ namespace HaulersDream
                 if (bound)
                     continue;
                 StorageCommitments.Disable();
-                HDLog.Err($"STORAGE-SEAM TRIPWIRE: vanilla {type.Name}.{methodName} exists but Hauler's Dream's "
+                HDLog.Err($"STORAGE-SEAM TRIPWIRE: vanilla {type.Name}.{methodName} exists but Haul Smarter's "
                     + $"{patchClass} did not attach to it. Another mod may have replaced the method, or HD's "
-                    + "patch is missing. Leaving the rest of the seam running would let Hauler's Dream strip "
+                    + "patch is missing. Leaving the rest of the seam running would let Haul Smarter strip "
                     + "the destination reservation with nothing in its place, so the whole storage-sharing "
                     + "feature is now OFF and hauling falls back to the base game's own behaviour. Please "
                     + "report it with this log attached.");
@@ -365,7 +365,7 @@ namespace HaulersDream
                 {
                     // Never fatal: a method we can't attach the tagger to simply won't carry the breadcrumb.
                     HDLog.Warn($"could not attach the exception tagger to {method.DeclaringType?.FullName}.{method.Name} "
-                        + $"— exceptions through it won't carry the Hauler's Dream breadcrumb. {e.GetType().Name}: {e.Message}");
+                        + $"— exceptions through it won't carry the Haul Smarter breadcrumb. {e.GetType().Name}: {e.Message}");
                 }
             }
             HDLog.Dbg($"exception tagger attached to {tagged} of {methods.Count} patched method(s).");
@@ -523,7 +523,7 @@ namespace HaulersDream
     public static class HDLog
     {
         /// <summary>The one place the log prefix is defined. Change it here and every HD log line updates.</summary>
-        public const string Tag = "[Hauler's Dream] ";
+        public const string Tag = "[Haul Smarter] ";
 
         // Every channel — including verbose DBG, which a normal player never sees in the console — is written to an
         // always-on, disk-backed trail (HDDebugLog) so a log a player shares carries Hauler's Dream's own recent
@@ -714,9 +714,9 @@ namespace HaulersDream
                 // First time: the full breadcrumb, once to the disk trail AND the console (Log.ErrorOnce dedupes
                 // the console by key).
                 ErrOnce(
-                    $"an exception passed through {where}, a method Hauler's Dream patches. "
+                    $"an exception passed through {where}, a method Haul Smarter patches. "
                     + BlamePolicy.Describe(involvement)
-                    + " Hauler's Dream neither alters nor swallows it. The stack below is the one captured when "
+                    + " Haul Smarter neither alters nor swallows it. The stack below is the one captured when "
                     + "the exception reached this method; the game's own report continues from here.\n"
                     + rendered,
                     key);

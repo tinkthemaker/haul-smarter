@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-<HaulersDream.SettingsCategory>Hauler's Dream</HaulersDream.SettingsCategory>
-<HaulersDream.SettingsHeaderFallback>Hauler's Dream</HaulersDream.SettingsHeaderFallback>
-<HaulersDream.Settings.MultiplayerLocked>マルチプレイ中、Hauler's Dreamの設定はホストによって管理されます。参加すると設定は同期されます——ホストに合わせるには、Multiplayerの「Apply configs（設定を適用）」のプロンプトを承認してください。設定を変更するにはマルチプレイのゲームから退出してください。</HaulersDream.Settings.MultiplayerLocked>
+<HaulersDream.SettingsCategory>Haul Smarter</HaulersDream.SettingsCategory>
+<HaulersDream.SettingsHeaderFallback>Haul Smarter</HaulersDream.SettingsHeaderFallback>
+<HaulersDream.Settings.MultiplayerLocked>マルチプレイ中、Haul Smarterの設定はホストによって管理されます。参加すると設定は同期されます——ホストに合わせるには、Multiplayerの「Apply configs（設定を適用）」のプロンプトを承認してください。設定を変更するにはマルチプレイのゲームから退出してください。</HaulersDream.Settings.MultiplayerLocked>
 <HaulersDream.Tab.General>全般</HaulersDream.Tab.General>
 <HaulersDream.Tab.Sharing>共有 &amp; 配達</HaulersDream.Tab.Sharing>
 <HaulersDream.Tab.Bulk>一括 &amp; 運搬者</HaulersDream.Tab.Bulk>
 <HaulersDream.Tab.Routing>道中 &amp; ルート</HaulersDream.Tab.Routing>
 <HaulersDream.Tab.Sources>調達元 &amp; 担当者</HaulersDream.Tab.Sources>
 <HaulersDream.Tab.Planners>プランナー &amp; 詳細設定</HaulersDream.Tab.Planners>
-<HaulersDream.Setting.MasterEnabled>Hauler's Dreamを有効化</HaulersDream.Setting.MasterEnabled>
-<HaulersDream.Setting.MasterEnabledDesc>マスタースイッチです。オフにすると、Hauler's Dreamは自動運搬動作（作業の収穫物の回収、近くの戦利品のかき集め、一括運搬、道中での拾い上げ、保管庫へのルーティング）を新たに開始しなくなります。再起動なしで、何らかの問題にこのMODが関与しているかどうかを切り分けるのに便利です。すでに物資を回収済みのポーンは通常どおりそれを降ろします（何かが取り残されることは決してありません）。また、ポーンごとの「所持品を降ろす」ボタンは引き続き利用できます。（作業能力の上書きと右クリックの指示メニューには独自の切り替えがあり、このスイッチの影響を受けません。）デフォルトはオンです。</HaulersDream.Setting.MasterEnabledDesc>
+<HaulersDream.Setting.MasterEnabled>Haul Smarterを有効化</HaulersDream.Setting.MasterEnabled>
+<HaulersDream.Setting.MasterEnabledDesc>マスタースイッチです。オフにすると、Haul Smarterは自動運搬動作（作業の収穫物の回収、近くの戦利品のかき集め、一括運搬、道中での拾い上げ、保管庫へのルーティング）を新たに開始しなくなります。再起動なしで、何らかの問題にこのMODが関与しているかどうかを切り分けるのに便利です。すでに物資を回収済みのポーンは通常どおりそれを降ろします（何かが取り残されることは決してありません）。また、ポーンごとの「所持品を降ろす」ボタンは引き続き利用できます。（作業能力の上書きと右クリックの指示メニューには独自の切り替えがあり、このスイッチの影響を受けません。）デフォルトはオンです。</HaulersDream.Setting.MasterEnabledDesc>
 <HaulersDream.Setting.DrawDetourLines>デバッグ用の迂回線を描画（開発者向け）</HaulersDream.Setting.DrawDetourLines>
 <HaulersDream.Setting.DrawDetourLinesDesc>開発者専用の診断機能：道中の拾い上げと保管庫ルーティングの迂回を色付きの線で描画し、ポーンがなぜ迂回したのかを確認できます。保存されません。ゲームを起動するたびにオフにリセットされます。</HaulersDream.Setting.DrawDetourLinesDesc>
 <HaulersDream.Setting.CarryLimit>携行上限：各ポーンの最大運搬能力の{0}</HaulersDream.Setting.CarryLimit>
@@ -19,12 +19,12 @@
 <HaulersDream.Setting.DropThenHaul>いったん床に落としてから拾う（リアル）</HaulersDream.Setting.DropThenHaul>
 <HaulersDream.Setting.DropThenHaulDesc>オンにすると、収穫・採掘した物資はいったん地面に落ち、作業の合間にポーンがそれを所持品へ拾い集めます。オフにすると、物資は直接所持品に入ります（地面を経由しません）。</HaulersDream.Setting.DropThenHaulDesc>
 <HaulersDream.Setting.MarkForUnload>回収した物資を自動で降ろす（作業の終わり、食事や娯楽の前後、積みすぎたとき、および下の間隔で）。オフ：ポーンは「所持品を降ろす」ボタンを押すまで運び続けます。</HaulersDream.Setting.MarkForUnload>
-<HaulersDream.Setting.UnloadAllSurplus>Hauler's Dream自身が拾ったのではない、ポーンが運んでいる余剰の所持品も片付ける（デフォルトはオフ）</HaulersDream.Setting.UnloadAllSurplus>
-<HaulersDream.Setting.UnloadAllSurplusDesc>デフォルトはオフ：Hauler's Dreamは自身が回収した物資だけを降ろすため、入植者のサイドアームや携行中の薬・水、取引品に手を出すことは決してありません。これをオンにすると、ポーンが理由なく運んでいる余剰（取引、他のMOD、手動の移動による物）も片付けてくれる便利機能になります。「余剰」からは、ポーンが保持する食料・ドラッグ・所持品ストックやあらゆる武器ロードアウト品（弾薬を含む）、バニラの中毒・依存ドラッグ、サイドアーム・薬・衛生MODが所持品に保持する物（すべて自動検出）、そして下の「個別アイテム降ろし設定」で保持に指定した物が除外されます。また、保管先のある山だけが対象で、キャラバン積み込み用の所持品はそのままにされます。</HaulersDream.Setting.UnloadAllSurplusDesc>
+<HaulersDream.Setting.UnloadAllSurplus>Haul Smarter自身が拾ったのではない、ポーンが運んでいる余剰の所持品も片付ける（デフォルトはオフ）</HaulersDream.Setting.UnloadAllSurplus>
+<HaulersDream.Setting.UnloadAllSurplusDesc>デフォルトはオフ：Haul Smarterは自身が回収した物資だけを降ろすため、入植者のサイドアームや携行中の薬・水、取引品に手を出すことは決してありません。これをオンにすると、ポーンが理由なく運んでいる余剰（取引、他のMOD、手動の移動による物）も片付けてくれる便利機能になります。「余剰」からは、ポーンが保持する食料・ドラッグ・所持品ストックやあらゆる武器ロードアウト品（弾薬を含む）、バニラの中毒・依存ドラッグ、サイドアーム・薬・衛生MODが所持品に保持する物（すべて自動検出）、そして下の「個別アイテム降ろし設定」で保持に指定した物が除外されます。また、保管先のある山だけが対象で、キャラバン積み込み用の所持品はそのままにされます。</HaulersDream.Setting.UnloadAllSurplusDesc>
 <HaulersDream.Setting.ItemUnloadButton>個別アイテム降ろし設定…</HaulersDream.Setting.ItemUnloadButton>
 <HaulersDream.Setting.ItemUnloadButtonN>個別アイテム降ろし設定（{0}）…</HaulersDream.Setting.ItemUnloadButtonN>
 <HaulersDream.ItemUnload.Title>個別アイテム降ろし設定</HaulersDream.ItemUnload.Title>
-<HaulersDream.ItemUnload.Desc>Hauler's Dreamがポーンの所持品にある特定アイテムをどう扱うかを設定します。アイテムごとに次から選びます：降ろさない（山ごと保持）、最大N個まで保持（N個まで携行し残りを降ろす）、常に降ろす（他のMODが保持しようとしても片付ける）。ルールのないアイテムは通常の動作になります。ここでのルールは、武器ロードアウト・サイドアーム・薬・衛生・中毒アイテムの自動保持検出を上書きします。アンインストールしたMODのアイテムに対する選択は記憶され、MODを再導入すれば復元され、セーブの読み込みには一切影響しません。（ヒント：ロードアウト/弾薬MODを使っている場合は、そのロードアウトで弾薬量を設定してください。MODがその量まで弾薬を補充し直します。）</HaulersDream.ItemUnload.Desc>
+<HaulersDream.ItemUnload.Desc>Haul Smarterがポーンの所持品にある特定アイテムをどう扱うかを設定します。アイテムごとに次から選びます：降ろさない（山ごと保持）、最大N個まで保持（N個まで携行し残りを降ろす）、常に降ろす（他のMODが保持しようとしても片付ける）。ルールのないアイテムは通常の動作になります。ここでのルールは、武器ロードアウト・サイドアーム・薬・衛生・中毒アイテムの自動保持検出を上書きします。アンインストールしたMODのアイテムに対する選択は記憶され、MODを再導入すれば復元され、セーブの読み込みには一切影響しません。（ヒント：ロードアウト/弾薬MODを使っている場合は、そのロードアウトで弾薬量を設定してください。MODがその量まで弾薬を補充し直します。）</HaulersDream.ItemUnload.Desc>
 <HaulersDream.ItemUnload.ClearAll>すべてクリア</HaulersDream.ItemUnload.ClearAll>
 <HaulersDream.ItemUnload.ModeDefault>デフォルト</HaulersDream.ItemUnload.ModeDefault>
 <HaulersDream.ItemUnload.ModeKeepAll>降ろさない</HaulersDream.ItemUnload.ModeKeepAll>
@@ -44,7 +44,7 @@
 <HaulersDream.Setting.BuildFromInventoryPartial>所持品からの部分的な建築を許可する</HaulersDream.Setting.BuildFromInventoryPartial>
 <HaulersDream.Setting.BuildFromInventoryPartialDesc>通常、建築は全体に必要な資材がそろうまで開始されません。これをオンにすると、必要な総量に満たなくても、所持品にある資材だけで骨組みを開始し進めます。残りは資材が手に入り次第届けられます。バニラの全か無かのルールを変えるため、デフォルトはオフです。「所持品から建築する」が必要です。</HaulersDream.Setting.BuildFromInventoryPartialDesc>
 <HaulersDream.Setting.ShareForCrafting>携行中の資材を製作作業指示に使う</HaulersDream.Setting.ShareForCrafting>
-<HaulersDream.Setting.ShareForCraftingDesc>有効にすると、製作の作業指示でHauler's Dreamが追跡する携行資材を使用できます。製作者自身が持つ資材も対象です。この設定によって、HDが追跡していない私物が作業指示の材料として使えるようになるわけではありません。Common Senseが材料を集める場合、HDは通常の作業指示の材料検索に携行資材を追加せず、材料の収集をCommon Senseに任せます。</HaulersDream.Setting.ShareForCraftingDesc>
+<HaulersDream.Setting.ShareForCraftingDesc>有効にすると、製作の作業指示でHaul Smarterが追跡する携行資材を使用できます。製作者自身が持つ資材も対象です。この設定によって、HDが追跡していない私物が作業指示の材料として使えるようになるわけではありません。Common Senseが材料を集める場合、HDは通常の作業指示の材料検索に携行資材を追加せず、材料の収集をCommon Senseに任せます。</HaulersDream.Setting.ShareForCraftingDesc>
 <HaulersDream.Setting.ShareMeetInMiddle>手の空いた運搬者が作業者に近づいて物資を手渡す</HaulersDream.Setting.ShareMeetInMiddle>
 <HaulersDream.Setting.BatchWorkDeliveries>1回の往復で多数の予約済み建築分の資材を運ぶ</HaulersDream.Setting.BatchWorkDeliveries>
 <HaulersDream.Setting.BatchWorkDeliveriesDesc>安価なものを大量に建てる（例：長い柵）とき、ポーンは予約済みの多数の建築分の資材を手いっぱいに持ち、少しずつ往復するのではなく、1回の往復でそれぞれに届けます。手で運ぶので速度低下はありません。</HaulersDream.Setting.BatchWorkDeliveriesDesc>
@@ -59,7 +59,7 @@
   <HaulersDream.Setting.EatFromVehiclesAway>拠点を離れているとき車両の積荷からも食べる</HaulersDream.Setting.EatFromVehiclesAway>
   <HaulersDream.Setting.EatFromVehiclesAwayDesc>「動く食堂」を拡張します。拠点外のマップでは、空腹の入植者が駄獣と同じように、停車中の車両の積荷から食料を取って食べられます。拠点を離れているときのみ有効で、拠点にある車両の積載内容には触れません。既定でオフ。「動く食堂」オンとVehicle Frameworkが必要です。</HaulersDream.Setting.EatFromVehiclesAwayDesc>
   <HaulersDream.Setting.DrugsForWithdrawal>禁断症状の入植者が、別の入植者が保管している薬物を受け取れるようにする</HaulersDream.Setting.DrugsForWithdrawal>
-  <HaulersDream.Setting.DrugsForWithdrawalDesc>依存している薬物を渇望している、または禁断症状に陥っている入植者がマップ上でその薬物を見つけられないとき、それを持っている別の入植者のところまで歩いて行き、1回分だけ受け取ります。この方法で手が届くのは Hauler's Dream 自身が保持している薬物だけです——「インベントリに保管」で固定した分か、倉庫へ運搬中の荷物です。入植者が自分の薬物ポリシーに従って携行している薬物には、バニラとまったく同じく手を触れません。この機能がないと、ある入植者に薬物を保管させただけで依存者からその薬物を永久に隠すことになります。バニラはそれを決して許さず、持つ理由のない薬物は入植者に置かせます。徴兵中・戦闘不能・死亡・精神崩壊中の入植者、編成中のキャラバン、車両の積荷からは決して受け取りません。依存者に薬物を一切使わせたくない場合は、その薬物ポリシーで「依存時」に許可しないよう設定してください——それは今も完全に阻止します。既定でオンです。</HaulersDream.Setting.DrugsForWithdrawalDesc>
+  <HaulersDream.Setting.DrugsForWithdrawalDesc>依存している薬物を渇望している、または禁断症状に陥っている入植者がマップ上でその薬物を見つけられないとき、それを持っている別の入植者のところまで歩いて行き、1回分だけ受け取ります。この方法で手が届くのは Haul Smarter 自身が保持している薬物だけです——「インベントリに保管」で固定した分か、倉庫へ運搬中の荷物です。入植者が自分の薬物ポリシーに従って携行している薬物には、バニラとまったく同じく手を触れません。この機能がないと、ある入植者に薬物を保管させただけで依存者からその薬物を永久に隠すことになります。バニラはそれを決して許さず、持つ理由のない薬物は入植者に置かせます。徴兵中・戦闘不能・死亡・精神崩壊中の入植者、編成中のキャラバン、車両の積荷からは決して受け取りません。依存者に薬物を一切使わせたくない場合は、その薬物ポリシーで「依存時」に許可しないよう設定してください——それは今も完全に阻止します。既定でオンです。</HaulersDream.Setting.DrugsForWithdrawalDesc>
   <HaulersDream.Setting.MedicineFromVehiclesAway>拠点を離れているとき車両や駄獣の薬で治療する</HaulersDream.Setting.MedicineFromVehiclesAway>
   <HaulersDream.Setting.MedicineFromVehiclesAwayDesc>マップに到達可能な薬がないとき、医者が車両の積荷・駄獣・他の入植者が持つ薬を使って治療できます。拠点外のマップのみ有効で、患者の医療方針に従います。既定でオフ。Vehicle Frameworkが必要です。</HaulersDream.Setting.MedicineFromVehiclesAwayDesc>
   <HaulersDream.Setting.BuildFromVehiclesAway>拠点を離れているとき車両の積荷からも建築する</HaulersDream.Setting.BuildFromVehiclesAway>
@@ -73,11 +73,11 @@
 <HaulersDream.Setting.HaulNearbyOption>右クリックに「近くのものをすべて運搬」の指示を追加</HaulersDream.Setting.HaulNearbyOption>
 <HaulersDream.Setting.HaulNearbyOptionDesc>運搬可能なアイテムの右クリックメニューに（運搬できるポーン向けに）「近くのものをすべて運搬」の選択肢を追加します。これは即座に一括かき集めを開始するので、一括運搬を発動させるために2つの運搬を優先指定する必要がなくなります。バニラの「運搬を優先」も、単一アイテム運搬として並んで表示され続けます。 選択中の Misc. Robots のロボットには運搬ボタンも追加されます。Biotech が無効でも利用できます。</HaulersDream.Setting.HaulNearbyOptionDesc>
 <HaulersDream.Setting.ManualPickup>右クリックに「Xを拾う」の指示を追加</HaulersDream.Setting.ManualPickup>
-<HaulersDream.Setting.ManualPickupDesc>地面の運搬可能アイテムの右クリックメニューに「Xを拾う」の選択肢を追加します。ポーンはクリックされた山を、追跡対象のHauler's Dream運搬として所持品へ直接拾い、それは通常の荷下ろしによって片付けられます。そのため自動荷下ろしがオフでも決して失われません。バニラの右クリック運搬選択肢への追加です。</HaulersDream.Setting.ManualPickupDesc>
+<HaulersDream.Setting.ManualPickupDesc>地面の運搬可能アイテムの右クリックメニューに「Xを拾う」の選択肢を追加します。ポーンはクリックされた山を、追跡対象のHaul Smarter運搬として所持品へ直接拾い、それは通常の荷下ろしによって片付けられます。そのため自動荷下ろしがオフでも決して失われません。バニラの右クリック運搬選択肢への追加です。</HaulersDream.Setting.ManualPickupDesc>
 <HaulersDream.Setting.KeepInInventory>右クリックに「Xを所持品に保持」の指示を追加</HaulersDream.Setting.KeepInInventory>
-<HaulersDream.Setting.KeepInInventoryDesc>地面の運搬可能アイテムの右クリックメニューに、「Xを拾う」と並んで「Xを所持品に保持」の選択肢を追加します。ポーンはクリックされた山を自分の所持品に取り込み、持ち続けます。Hauler's Dreamはそれを保管庫へ運び去ることは決してなく、ゲームの日常的な「未使用の所持品を捨てる」整理でもそれが捨てられることはありません。ポーンに意図的にアイテムを持たせたいときに使ってください。あとで手放すには、ポーンにそれを使い切らせるか、装備タブから捨てさせてください。バニラの右クリック選択肢への追加です。</HaulersDream.Setting.KeepInInventoryDesc>
+<HaulersDream.Setting.KeepInInventoryDesc>地面の運搬可能アイテムの右クリックメニューに、「Xを拾う」と並んで「Xを所持品に保持」の選択肢を追加します。ポーンはクリックされた山を自分の所持品に取り込み、持ち続けます。Haul Smarterはそれを保管庫へ運び去ることは決してなく、ゲームの日常的な「未使用の所持品を捨てる」整理でもそれが捨てられることはありません。ポーンに意図的にアイテムを持たせたいときに使ってください。あとで手放すには、ポーンにそれを使い切らせるか、装備タブから捨てさせてください。バニラの右クリック選択肢への追加です。</HaulersDream.Setting.KeepInInventoryDesc>
   <HaulersDream.Setting.KeepGearButton>装備タブに「保持数」コントロールを表示</HaulersDream.Setting.KeepGearButton>
-  <HaulersDream.Setting.KeepGearButtonDesc>コロニストの装備タブで各アイテムの右側に小さなコントロールを追加します。所持品の任意のアイテムにカーソルを合わせると、そのポーンがバックパックにいくつ保持するかを設定できます。保持中のアイテムには常に保持数が表示されます。Hauler's Dream はその数だけ保持し、残りは運び出す余剰として扱います。数を 0 にすると保持をやめます。純粋な UI 要素で、オフにするとコントロールが隠れるだけです。</HaulersDream.Setting.KeepGearButtonDesc>
+  <HaulersDream.Setting.KeepGearButtonDesc>コロニストの装備タブで各アイテムの右側に小さなコントロールを追加します。所持品の任意のアイテムにカーソルを合わせると、そのポーンがバックパックにいくつ保持するかを設定できます。保持中のアイテムには常に保持数が表示されます。Haul Smarter はその数だけ保持し、残りは運び出す余剰として扱います。数を 0 にすると保持をやめます。純粋な UI 要素で、オフにするとコントロールが隠れるだけです。</HaulersDream.Setting.KeepGearButtonDesc>
 <HaulersDream.Setting.PickupDelay.Lab>1山ごとの拾い上げ遅延</HaulersDream.Setting.PickupDelay.Lab>
 <HaulersDream.Setting.PickupDelay.Help>入植者が各物品の山の前で、原版の拾得プログレスバーを表示しながら作業し、背包に入れるまでの時間です。既定では「Xを拾う」「Xを背包に保持」という意図的な指示にのみ適用され、原版自身の拾得ディレイと完全に同じです。自動運搬と積載は即時のままなので、床撤去で出た残材の片付けが原版より遅くなることはありません。下の2つの選択肢でそれらにもディレイを付けられます。120ティック（約2秒）が原版の値です。0＝どこでも即時。</HaulersDream.Setting.PickupDelay.Help>
 <HaulersDream.Setting.PickupDelay.Instant>即時</HaulersDream.Setting.PickupDelay.Instant>
@@ -91,7 +91,7 @@
 <HaulersDream.Setting.HaulOversized>規格外の山を所持品で運ぶ</HaulersDream.Setting.HaulOversized>
 <HaulersDream.Setting.HaulOversizedDesc>単一の山が一抱えで運ぶには大きすぎるとき（例：ポーンが72しか持てないのに鋼鉄の山が75）、ポーンは一部だけを手で運んで残りを置いていくのではなく、所持品でそれを抱え、山全体を1回の往復で届けます。指示・自動の両方の運搬に適用されます。実際に保管庫が受け入れられる分しか運ばないので、何も取り残されません。</HaulersDream.Setting.HaulOversizedDesc>
 <HaulersDream.Setting.BulkHaulCorpses>死体の運搬も他の運搬と同じようにまとめて運ぶ</HaulersDream.Setting.BulkHaulCorpses>
-<HaulersDream.Setting.BulkHaulCorpsesDesc>RimWorldは死体の運搬を専用の別ジョブで処理しており、Hauler's Dreamはそこに手を出していませんでした。そのため死体に運搬を指示しても死体だけを運び、死体は常に1体ずつしか回収されませんでした。これを有効にすると、死体の運搬も他の運搬と同じように振る舞います。死体の周りに落ちている物は同じ往復で運搬役の所持品にまとめられ、別の運搬のそばに転がっている死体は通りがかりに拾えます。実際に何が一緒に運ばれるかは引き続き積載量が決めます。人型の死体（約60kg、上限は通常96kg程度）は普通どおり1回の往復を占めるので、得をするのは小動物で、いまは複数をまとめて持ち帰れます。自動はぎ取りは変わりません。ポーンが手に取る死体はすべて、手で運ぶ死体とまったく同じようにはぎ取られます。</HaulersDream.Setting.BulkHaulCorpsesDesc>
+<HaulersDream.Setting.BulkHaulCorpsesDesc>RimWorldは死体の運搬を専用の別ジョブで処理しており、Haul Smarterはそこに手を出していませんでした。そのため死体に運搬を指示しても死体だけを運び、死体は常に1体ずつしか回収されませんでした。これを有効にすると、死体の運搬も他の運搬と同じように振る舞います。死体の周りに落ちている物は同じ往復で運搬役の所持品にまとめられ、別の運搬のそばに転がっている死体は通りがかりに拾えます。実際に何が一緒に運ばれるかは引き続き積載量が決めます。人型の死体（約60kg、上限は通常96kg程度）は普通どおり1回の往復を占めるので、得をするのは小動物で、いまは複数をまとめて持ち帰れます。自動はぎ取りは変わりません。ポーンが手に取る死体はすべて、手で運ぶ死体とまったく同じようにはぎ取られます。</HaulersDream.Setting.BulkHaulCorpsesDesc>
 <HaulersDream.Setting.CorpseCarryAllowance.Lab>死体の積載量割引</HaulersDream.Setting.CorpseCarryAllowance.Lab>
 <HaulersDream.Setting.CorpseCarryAllowance.Off>オフ（実際の重量）</HaulersDream.Setting.CorpseCarryAllowance.Off>
 <HaulersDream.Setting.CorpseCarryAllowance.Value>×{0}</HaulersDream.Setting.CorpseCarryAllowance.Value>
@@ -152,9 +152,9 @@
 <HaulersDream.Setting.HaulWildKills>野生動物の死骸を保管庫へ運搬する</HaulersDream.Setting.HaulWildKills>
 <HaulersDream.Setting.HaulWildKillsDesc>獲物を倒した後に狩りが中断された場合や、Allow Tool または Keyz' Allow Utilities で派閥に属さない野生動物にとどめを刺した場合、運搬条件を満たすポーンが自分の既存の指示の末尾に死骸の運搬を追加します。死骸が禁止されておらず、それを受け入れる到達可能な保管場所が必要です。死骸の禁止は解除しません。通常どおり完了したバニラの狩りは本来の運搬を続け、運搬指示を追加しません。</HaulersDream.Setting.HaulWildKillsDesc>
 <HaulersDream.Setting.ButcherSpoilingFirst>最も傷んだ死体から先に解体する</HaulersDream.Setting.ButcherSpoilingFirst>
-<HaulersDream.Setting.ButcherSpoilingFirstDesc>入植者が解体の作業指示用に死体を選ぶとき、単に最も近いものではなく、最も腐りかけのもの（作業指示がすでに許可した死体の中で、その材料探索半径内）を選びます。そのため肉が傷む前に回収されます。すでに有効な死体のうちどれを使うかの順序を変えるだけで、レシピ・探索半径・作業指示が受け入れる死体を変えることは決してありません。凍った死体は最後に回されます（傷んでいないため）。通常の解体の作業指示とHauler's Dreamのバッチの両方に適用されます。デフォルトはオンです。</HaulersDream.Setting.ButcherSpoilingFirstDesc>
+<HaulersDream.Setting.ButcherSpoilingFirstDesc>入植者が解体の作業指示用に死体を選ぶとき、単に最も近いものではなく、最も腐りかけのもの（作業指示がすでに許可した死体の中で、その材料探索半径内）を選びます。そのため肉が傷む前に回収されます。すでに有効な死体のうちどれを使うかの順序を変えるだけで、レシピ・探索半径・作業指示が受け入れる死体を変えることは決してありません。凍った死体は最後に回されます（傷んでいないため）。通常の解体の作業指示とHaul Smarterのバッチの両方に適用されます。デフォルトはオンです。</HaulersDream.Setting.ButcherSpoilingFirstDesc>
 <HaulersDream.Setting.CookSpoilingFirst>最も傷んだ食料から先に調理する</HaulersDream.Setting.CookSpoilingFirst>
-<HaulersDream.Setting.CookSpoilingFirstDesc>入植者が調理の作業指示用に傷みやすい材料（肉・野菜その他の腐る食料 — 死体は除く）を選ぶとき、単に最も近いものではなく、最も腐りかけの山（作業指示がすでに許可した材料の中で、その材料探索半径内）を選びます。そのため食料が傷む前に食べられます。すでに有効な材料のうちどれを使うかの順序を変えるだけで、レシピ・探索半径や腐らない製作（鋼鉄・布など）を変えることは決してありません。凍った食料は最後に回されます。通常の調理の作業指示とHauler's Dreamのバッチの両方に適用されます。デフォルトはオンです。</HaulersDream.Setting.CookSpoilingFirstDesc>
+<HaulersDream.Setting.CookSpoilingFirstDesc>入植者が調理の作業指示用に傷みやすい材料（肉・野菜その他の腐る食料 — 死体は除く）を選ぶとき、単に最も近いものではなく、最も腐りかけの山（作業指示がすでに許可した材料の中で、その材料探索半径内）を選びます。そのため食料が傷む前に食べられます。すでに有効な材料のうちどれを使うかの順序を変えるだけで、レシピ・探索半径や腐らない製作（鋼鉄・布など）を変えることは決してありません。凍った食料は最後に回されます。通常の調理の作業指示とHaul Smarterのバッチの両方に適用されます。デフォルトはオンです。</HaulersDream.Setting.CookSpoilingFirstDesc>
   <HaulersDream.Setting.CookMostStockFirst>在庫の最も多い食材から優先して調理する</HaulersDream.Setting.CookMostStockFirst>
   <HaulersDream.Setting.CookMostStockFirstDesc>入植者が調理作業の食材を選ぶ際、コロニーに最も多くある食料を優先し、余剰を消費して希少な食材を温存します（手動で禁止する必要はありません）。すでに有効な食材の使用順序を並べ替えるだけで、レシピ、探索範囲、作業が受け入れる食材は変更せず、調理のみに影響します（布・革・鋼などの製作には影響しません）。「最も腐りやすい食料から調理する」も有効な場合はこちらが優先され、希少な生鮮食品より豊富な冷凍食材が先に使われます。鮮度を優先して調理したい場合はオフのままにしてください。既定ではオフです。</HaulersDream.Setting.CookMostStockFirstDesc>
 <HaulersDream.Setting.Overload>賢い過積載：{0}</HaulersDream.Setting.Overload>
@@ -177,8 +177,8 @@
 <HaulersDream.Setting.RouteOrderEffort>訪問順を厳密に解くのは最大：{0}か所まで</HaulersDream.Setting.RouteOrderEffort>
 <HaulersDream.Setting.OpportunisticUnload>保管庫を通りがかりに降ろす</HaulersDream.Setting.OpportunisticUnload>
 <HaulersDream.Setting.OpportunisticUnloadDesc>回収した物資を運ぶポーンが次のジョブで長い移動に出るとき、ほぼ通り道に備蓄ゾーンがあれば、マップを横断して運び後で別の往復をするのではなく、通りがかりに荷を降ろします。</HaulersDream.Setting.OpportunisticUnloadDesc>
-<HaulersDream.Stat.Overload>Hauler's Dream — 過積載</HaulersDream.Stat.Overload>
-<HaulersDream.Stat.MechCarryCapacity>Hauler's Dream — 運搬能力</HaulersDream.Stat.MechCarryCapacity>
+<HaulersDream.Stat.Overload>Haul Smarter — 過積載</HaulersDream.Stat.Overload>
+<HaulersDream.Stat.MechCarryCapacity>Haul Smarter — 運搬能力</HaulersDream.Stat.MechCarryCapacity>
 <HaulersDream.Setting.WorkOverrideHeader>作業不能の上書き（オフ＝バニラ）：</HaulersDream.Setting.WorkOverrideHeader>
 <HaulersDream.Setting.AllCanHaul>すべてのポーンが運搬できる</HaulersDream.Setting.AllCanHaul>
 <HaulersDream.Setting.AllCanHaulDesc>どんな生い立ち・特性・遺伝子・王位・イデオロギーの役職・健康状態・クエストの制約も、ポーンを運搬不能にできなくなります。作業タブ、右クリックの優先指定、自動作業、このMODのプランナーに適用されます。（有効化した後に作業優先度を割り当ててください。新たに可能になったポーンは、他の作業同様に未割り当てで始まります。）</HaulersDream.Setting.AllCanHaulDesc>
@@ -188,9 +188,9 @@
 <HaulersDream.Setting.AllCanCutPlantsDesc>どんな作業不能も、ポーンを植物の伐採不能にできなくなります。有効になるのは植物伐採の作業だけで、種まき（栽培）はポーン本来の能力に従ったままです。</HaulersDream.Setting.AllCanCutPlantsDesc>
 <HaulersDream.Setting.PauseWhileDrafted>徴兵中は一時停止</HaulersDream.Setting.PauseWhileDrafted>
 <HaulersDream.Setting.AllowMechanoids>メカノイドが回収・運搬するのを許可する</HaulersDream.Setting.AllowMechanoids>
-<HaulersDream.AllowMechanoidsDesc>あなたの作業用メカノイドがHauler's Dreamの回収と一括運搬を使うかどうかを司ります — 入植者と同じく収穫物や戦利品を所持品で運びます。これはメカが自身の作業で生み出す物資（収穫・伐採した植物、採掘した鉱石や塊、解体の回収品（メカが構造物を取り壊したときに解放される資材））の回収を対象とします。これはバニラのメカノイドのジョブ自体は変えません。作業メカは引き続き自力で採掘・収穫・解体します。この切り替えは、その結果をまとめた運搬のために所持品へ「も」回収するかどうかだけを決めます。メカが建築現場へどう資材を「届ける」かは別の話で、上の「大きな単一建築のために資材を所持品で運ぶ」設定（メカ・入植者を問わずあらゆる建築者に適用）が司ります。この切り替えはそれ自体では建築の配達を変えません。オンにすると、プレイヤーの作業メカも賢い過積載設定の下で能力の100%を超えて運べ、入植者と同じように速度低下します。</HaulersDream.AllowMechanoidsDesc>
+<HaulersDream.AllowMechanoidsDesc>あなたの作業用メカノイドがHaul Smarterの回収と一括運搬を使うかどうかを司ります — 入植者と同じく収穫物や戦利品を所持品で運びます。これはメカが自身の作業で生み出す物資（収穫・伐採した植物、採掘した鉱石や塊、解体の回収品（メカが構造物を取り壊したときに解放される資材））の回収を対象とします。これはバニラのメカノイドのジョブ自体は変えません。作業メカは引き続き自力で採掘・収穫・解体します。この切り替えは、その結果をまとめた運搬のために所持品へ「も」回収するかどうかだけを決めます。メカが建築現場へどう資材を「届ける」かは別の話で、上の「大きな単一建築のために資材を所持品で運ぶ」設定（メカ・入植者を問わずあらゆる建築者に適用）が司ります。この切り替えはそれ自体では建築の配達を変えません。オンにすると、プレイヤーの作業メカも賢い過積載設定の下で能力の100%を超えて運べ、入植者と同じように速度低下します。</HaulersDream.AllowMechanoidsDesc>
 <HaulersDream.AllowAnimals>入植地の動物が回収・運搬するのを許可する</HaulersDream.AllowAnimals>
-<HaulersDream.AllowAnimalsDesc>デフォルトはオフです。オンにすると、運搬を訓練された入植地の動物が一度に複数の山を運びます — 近くの戦利品を所持品に拾い、1往復1山ではなくHauler's Dreamの一括運搬を実行します。これは運搬訓練ができる動物 — 上級の訓練可能性と十分に大きな体を持つ動物（ハスキー、ラブラドール、ゾウ、クマ、サンブロなど）にしか及びません。運搬訓練できない動物 — 家政婦ネコのたぐい — はそもそも運搬ジョブを実行しません（この設定に関係なく当てはまります）ので、この切り替えの影響を受けません。手を加えられるのはあなた自身の入植地の動物だけで、野生や敵の動物が影響を受けることは決してありません。</HaulersDream.AllowAnimalsDesc>
+<HaulersDream.AllowAnimalsDesc>デフォルトはオフです。オンにすると、運搬を訓練された入植地の動物が一度に複数の山を運びます — 近くの戦利品を所持品に拾い、1往復1山ではなくHaul Smarterの一括運搬を実行します。これは運搬訓練ができる動物 — 上級の訓練可能性と十分に大きな体を持つ動物（ハスキー、ラブラドール、ゾウ、クマ、サンブロなど）にしか及びません。運搬訓練できない動物 — 家政婦ネコのたぐい — はそもそも運搬ジョブを実行しません（この設定に関係なく当てはまります）ので、この切り替えの影響を受けません。手を加えられるのはあなた自身の入植地の動物だけで、野生や敵の動物が影響を受けることは決してありません。</HaulersDream.AllowAnimalsDesc>
 <HaulersDream.Setting.AllowIncapable>運搬不能なポーンでも拾って運べるようにする</HaulersDream.Setting.AllowIncapable>
 <HaulersDream.Setting.EnableOnNonHomeMaps>キャラバン/非ホームマップでも作動する</HaulersDream.Setting.EnableOnNonHomeMaps>
 <HaulersDream.Setting.HideGizmo>ポーンごとの「所持品を降ろす」ボタンを表示する</HaulersDream.Setting.HideGizmo>
@@ -207,15 +207,15 @@
 <HaulersDream.Gizmo.AutoHaul>収穫物を自動運搬</HaulersDream.Gizmo.AutoHaul>
 <HaulersDream.Gizmo.AutoHaulDesc>オンのとき、このポーンは作業しながら自分の作業の収穫物を自動で回収し、近くの戦利品を所持品にかき集めます。オフにするとこのポーンの自動運搬を止めます — それでもすでに携行中のものは片付けます。</HaulersDream.Gizmo.AutoHaulDesc>
 <HaulersDream.Gizmo.BenchGather>材料を集める</HaulersDream.Gizmo.BenchGather>
-<HaulersDream.Gizmo.BenchGatherDescActive>Hauler's Dreamが材料集めを行っている場合、ポーンは製作の前に、この作業台の作業指示に必要な材料を1回のかき集めで所持品にまとめます。\n\nこの作業台でオフにすると、代わりにRimWorld本来の動作になります。ポーンは一度に1山ずつ作業台へ直接運び、すぐに作業指示を開始します。材料がすでに作業台のすぐ隣にある場合は、そのほうが速いです。かき集めは別個の仕事なので、ポーンは作業台へ戻ってそれを終えたあと、次に仕事を探すときになってようやく作業指示に取りかかるからです。\n\nこの作業台にのみ影響し、ここでのバッチ製作にも及びます。この作業台でバッチに設定した作業指示は、代わりに1つずつ製作されます。他の作業台は変わりません。</HaulersDream.Gizmo.BenchGatherDescActive>
+<HaulersDream.Gizmo.BenchGatherDescActive>Haul Smarterが材料集めを行っている場合、ポーンは製作の前に、この作業台の作業指示に必要な材料を1回のかき集めで所持品にまとめます。\n\nこの作業台でオフにすると、代わりにRimWorld本来の動作になります。ポーンは一度に1山ずつ作業台へ直接運び、すぐに作業指示を開始します。材料がすでに作業台のすぐ隣にある場合は、そのほうが速いです。かき集めは別個の仕事なので、ポーンは作業台へ戻ってそれを終えたあと、次に仕事を探すときになってようやく作業指示に取りかかるからです。\n\nこの作業台にのみ影響し、ここでのバッチ製作にも及びます。この作業台でバッチに設定した作業指示は、代わりに1つずつ製作されます。他の作業台は変わりません。</HaulersDream.Gizmo.BenchGatherDescActive>
 <HaulersDream.Gizmo.BenchGatherDescInactive>ポーンはこの作業台の作業指示の材料を所持品に集めません。この作業台はRimWorld本来の動作を使います。ポーンは一度に1山ずつ作業台へ直接運び、すぐに作業指示を開始します。材料がすでに近くにある場合は、そのほうが速いです。\n\nこの作業台ではバッチ製作もオフなので、ここでバッチに設定した作業指示は1つずつ製作されます。\n\n再びオンにすると、ポーンはまた1回のかき集めですべてを集めます。この作業台にのみ影響します。</HaulersDream.Gizmo.BenchGatherDescInactive>
-<HaulersDream.Notice.ForeignModGathers>現在、作業指示の材料を集めているのは {0} であり、Hauler's Dreamではありません。そのMODが行っている間、Hauler's Dreamは完全に手を引いており、この項目を含め、その材料集めの設定はどれも今見えている動作を変えられません。止めるには、そのMOD自身のオプション「{1}」をオフにしてください。</HaulersDream.Notice.ForeignModGathers>
-<HaulersDream.Notice.GatherOffGlobally>Hauler's Dream自身の1回のかき集めはMODオプションで無効になっています（「{0}」）。そのため、どの作業台でも通常の製作の作業指示のために材料を集めることはありません。このボタンは、ここでのバッチ製作と、材料を近くへ移す寄り道を今も制御します。</HaulersDream.Notice.GatherOffGlobally>
+<HaulersDream.Notice.ForeignModGathers>現在、作業指示の材料を集めているのは {0} であり、Haul Smarterではありません。そのMODが行っている間、Haul Smarterは完全に手を引いており、この項目を含め、その材料集めの設定はどれも今見えている動作を変えられません。止めるには、そのMOD自身のオプション「{1}」をオフにしてください。</HaulersDream.Notice.ForeignModGathers>
+<HaulersDream.Notice.GatherOffGlobally>Haul Smarter自身の1回のかき集めはMODオプションで無効になっています（「{0}」）。そのため、どの作業台でも通常の製作の作業指示のために材料を集めることはありません。このボタンは、ここでのバッチ製作と、材料を近くへ移す寄り道を今も制御します。</HaulersDream.Notice.GatherOffGlobally>
 <HaulersDream.Alert.CannotUnload>所持品を降ろせない（{0}）</HaulersDream.Alert.CannotUnload>
 <HaulersDream.Alert.CannotUnloadDesc.NoStorage>これらのポーンは、置き場のない回収済みアイテムを抱えています — マップ上のどの備蓄ゾーンや投棄ゾーンもそれらを受け入れず、到達可能な場所も見つかりませんでした。備蓄ゾーンを追加するか（投棄用備蓄ゾーンは岩塊やほとんどの廃棄物を受け入れます）、既存の備蓄ゾーンでそのアイテム種を許可してください：\n\n{0}\n\nそれまでポーンは、持ち歩き続ける代わりに作業している場所へアイテムを置きます（空きがあれば居住エリア内に置きます）。この警告をクリックするとポーンを順に切り替え、ホバーすると彼らを示します。</HaulersDream.Alert.CannotUnloadDesc.NoStorage>
-<HaulersDream.Alert.CannotUnloadDesc.Stuck>これらのポーンは集めた物を長い間下ろさずに持ち運んでいます。よくある原因は、今いる場所から到達でき、かつ許可された保管庫が物を受け入れられないことなので、まずそれを確認してください：\n\n{0}\n\n保管庫に問題がなさそうなら、仕事を中断させるMod（例えば新しい命令を出し続けるオートキャストや自動作業Mod）が、荷下ろしが終わる前にキャンセルしているのかもしれません。注意：Hauler's Dream が公式に対応しているMod、たとえば Simple Sidearms、Smart Medicine、Combat Extended、Grab Your Tool、Item Policy、Compositable Loadouts は原因では「ありません」。無効化しないでください。それらが保持する物はすでに荷下ろしの対象から除外されています。この警告をクリックするとポーンを順に切り替え、カーソルを合わせると位置を示します。</HaulersDream.Alert.CannotUnloadDesc.Stuck>
+<HaulersDream.Alert.CannotUnloadDesc.Stuck>これらのポーンは集めた物を長い間下ろさずに持ち運んでいます。よくある原因は、今いる場所から到達でき、かつ許可された保管庫が物を受け入れられないことなので、まずそれを確認してください：\n\n{0}\n\n保管庫に問題がなさそうなら、仕事を中断させるMod（例えば新しい命令を出し続けるオートキャストや自動作業Mod）が、荷下ろしが終わる前にキャンセルしているのかもしれません。注意：Haul Smarter が公式に対応しているMod、たとえば Simple Sidearms、Smart Medicine、Combat Extended、Grab Your Tool、Item Policy、Compositable Loadouts は原因では「ありません」。無効化しないでください。それらが保持する物はすでに荷下ろしの対象から除外されています。この警告をクリックするとポーンを順に切り替え、カーソルを合わせると位置を示します。</HaulersDream.Alert.CannotUnloadDesc.Stuck>
 <HaulersDream.Alert.WorkGiverQuarantined>繰り返し発生したエラーにより作業を無効化しました（{0}）</HaulersDream.Alert.WorkGiverQuarantined>
-<HaulersDream.Alert.WorkGiverQuarantinedDesc>RimWorld が作業を選んでいる最中に、何かが繰り返しエラーを起こしました。しかもそれは RimWorld が保護していない箇所です。放置すると入植者は一切の作業をしなくなります。食事も睡眠も続けるため、エラーではなく怠けているように見えます。\n\nHauler's Dream は影響を受けた作業だけを無効化し、それ以外はそのまま動くようにしました：\n\n{0}\n\n原因が修正されるか取り除かれるまで、その作業が自動で行われることはありません。手動での指示は今までどおり有効です。右クリックの「優先」は Hauler's Dream が使う判定を通さず RimWorld が直接命令を作るため、1 件だけは実行されます。ただし入植者がそのまま作業を続けることはありません。\n\n上の行に Mod 名が挙がっている場合は、ログを添えてその Mod に報告してください。原因を特定できなかったと書かれている場合は、エラーの全文がログに残っています。それを報告に添付することが、原因の特定につながります。ゲームを再起動すると一覧はリセットされます。</HaulersDream.Alert.WorkGiverQuarantinedDesc>
+<HaulersDream.Alert.WorkGiverQuarantinedDesc>RimWorld が作業を選んでいる最中に、何かが繰り返しエラーを起こしました。しかもそれは RimWorld が保護していない箇所です。放置すると入植者は一切の作業をしなくなります。食事も睡眠も続けるため、エラーではなく怠けているように見えます。\n\nHaul Smarter は影響を受けた作業だけを無効化し、それ以外はそのまま動くようにしました：\n\n{0}\n\n原因が修正されるか取り除かれるまで、その作業が自動で行われることはありません。手動での指示は今までどおり有効です。右クリックの「優先」は Haul Smarter が使う判定を通さず RimWorld が直接命令を作るため、1 件だけは実行されます。ただし入植者がそのまま作業を続けることはありません。\n\n上の行に Mod 名が挙がっている場合は、ログを添えてその Mod に報告してください。原因を特定できなかったと書かれている場合は、エラーの全文がログに残っています。それを報告に添付することが、原因の特定につながります。ゲームを再起動すると一覧はリセットされます。</HaulersDream.Alert.WorkGiverQuarantinedDesc>
 <HaulersDream.Alert.QuarantineLine.KnownSource>{0} — 最も可能性の高い原因：{1}</HaulersDream.Alert.QuarantineLine.KnownSource>
 <HaulersDream.Alert.QuarantineLine.UnknownSource>{0} — エラーからは原因を特定できませんでした。ログを確認してください</HaulersDream.Alert.QuarantineLine.UnknownSource>
 <HaulersDream.PlanRoute.Option>優先{0}を計画…</HaulersDream.PlanRoute.Option>
@@ -318,13 +318,13 @@
   <HaulersDream.Keep.GearChip>保持</HaulersDream.Keep.GearChip>
   <HaulersDream.Keep.GearSliderLabel>{1} を {0} 個保持</HaulersDream.Keep.GearSliderLabel>
   <HaulersDream.Keep.GearTooltipKept>このポーンの所持品に {1} を {0} 個保持します。クリックで数量を変更、0 にすると保持をやめます。</HaulersDream.Keep.GearTooltipKept>
-  <HaulersDream.Keep.GearTooltipOff>このポーンの所持品に {0} をいくつか保持します。Hauler's Dream はその数だけ保持し、残りは決して運び出しません。クリックで数量を選びます。</HaulersDream.Keep.GearTooltipOff>
+  <HaulersDream.Keep.GearTooltipOff>このポーンの所持品に {0} をいくつか保持します。Haul Smarter はその数だけ保持し、残りは決して運び出しません。クリックで数量を選びます。</HaulersDream.Keep.GearTooltipOff>
 <HaulersDream.PlanRoute.AlsoBuild>同時に建築（各立ち寄りで運搬＋建築）</HaulersDream.PlanRoute.AlsoBuild>
 <HaulersDream.PlanRoute.AlsoBuildDesc>これをオンにすると、ポーンは現場に資材を届け、次へ移る前にそれを建築します — ルート全体の資材を前もって集め、所持品に保持します。オフにすると、ポーンは現場に資材を補給するだけ（他のポーンが建築できます）。どちらにせよ現場は他のポーンに開かれたままなので、複数が並行して同じ運行を供給できます。2番手で着いた者は単に余剰を次の立ち寄りに残すか、最後に降ろします。</HaulersDream.PlanRoute.AlsoBuildDesc>
 <HaulersDream.Setting.CraftBatchTimeout>デフォルトの製作バッチのタイムアウト：{0}時間</HaulersDream.Setting.CraftBatchTimeout>
 <HaulersDream.Setting.CraftBatchTimeoutOff>デフォルトの製作バッチのタイムアウト：なし</HaulersDream.Setting.CraftBatchTimeoutOff>
 <HaulersDream.Setting.InventoryCraftDeliver>製作材料を所持品で運ぶ（往復削減）</HaulersDream.Setting.InventoryCraftDeliver>
-<HaulersDream.Setting.InventoryCraftDeliverDesc>ポーンが2つ以上の別々の山からの材料を要する製作の作業指示を開始するとき、まずそれらをすべて1回のかき集めで所持品に集め — 必要なら過積載し、速度低下を受け入れます（厳格な携行重量がオンでない限り） — 作業台へ一度だけ歩き、携行した在庫から製作します。先に未完成品を作るもの（衣服・武器・彫刻）を含め、あらゆるレシピで機能します。製作自体は100%バニラなので、複製や紛失は起こりません。他のMODが製作材料の運搬を管理している場合、Hauler's Dreamは完全に手を引き、材料集めをそのMODに任せます。どんな製作ループも自然に解決しますが、その間この設定は材料集めに何の効果もありません。上の「携行中の材料を製作に算入する」が必要です。</HaulersDream.Setting.InventoryCraftDeliverDesc>
+<HaulersDream.Setting.InventoryCraftDeliverDesc>ポーンが2つ以上の別々の山からの材料を要する製作の作業指示を開始するとき、まずそれらをすべて1回のかき集めで所持品に集め — 必要なら過積載し、速度低下を受け入れます（厳格な携行重量がオンでない限り） — 作業台へ一度だけ歩き、携行した在庫から製作します。先に未完成品を作るもの（衣服・武器・彫刻）を含め、あらゆるレシピで機能します。製作自体は100%バニラなので、複製や紛失は起こりません。他のMODが製作材料の運搬を管理している場合、Haul Smarterは完全に手を引き、材料集めをそのMODに任せます。どんな製作ループも自然に解決しますが、その間この設定は材料集めに何の効果もありません。上の「携行中の材料を製作に算入する」が必要です。</HaulersDream.Setting.InventoryCraftDeliverDesc>
 <HaulersDream.Setting.ShowBenchGatherGizmo>作業台ごとの「材料を集める」ボタンを表示</HaulersDream.Setting.ShowBenchGatherGizmo>
 <HaulersDream.Setting.ShowBenchGatherGizmoDesc>各作業台のコマンドバーに「材料を集める」トグルを追加します。特定の作業台だけ材料のかき集めをオフにして、そこではRimWorld本来の一度に1山ずつの動作を使えます。すぐ隣から補充している調理台や作業台のように、集めるほうが節約できる時間より高くつく場所に便利です。既定でオンです。これはボタンを表示するかどうかだけを決めるもので、すでにオフにした作業台はどちらの場合でもオフのままです。作業台をオフにする指定は常に上の設定より優先され、「製作材料を所持品で運ぶ（往復削減）」がオフでも機能します。バッチ製作はその設定に関係なく材料を集めるからです。</HaulersDream.Setting.ShowBenchGatherGizmoDesc>
 <HaulersDream.PrepGather.Report>製作の材料を集めている。</HaulersDream.PrepGather.Report>
@@ -368,7 +368,7 @@
 <HaulersDream.LoadVehicle.Option>{0}の一括積み込みを優先</HaulersDream.LoadVehicle.Option>
 <HaulersDream.LoadVehicle.CouldNotStart>今、その車両に一括積み込みする近くのものがありません。</HaulersDream.LoadVehicle.CouldNotStart>
 <HaulersDream.Setting.EnableVehicleFramework>車両との統合</HaulersDream.Setting.EnableVehicleFramework>
-<HaulersDream.Setting.EnableVehicleFrameworkDesc>Hauler's Dreamの車両機能のマスタースイッチです：車両の貨物を1回の往復で一括積み込み（下）、および車両の積荷目録の同期を保ったまま（荷物運搬動物ではなく）車両にアイテムをイベント正確な方法で積み込む機能。これをオフにすると、それらの機能だけが無効になります — Hauler's Dreamの一括荷下ろしが車両自身の貨物UIに干渉しないようにする安全修正はオフになりませんし、駐車した車両の貨物から食べる/建築する機能もオフになりません（それらは上の「Meals on wheels」と「所持品から建築する」の切り替えに従います）。車両MODが導入されていない場合、これはまったく効果がありません。デフォルトはオンです。</HaulersDream.Setting.EnableVehicleFrameworkDesc>
+<HaulersDream.Setting.EnableVehicleFrameworkDesc>Haul Smarterの車両機能のマスタースイッチです：車両の貨物を1回の往復で一括積み込み（下）、および車両の積荷目録の同期を保ったまま（荷物運搬動物ではなく）車両にアイテムをイベント正確な方法で積み込む機能。これをオフにすると、それらの機能だけが無効になります — Haul Smarterの一括荷下ろしが車両自身の貨物UIに干渉しないようにする安全修正はオフになりませんし、駐車した車両の貨物から食べる/建築する機能もオフになりません（それらは上の「Meals on wheels」と「所持品から建築する」の切り替えに従います）。車両MODが導入されていない場合、これはまったく効果がありません。デフォルトはオンです。</HaulersDream.Setting.EnableVehicleFrameworkDesc>
 <HaulersDream.Setting.EnableBulkLoadVehicles>車両を1回の往復で一括積み込み</HaulersDream.Setting.EnableBulkLoadVehicles>
 <HaulersDream.Setting.EnableBulkLoadVehiclesDesc>車両（地上または空中）が貨物の積み込みに設定されているとき、運搬役はその積荷目録の一部を確保し、近くの複数の山を所持品にかき集め、車両へ一度だけ歩き、それらをすべて預けます — 通常の1往復1山を手に持つ代わりです。複数の運搬役が大きな目録を二重運搬なしで、車両の貨物容量を尊重しつつ分担します。これをオフにすると、車両の1山ずつの積み込みがそのまま使われます。上の「車両との統合」が必要です。</HaulersDream.Setting.EnableBulkLoadVehiclesDesc>
 <HaulersDream.BulkRefuel.Report>一括で燃料補給している。</HaulersDream.BulkRefuel.Report>
@@ -381,7 +381,7 @@
 <HaulersDream.Setting.ClosestDestUnloadOrder>最寄りの行き先から先に降ろす</HaulersDream.Setting.ClosestDestUnloadOrder>
 <HaulersDream.Setting.ClosestDestUnloadOrderDesc>ポーンが複数の異なるアイテムを携行して降ろしに行くとき、最寄りの保管先を先に訪れ、そこ宛のすべてを空にしてから次へ移ります — 拠点を横切るジグザグが減ります。オフにすると、以前の（アイテム分類別の）順序を使います。デフォルトはオンです。</HaulersDream.Setting.ClosestDestUnloadOrderDesc>
 <HaulersDream.Setting.EnRoutePickup>ジョブへの道中にある落ちたアイテムをつかむ</HaulersDream.Setting.EnRoutePickup>
-<HaulersDream.Setting.EnRoutePickupDesc>ポーンがジョブに出発しようとしていて、ほぼ道沿いに運搬可能物が落ちているとき、まずそれを所持品につかみます — そのため、迷子のアイテムは、ポーンがどのみち行う往復に乗って保管庫へ運ばれ、余分な往復はありません。アイテムは追跡対象のHauler's Dream運搬として拾われ、通常の荷下ろしで片付けられるので、自動荷下ろしがオフでも決して失われません。結果として生じる移動が直接ルートに近いままのときだけ作動し、バニラの便宜的運搬を上書きせず、各ポーンの「収穫物を自動運搬」切り替えを尊重し、ポーンが代わりに荷を降ろす場合は手を引きます。デフォルトはオンです。ポーンの移動の仕方を変えるので、切り替えはポーンが次にジョブを選ぶときに反映されます。</HaulersDream.Setting.EnRoutePickupDesc>
+<HaulersDream.Setting.EnRoutePickupDesc>ポーンがジョブに出発しようとしていて、ほぼ道沿いに運搬可能物が落ちているとき、まずそれを所持品につかみます — そのため、迷子のアイテムは、ポーンがどのみち行う往復に乗って保管庫へ運ばれ、余分な往復はありません。アイテムは追跡対象のHaul Smarter運搬として拾われ、通常の荷下ろしで片付けられるので、自動荷下ろしがオフでも決して失われません。結果として生じる移動が直接ルートに近いままのときだけ作動し、バニラの便宜的運搬を上書きせず、各ポーンの「収穫物を自動運搬」切り替えを尊重し、ポーンが代わりに荷を降ろす場合は手を引きます。デフォルトはオンです。ポーンの移動の仕方を変えるので、切り替えはポーンが次にジョブを選ぶときに反映されます。</HaulersDream.Setting.EnRoutePickupDesc>
 <HaulersDream.Setting.EnRoutePathChecker>道中チェック：{0}</HaulersDream.Setting.EnRoutePathChecker>
 <HaulersDream.Setting.EnRoutePathCheckerDesc>安価な距離テストの後、候補アイテムが「道中にある」とどれだけ慎重に確認されるかです。安価（デフォルト）はマップ領域を数えるだけなので高速ですが、迂回距離はばらつきます。経路探索（早期停止）と経路探索（徹底）は正確さのために実際の経路を歩きます — 「早期停止」は候補が範囲外になった時点でスキャンをあきらめ（より速い）、「徹底」は残りの候補すべてを確認します（最も遅いが、運搬が存在すれば見つけます。例：入り組んだ山岳拠点）。経路探索精度MODが導入されている場合、2つの経路探索モードは自動的にその精度を引き継ぎます。</HaulersDream.Setting.EnRoutePathCheckerDesc>
 <HaulersDream.Setting.EnRoutePathVanilla>安価（領域数）</HaulersDream.Setting.EnRoutePathVanilla>
@@ -411,9 +411,9 @@
 <HaulersDream.StorageFilter.StateAllow>許可</HaulersDream.StorageFilter.StateAllow>
 <HaulersDream.StorageFilter.StateDeny>拒否</HaulersDream.StorageFilter.StateDeny>
 <HaulersDream.Setting.CleanupOnSave>保存時に一括積み込みジョブを片付ける</HaulersDream.Setting.CleanupOnSave>
-<HaulersDream.Setting.CleanupOnSaveDesc>ポーンが一括積み込みの途中でゲームが保存されるとき、Hauler's Dreamはそのポーンを保存のためにいったん待機状態に戻し、セーブファイルがHauler's Dream独自のジョブ種を参照しないようにします — つまり、後でセーブをエラーにせずにMODをアンインストールできます。ポーンはかき集めた物資をすべて保持し、その後通常どおり降ろします。デフォルトはオンです。MODを決して外す予定がないならオフにしてください。</HaulersDream.Setting.CleanupOnSaveDesc>
+<HaulersDream.Setting.CleanupOnSaveDesc>ポーンが一括積み込みの途中でゲームが保存されるとき、Haul Smarterはそのポーンを保存のためにいったん待機状態に戻し、セーブファイルがHaul Smarter独自のジョブ種を参照しないようにします — つまり、後でセーブをエラーにせずにMODをアンインストールできます。ポーンはかき集めた物資をすべて保持し、その後通常どおり降ろします。デフォルトはオンです。MODを決して外す予定がないならオフにしてください。</HaulersDream.Setting.CleanupOnSaveDesc>
 <HaulersDream.Setting.SoftlockDrop>動けなくなったポーンから閉じ込められた貨物を解放する</HaulersDream.Setting.SoftlockDrop>
-<HaulersDream.Setting.SoftlockDropDesc>Hauler's Dreamが拾った物資を運んでいるポーンがもう運搬できなくなった場合 — 運搬作業が無効になった、またはメカノイドが休眠/自己停止した — 携行中の物資は、そのポーンに永久に閉じ込められる代わりに、通常の運搬用に近くへ落とされます。チャージしようとしているメカノイドは、まず携行中の物資を保管庫へ届け（置き場がなければ近くへ落とし）、それらがチャージャーに座っている間に傷んだり携行スペースを取ったりしないようにします。Hauler's Dream自身が拾ったアイテムだけに手を加えます。デフォルトはオンです（安全網）。</HaulersDream.Setting.SoftlockDropDesc>
+<HaulersDream.Setting.SoftlockDropDesc>Haul Smarterが拾った物資を運んでいるポーンがもう運搬できなくなった場合 — 運搬作業が無効になった、またはメカノイドが休眠/自己停止した — 携行中の物資は、そのポーンに永久に閉じ込められる代わりに、通常の運搬用に近くへ落とされます。チャージしようとしているメカノイドは、まず携行中の物資を保管庫へ届け（置き場がなければ近くへ落とし）、それらがチャージャーに座っている間に傷んだり携行スペースを取ったりしないようにします。Haul Smarter自身が拾ったアイテムだけに手を加えます。デフォルトはオンです（安全網）。</HaulersDream.Setting.SoftlockDropDesc>
   <HaulersDream.Setting.QuestPawnDrop>クエストの客は去るときに拾った物を置いていく</HaulersDream.Setting.QuestPawnDrop>
   <HaulersDream.Setting.QuestPawnDropDesc>クエスト中に借り受ける一時的なポーン（下宿人、難民、他派閥の助っ人）は、食事や医薬品などコロニーの物資を所持品に抱え込むことがあります。通常、自分の派閥に戻るときに持っている物をすべて持ち去ってしまいます。これをオンにすると、そのようなポーンはあなたの管理下から外れた瞬間、あなたの元で拾ったすべての物をその場に落とします。到着時に持っていた物と、装備した武器や着ている服だけを保持します。滞在がどのように終わっても適用されます：クエスト終了、裏切り、逮捕。デフォルトはオンです。</HaulersDream.Setting.QuestPawnDropDesc>
 <HaulersDream.Setting.OpportunisticLoad>道中で携行中の貨物を輸送機に預ける</HaulersDream.Setting.OpportunisticLoad>
@@ -433,9 +433,9 @@
 <HaulersDream.Setting.EnableStorageNetworkBulkLoad>Storage Networkからの一括積み込み（実験的）</HaulersDream.Setting.EnableStorageNetworkBulkLoad>
 <HaulersDream.Setting.EnableStorageNetworkBulkLoadDesc>Storage Network MODが導入されているとき、一括積み込みがそのネットワークサーバーに保管されたアイテムをかき集められるようにし、輸送ポッド・ポッド・ポータル・車両を1度に1山ずつではなく1回の往復で満たします。アイテムは使える到達可能な端末を通じて引き出され、Storage Networkによってオンデマンドで具現化されます。デフォルトはオフです：これは実験的で、Storage Networkの動作に依存します。これがなくても、ネットワークのアイテムは通常（1往復1山）の方法で積み込まれます。</HaulersDream.Setting.EnableStorageNetworkBulkLoadDesc>
 <HaulersDream.Setting.ResetToDefaults>デフォルトに戻す</HaulersDream.Setting.ResetToDefaults>
-<HaulersDream.Setting.ResetToDefaultsConfirm>Hauler's Dreamのすべての設定をデフォルトに戻しますか？ あなたのアイテムごとの降ろしルール、ルート設定、保管庫フィルターもクリアされます。これは元に戻せません。</HaulersDream.Setting.ResetToDefaultsConfirm>
+<HaulersDream.Setting.ResetToDefaultsConfirm>Haul Smarterのすべての設定をデフォルトに戻しますか？ あなたのアイテムごとの降ろしルール、ルート設定、保管庫フィルターもクリアされます。これは元に戻せません。</HaulersDream.Setting.ResetToDefaultsConfirm>
 <HaulersDream.Cat.Features>機能</HaulersDream.Cat.Features>
-<HaulersDream.Cat.Features.Help>機能ファミリー全体をまとめてオン/オフします。Hauler's Dreamは多数の個別MODの仕事をこなします — 使いたくないものはオフにしてください。各ファミリーの詳細オプションは他のページにあります。</HaulersDream.Cat.Features.Help>
+<HaulersDream.Cat.Features.Help>機能ファミリー全体をまとめてオン/オフします。Haul Smarterは多数の個別MODの仕事をこなします — 使いたくないものはオフにしてください。各ファミリーの詳細オプションは他のページにあります。</HaulersDream.Cat.Features.Help>
 <HaulersDream.Cat.Features.Intro>下の各カードは機能ファミリー全体を有効化/無効化します。各機能の微調整は、左の一覧にあるそれぞれのページにあります。</HaulersDream.Cat.Features.Intro>
 <HaulersDream.Cat.Hauling>運搬</HaulersDream.Cat.Hauling>
 <HaulersDream.Cat.Hauling.Help>入植者がどう物を拾うか：携行上限、賢い過積載、エリア全体を1回の往復で一括かき集め、作業しながら落ちたアイテムを片付けること。</HaulersDream.Cat.Hauling.Help>
@@ -450,15 +450,15 @@
 <HaulersDream.Cat.Yields>作業 &amp; 収穫物</HaulersDream.Cat.Yields>
 <HaulersDream.Cat.Yields.Help>どの作業の収穫物が回収されるか、仕留めた後に死骸を保管庫へ運搬すること、運搬しながら死体から装備をはぎ取ること。</HaulersDream.Cat.Yields.Help>
 <HaulersDream.Cat.Who>担当者</HaulersDream.Cat.Who>
-<HaulersDream.Cat.Who.Help>Hauler's Dreamがどのポーンに適用されるか — メカ、動物、徴兵中、マップ外の入植者 — 加えて、どんなポーンも運搬・清掃・植物伐採できるようにする上書き。</HaulersDream.Cat.Who.Help>
+<HaulersDream.Cat.Who.Help>Haul Smarterがどのポーンに適用されるか — メカ、動物、徴兵中、マップ外の入植者 — 加えて、どんなポーンも運搬・清掃・植物伐採できるようにする上書き。</HaulersDream.Cat.Who.Help>
 <HaulersDream.Cat.Planners>プランナー</HaulersDream.Cat.Planners>
 <HaulersDream.Cat.Planners.Help>右クリックのルートプランナーと作業台の製作プランナー、およびそれらのデフォルト。</HaulersDream.Cat.Planners.Help>
 <HaulersDream.Cat.Advanced>詳細設定</HaulersDream.Cat.Advanced>
 <HaulersDream.Cat.Advanced.Help>荷下ろしのタイミング、貨物が閉じ込められたときの安全警告、保存時の片付け、開発者向け診断。</HaulersDream.Cat.Advanced.Help>
 <HaulersDream.Cat.Migration>移行</HaulersDream.Cat.Migration>
-<HaulersDream.Cat.Migration.Help>Hauler's Dreamが置き換えるMOD（翻訳版や「Continued」版を含む）を1つ以上まだ有効にしているため表示されています。それらをHauler's Dreamと同時に動かすと、同じ運搬ジョブを取り合い — 拾い上げが壊れているように見えることがあります。それらをきれいに外す手順に従ってください。</HaulersDream.Cat.Migration.Help>
+<HaulersDream.Cat.Migration.Help>Haul Smarterが置き換えるMOD（翻訳版や「Continued」版を含む）を1つ以上まだ有効にしているため表示されています。それらをHaul Smarterと同時に動かすと、同じ運搬ジョブを取り合い — 拾い上げが壊れているように見えることがあります。それらをきれいに外す手順に従ってください。</HaulersDream.Cat.Migration.Help>
 <HaulersDream.Migration.DetectedHead>置き換えられたMODがまだ有効</HaulersDream.Migration.DetectedHead>
-<HaulersDream.Migration.Intro>Hauler's Dreamは下のMODの単一の代替品ですが、それらをまだ有効にしています。それらをHauler's Dreamと並行して動かすと、同じ運搬ジョブを取り合い、拾い上げが壊れて見えたり不安定になったりします。下のきれいな手順で外してください。</HaulersDream.Migration.Intro>
+<HaulersDream.Migration.Intro>Haul Smarterは下のMODの単一の代替品ですが、それらをまだ有効にしています。それらをHaul Smarterと並行して動かすと、同じ運搬ジョブを取り合い、拾い上げが壊れて見えたり不安定になったりします。下のきれいな手順で外してください。</HaulersDream.Migration.Intro>
 <HaulersDream.Migration.DisableButton>代わりに無効化する</HaulersDream.Migration.DisableButton>
 <HaulersDream.Migration.DisableButton.Help>上に挙げた置き換え済みMODをすべて無効化し、RimWorldを再起動します。MOD一覧の変更は再起動後にしか反映されないので、これはMODメニューが行うのと同じことです。使用前にゲームを保存してください（理想的には入植者を徴兵してください — 手順を参照）。</HaulersDream.Migration.DisableButton.Help>
 <HaulersDream.Migration.DisableTitle>置き換え済みMODを無効化しますか？</HaulersDream.Migration.DisableTitle>
@@ -467,14 +467,14 @@
 <HaulersDream.Migration.Step1>1.  セーブを開いて入植者を全員徴兵し、それからゲームを保存してください。徴兵は現在のジョブを取り消し、他のMODが作業の途中で外されたときに起こすバグを避けられます。</HaulersDream.Migration.Step1>
 <HaulersDream.Migration.Step2>2.  上に挙げたMODをすべて無効化してください — 「代わりに無効化する」ボタンを使うか、メインメニューに戻って自分でMODメニューでオフにしてください。</HaulersDream.Migration.Step2>
 <HaulersDream.Migration.Step3>3.  ゲームが再起動したら、セーブをもう一度読み込み、それからもう一度保存してください — 外したMODはこれで完全に無関係になりました。</HaulersDream.Migration.Step3>
-<HaulersDream.Migration.Step4>4.  Hauler's Dreamが有効になっていることを確認し、入植者の徴兵を解除して、続けてください。</HaulersDream.Migration.Step4>
+<HaulersDream.Migration.Step4>4.  Haul Smarterが有効になっていることを確認し、入植者の徴兵を解除して、続けてください。</HaulersDream.Migration.Step4>
 <HaulersDream.Advanced.DevHint>開発者モードが有効なとき、ここに開発者向け診断が表示されます。</HaulersDream.Advanced.DevHint>
 <HaulersDream.FeatGroup.Core>コア</HaulersDream.FeatGroup.Core>
 <HaulersDream.FeatGroup.Loading>積み込み &amp; 運搬者</HaulersDream.FeatGroup.Loading>
 <HaulersDream.FeatGroup.BuildCraft>建築 &amp; 製作</HaulersDream.FeatGroup.BuildCraft>
 <HaulersDream.FeatGroup.Planning>計画ツール</HaulersDream.FeatGroup.Planning>
 <HaulersDream.FeatGroup.Wyu>便宜的運搬</HaulersDream.FeatGroup.Wyu>
-<HaulersDream.Feat.Master.Name>Hauler's Dreamを有効化</HaulersDream.Feat.Master.Name>
+<HaulersDream.Feat.Master.Name>Haul Smarterを有効化</HaulersDream.Feat.Master.Name>
 <HaulersDream.Feat.Master.Blurb>すべての自動動作のマスタースイッチ</HaulersDream.Feat.Master.Blurb>
 <HaulersDream.Feat.AutoUnload.Name>自動荷下ろし</HaulersDream.Feat.AutoUnload.Name>
 <HaulersDream.Feat.AutoUnload.Blurb>ポーンが自ら降ろし往復をします。オフ＝ポーンごとのボタンでのみ荷下ろし。</HaulersDream.Feat.AutoUnload.Blurb>
@@ -549,7 +549,7 @@
 <HaulersDream.Profile.PasteTitle>プロファイルを貼り付け</HaulersDream.Profile.PasteTitle>
 <HaulersDream.Profile.PasteTokenLabel>プロファイルコード：</HaulersDream.Profile.PasteTokenLabel>
 <HaulersDream.Profile.PasteFromClipboard>クリップボードから貼り付け</HaulersDream.Profile.PasteFromClipboard>
-<HaulersDream.Profile.PasteInvalid>これは有効なHauler's Dreamのプロファイルコードには見えません。</HaulersDream.Profile.PasteInvalid>
+<HaulersDream.Profile.PasteInvalid>これは有効なHaul Smarterのプロファイルコードには見えません。</HaulersDream.Profile.PasteInvalid>
 <HaulersDream.Profile.PasteCreate>プロファイルを作成</HaulersDream.Profile.PasteCreate>
 <HaulersDream.Common.Off>オフ</HaulersDream.Common.Off>
 <HaulersDream.Common.On>オン</HaulersDream.Common.On>
@@ -613,9 +613,9 @@
 <HaulersDream.Setting.ItemUnload.Help>個別アイテムのルールを設定します：山ごと保持、設定した量まで保持、または常に降ろす — そのアイテムについて余剰設定を上書きします。</HaulersDream.Setting.ItemUnload.Help>
 <HaulersDream.Setting.HideGizmo.Help>入植者が回収した物資を携行しているときに表示される、ポーンごとの「所持品を降ろす」ボタンを表示します。既定でオン。オフにするとボタンが非表示になります。</HaulersDream.Setting.HideGizmo.Help>
 <HaulersDream.Setting.StorageFilterButton.Help>運搬が使える保管庫について、建造物ごと・MODごとの許可/拒否ルールを編集します。</HaulersDream.Setting.StorageFilterButton.Help>
-<HaulersDream.Setting.PauseWhileDrafted.Help>ポーンが徴兵されている間、Hauler's Dreamはそのポーンの新たな回収やかき集めの開始を止めます。</HaulersDream.Setting.PauseWhileDrafted.Help>
-<HaulersDream.Setting.AllowIncapable.Help>既定ではオフで、バニラと同じ挙動です。運搬の作業が無効なポーン（「単純労働不能」の生い立ち、特性、遺伝子、うぬぼれの称号、イデオロギーの役割など）は Hauler's Dream の対象から完全に外れます——自分の作業成果を拾わず、右クリック指令「近くのものをすべて運搬」「拾う」「資材運搬を優先」「一括積み込みを優先」「一括燃料補給を優先」「一括荷下ろしを優先」も表示されません。これはバニラがそのポーンの「運搬を優先」をグレー表示にするのと同じです。オンにすると、そうしたポーンにも運搬作業を任せられます。2つだけ意図的にこの設定の対象外です。キャラバンマップで荷役動物への積み込みを命じること（バニラはどのポーンにも許可しています）と、ポーン自身の荷物を空にすることで、後者は物が取り残されないよう常に利用できます。逆に入植地の全員が運搬できるようにしたい場合は、下の「作業不能の上書き」を使ってください。</HaulersDream.Setting.AllowIncapable.Help>
-<HaulersDream.Setting.EnableOnNonHomeMaps.Help>ホーム入植地だけでなく、キャラバンやその他の非ホームマップでもHauler's Dreamを動かします。</HaulersDream.Setting.EnableOnNonHomeMaps.Help>
+<HaulersDream.Setting.PauseWhileDrafted.Help>ポーンが徴兵されている間、Haul Smarterはそのポーンの新たな回収やかき集めの開始を止めます。</HaulersDream.Setting.PauseWhileDrafted.Help>
+<HaulersDream.Setting.AllowIncapable.Help>既定ではオフで、バニラと同じ挙動です。運搬の作業が無効なポーン（「単純労働不能」の生い立ち、特性、遺伝子、うぬぼれの称号、イデオロギーの役割など）は Haul Smarter の対象から完全に外れます——自分の作業成果を拾わず、右クリック指令「近くのものをすべて運搬」「拾う」「資材運搬を優先」「一括積み込みを優先」「一括燃料補給を優先」「一括荷下ろしを優先」も表示されません。これはバニラがそのポーンの「運搬を優先」をグレー表示にするのと同じです。オンにすると、そうしたポーンにも運搬作業を任せられます。2つだけ意図的にこの設定の対象外です。キャラバンマップで荷役動物への積み込みを命じること（バニラはどのポーンにも許可しています）と、ポーン自身の荷物を空にすることで、後者は物が取り残されないよう常に利用できます。逆に入植地の全員が運搬できるようにしたい場合は、下の「作業不能の上書き」を使ってください。</HaulersDream.Setting.AllowIncapable.Help>
+<HaulersDream.Setting.EnableOnNonHomeMaps.Help>ホーム入植地だけでなく、キャラバンやその他の非ホームマップでもHaul Smarterを動かします。</HaulersDream.Setting.EnableOnNonHomeMaps.Help>
 <HaulersDream.Setting.VerboseLogging.Help>追加の開発者ログです。開発者モードでのみ利用可能で、ログを出力します。</HaulersDream.Setting.VerboseLogging.Help>
 <HaulersDream.Setting.BulkHaulSecond.S>2つ目の指示で</HaulersDream.Setting.BulkHaulSecond.S>
 <HaulersDream.Setting.BulkHaulAlways.S>常に</HaulersDream.Setting.BulkHaulAlways.S>
@@ -646,7 +646,7 @@
 <HaulersDream.Cat.BulkLoading.Intro>運搬者・輸送機・ポータル・燃料補給対象・車両の1回の往復での積み込み・荷下ろし。</HaulersDream.Cat.BulkLoading.Intro>
 <HaulersDream.Cat.Routing.Intro>道中のアイテムをつかみ、使われる場所の近くへ物資を移し、保管庫を絞り込む。</HaulersDream.Cat.Routing.Intro>
 <HaulersDream.Cat.Yields.Intro>どの作業の収穫物が回収されるか、仕留めた後の死骸の運搬、装備のはぎ取り。</HaulersDream.Cat.Yields.Intro>
-<HaulersDream.Cat.Who.Intro>Hauler's Dreamがどのポーンに適用されるか、および特定の作業をどんなポーンにもさせる上書き。</HaulersDream.Cat.Who.Intro>
+<HaulersDream.Cat.Who.Intro>Haul Smarterがどのポーンに適用されるか、および特定の作業をどんなポーンにもさせる上書き。</HaulersDream.Cat.Who.Intro>
 <HaulersDream.Cat.Planners.Intro>右クリックのルートと製作のプランナー、およびそれらのデフォルト。</HaulersDream.Cat.Planners.Intro>
 <HaulersDream.Cat.Advanced.Intro>荷下ろしのタイミング、貨物が閉じ込められたときの安全警告、保存時の片付け、開発者向けツール。</HaulersDream.Cat.Advanced.Intro>
 <HaulersDream.Head.CarryWeight>携行重量</HaulersDream.Head.CarryWeight>
@@ -727,7 +727,7 @@
   <HaulersDream.PlanRoute.RememberButtonSavedDesc>これらの設定は、この種類の対象の記憶済み計画としてすでに保存されています。いずれかの設定を変更すると、別の計画を保存できます。</HaulersDream.PlanRoute.RememberButtonSavedDesc>
   <!-- Added: #222 strip-before-cremation, Steam urgent-haul bulk, Steam allow-outside-home scope -->
   <HaulersDream.Setting.NonHomeMapsPlayerControlledOnly>あなたが支配するマップでのみ</HaulersDream.Setting.NonHomeMapsPlayerControlledOnly>
-  <HaulersDream.Setting.NonHomeMapsPlayerControlledOnly.Help>Hauler's Dreamがホーム入植地の外で作動するとき、あなたが実際に支配しているマップに限定します。すなわち、ホーム、一時的な野営地や定住した拠点、そしてあなたが保管庫を建てたあらゆるマップです。通り過ぎるだけ、あるいは攻撃しているだけのマップ（待ち伏せ地点、敵拠点、敵対的なポケットマップなど）では手を引きます。「キャラバン/非ホームマップでも作動する」がオンでない限り効果はありません。</HaulersDream.Setting.NonHomeMapsPlayerControlledOnly.Help>
+  <HaulersDream.Setting.NonHomeMapsPlayerControlledOnly.Help>Haul Smarterがホーム入植地の外で作動するとき、あなたが実際に支配しているマップに限定します。すなわち、ホーム、一時的な野営地や定住した拠点、そしてあなたが保管庫を建てたあらゆるマップです。通り過ぎるだけ、あるいは攻撃しているだけのマップ（待ち伏せ地点、敵拠点、敵対的なポケットマップなど）では手を引きます。「キャラバン/非ホームマップでも作動する」がオンでない限り効果はありません。</HaulersDream.Setting.NonHomeMapsPlayerControlledOnly.Help>
   <HaulersDream.Setting.BulkHaulUrgent>緊急アイテムを一括運搬</HaulersDream.Setting.BulkHaulUrgent>
   <HaulersDream.Setting.BulkHaulUrgentDesc>ポーンがアイテムを「緊急運搬」しに行くとき、短い半径内にある他の緊急指定の山も一緒に懐へ入れ、一度に一つずつ運ぶのではなく、そのかたまり全体を一往復で背負っていきます。オフにすると、緊急運搬1往復につきアイテム1個というバニラの挙動に戻ります。Allow ToolやKeyz' Allow Utilitiesと連携します。</HaulersDream.Setting.BulkHaulUrgentDesc>
   <HaulersDream.Setting.BulkHaulUrgentRadius.Lab>緊急拾い上げの半径</HaulersDream.Setting.BulkHaulUrgentRadius.Lab>
@@ -756,7 +756,7 @@
   <HD_NearbyHaulGizmoDesc>アイテムを選択すると、そのアイテムと周囲のアイテムを保管場所に運びます。選択時に指示を予約するキーを押していると、指示が予約されます。</HD_NearbyHaulGizmoDesc>
   <HD_NearbyHaulPawnUnavailable>このポーンは現在の状態では運搬の指示を受けられません。</HD_NearbyHaulPawnUnavailable>
   <HD_NearbyHaulDrafted>運搬を指示する前に、このポーンの徴兵を解除してください。</HD_NearbyHaulDrafted>
-  <HD_NearbyHaulMapDisabled>このマップでは Hauler's Dream が無効です。</HD_NearbyHaulMapDisabled>
+  <HD_NearbyHaulMapDisabled>このマップでは Haul Smarter が無効です。</HD_NearbyHaulMapDisabled>
   <HD_NearbyHaulSyncUnavailable>マルチプレイ用コマンドを登録できなかったため、周囲のアイテムの運搬を利用できません。</HD_NearbyHaulSyncUnavailable>
   <HD_NearbyHaulInventoryUnavailable>このポーンはインベントリを使った運搬を利用できません。</HD_NearbyHaulInventoryUnavailable>
   <HD_NearbyHaulRobotUnsupported>現在のMOD構成では、ロボットの運搬作業を読み取れませんでした。</HD_NearbyHaulRobotUnsupported>

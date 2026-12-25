@@ -1,6 +1,6 @@
-# Hauler's Dream — Mod Compatibility
+# Haul Smarter — Mod Compatibility
 
-How Hauler's Dream (HD) coexists with other mods, from code-level investigation — decompiled
+How Haul Smarter (HD) coexists with other mods, from code-level investigation — decompiled
 assemblies, **cloned mod source**, and XML patches cross-checked against HD's own patch surface —
 across a real ~430-mod load order (originally a 49-mod order; expanded for the "Haul Urgently" and
 "modded mechs / animals / robots" passes).
@@ -31,7 +31,7 @@ put away (see the in-game "Cannot unload inventory" alert).
 ## Crafting with carried ingredients
 
 For ordinary crafting bills, enable **Use carried materials for crafting bills** to let colonists
-use carried materials tracked by Hauler's Dream, including the crafter's own hauling stock.
+use carried materials tracked by Haul Smarter, including the crafter's own hauling stock.
 Materials collected through HD's hauling and gathering features can supply a bill without a manual
 drop first. The bill still needs enough permitted ingredients for its recipe; the pawn can fetch
 the remaining ingredients from the map when its carried stock is insufficient.
@@ -258,7 +258,7 @@ priority sorter catches it and skips that node on every scan, and the pawn is le
 food/rest (separate nodes) and forced orders (a separate path) keep working — exactly the symptom.
 
 **The half we cannot place.** *What* threw in #235 was never established, and the mod named in the
-original write-up was named on evidence that could not distinguish it from Hauler's Dream. Harmony's
+original write-up was named on evidence that could not distinguish it from Haul Smarter. Harmony's
 stack-frame annotations list who **patches** a method, not who **threw**; several mods' code runs inside
 one patched method; and HD's own `Exception`-returning finalizer truncated the trace at the patched
 method, erasing the frames that would have answered it. HD held two postfixes and a finalizer on that
@@ -284,7 +284,7 @@ general: it covers any mod that throws from any work giver's `JobOnThing`/`JobOn
 Xenotype Pack – Harana* — logs `Error in FloatMenuWorker FloatMenuOptionProvider_PickUpItem:
 System.ArgumentException: Value does not fall within the expected range.` and the "Pick up" options
 never appear. The trace stops at `JobGiver_DropUnusedInventory.ShouldKeepDrugInInventory` and names
-Hauler's Dream's patches on it.
+Haul Smarter's patches on it.
 
 **OBSERVED (decompile-verified).** The throw is RimWorld's own, and it happens *before* any HD code.
 `DrugPolicy`'s per-`ThingDef` indexer walks its entry list and, on no match, ends in a bare
@@ -626,7 +626,7 @@ job and ordinary hand-hauling do not match. It is not an exclusive filter for th
    rest of the colony running. The alert names a mod **only when the error itself identifies one** —
    report it there, with your log. When it says the source is unknown, that is honest rather than
    evasive: several mods' code can run inside one patched method and the error's own trace often cannot
-   tell them apart, so send the log to Hauler's Dream instead and it will be traced from there.
+   tell them apart, so send the log to Haul Smarter instead and it will be traced from there.
    Restarting the game clears the list. (See "A work giver throwing during the work scan" above for the
    worked example.)
 4. **Right-clicking a colonist onto a drug gives "Value does not fall within the expected range" and

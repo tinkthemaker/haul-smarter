@@ -151,7 +151,7 @@ namespace HaulersDream
                 catch (Exception e)
                 {
                     if (failure == null) failure = e;
-                    else Log.Error("[Hauler's Dream] Inventory-drop bookkeeping also failed: " + e);
+                    else Log.Error("[Haul Smarter] Inventory-drop bookkeeping also failed: " + e);
                 }
                 finally
                 {
@@ -160,7 +160,7 @@ namespace HaulersDream
                     catch (Exception e)
                     {
                         if (failure == null) failure = e;
-                        else Log.Error("[Hauler's Dream] Inventory-drop CE refresh also failed: " + e);
+                        else Log.Error("[Haul Smarter] Inventory-drop CE refresh also failed: " + e);
                     }
                 }
             }
@@ -171,7 +171,7 @@ namespace HaulersDream
             if (invalidPlacement || removed < 0 || removed > requestedCount || placed != removed
                 || (nativeResult && removed != requestedCount))
             {
-                Log.Error($"[Hauler's Dream] Inventory drop observation mismatch: pawn={pawn.thingIDNumber}, "
+                Log.Error($"[Haul Smarter] Inventory drop observation mismatch: pawn={pawn.thingIDNumber}, "
                     + $"source={inventoryThingId}, requested={requestedCount}, before={expectedStackCount}, "
                     + $"heldAfter={heldAfter}, retained={retained}, placed={placed}, native={nativeResult}.");
                 Feedback("HD_DropAmountUnconfirmed");

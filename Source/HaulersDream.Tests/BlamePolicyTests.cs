@@ -108,7 +108,7 @@ namespace HaulersDream.Tests
                 HdInvolvement.AncestorWrapper,
                 HdInvolvement.NotObserved
             }), "a new HdInvolvement member must be reviewed against the #236 wording contract: no verdict may "
-              + "claim Hauler's Dream is uninvolved from evidence that could not have shown involvement");
+              + "claim Haul Smarter is uninvolved from evidence that could not have shown involvement");
         }
 
         [Test]
@@ -165,11 +165,11 @@ namespace HaulersDream.Tests
         //  seventh script asserting exactly what these tests already assert.
 
         private const string FrameInTraceText =
-            "Hauler's Dream's own code IS in this exception's stack, so it may be involved, though the original "
+            "Haul Smarter's own code IS in this exception's stack, so it may be involved, though the original "
             + "method or another mod's patch on it could still be the real cause.";
 
         private const string TranspiledText =
-            "Hauler's Dream TRANSPILES this method (it edits the method's IL), so even though its own code is "
+            "Haul Smarter TRANSPILES this method (it edits the method's IL), so even though its own code is "
             + "not a separate frame in the stack it could still be involved; the original method or another "
             + "mod's patch on it may also be the cause.";
 
@@ -179,28 +179,28 @@ namespace HaulersDream.Tests
         // annotation lines, without which the sentence appears to contradict the trace printed underneath it
         // (that trace names HD on every HD-patched frame — as a patch owner, not as code that ran).
         private const string AncestorWrapperText =
-            "Hauler's Dream is further out on the call stack than this method — one of its marked item-placement "
+            "Haul Smarter is further out on the call stack than this method — one of its marked item-placement "
             + "paths called into the code that threw — and it does not appear as a frame in the trace printed "
             + "below, because a stack records what a method called, never who called it. (Lines starting with "
             + "'- PREFIX', '- POSTFIX', '- TRANSPILER' or '- FINALIZER' are Harmony listing which mods PATCH "
-            + "that frame, not which code ran, so Hauler's Dream's name can appear there without any of its "
+            + "that frame, not which code ran, so Haul Smarter's name can appear there without any of its "
             + "code having run.) That wrapper only invokes the original action unchanged, so this is not by "
-            + "itself blame; it means Hauler's Dream was involved in getting here.";
+            + "itself blame; it means Haul Smarter was involved in getting here.";
 
         // The verdict #236 was actually about. Two obligations beyond "no denial": it must say out loud that
         // finding nothing is NOT proof, and it must scope its no-ancestor claim to the placement paths HD
         // actually marks — HD's bulk-haul, bill-gather, refuel and transporter/portal/vehicle load drivers all
         // reach a placement UNMARKED, so a wider claim would be the same over-reach in a new place.
         private const string NotObservedText =
-            "Nothing here points at Hauler's Dream: no Hauler's Dream frame was found in this exception's "
-            + "stack, Hauler's Dream does not rewrite this method's code, and none of the item-placement paths "
+            "Nothing here points at Haul Smarter: no Haul Smarter frame was found in this exception's "
+            + "stack, Haul Smarter does not rewrite this method's code, and none of the item-placement paths "
             + "it marks — the only ancestors it tracks — is further out on the call stack. That is NOT proof "
-            + "Hauler's Dream is uninvolved. A stack records what a method called, never who called it, so the "
+            + "Haul Smarter is uninvolved. A stack records what a method called, never who called it, so the "
             + "trace printed "
-            + "below cannot show a Hauler's Dream prefix that already returned, a postfix that has not run yet, "
-            + "or any Hauler's Dream code further out — including Hauler's Dream's own jobs, which are not "
+            + "below cannot show a Haul Smarter prefix that already returned, a postfix that has not run yet, "
+            + "or any Haul Smarter code further out — including Haul Smarter's own jobs, which are not "
             + "tracked. (Lines starting with '- PREFIX', '- POSTFIX', '- TRANSPILER' or '- FINALIZER' are "
-            + "Harmony listing which mods PATCH that frame, not which code ran, so Hauler's Dream's name "
+            + "Harmony listing which mods PATCH that frame, not which code ran, so Haul Smarter's name "
             + "appearing there is not a frame.) On the evidence available here the cause is most likely the "
             + "original method itself or another mod patching it.";
 
@@ -208,7 +208,7 @@ namespace HaulersDream.Tests
         // negative findings (no frame, no transpiler, no tracked ancestor) which were never established when
         // the value could not be classified at all.
         private const string UnclassifiedText =
-            "Hauler's Dream could not classify its involvement in this fault, so nothing has been established "
+            "Haul Smarter could not classify its involvement in this fault, so nothing has been established "
             + "either way — it may or may not be involved. The trace below is the only evidence here.";
 
         [Test]
@@ -253,10 +253,10 @@ namespace HaulersDream.Tests
         /// own (see the golden-text note above) — a backstop for verdicts golden text does not cover.</summary>
         private static readonly string[] CategoricalDenials =
         {
-            "is NOT a Hauler's Dream bug",
-            "not a Hauler's Dream bug",
+            "is NOT a Haul Smarter bug",
+            "not a Haul Smarter bug",
             "not a HaulersDream bug",
-            "Hauler's Dream played no part",
+            "Haul Smarter played no part",
             "HD played no part",
             "merely a bystander",
             "only a bystander",
@@ -300,7 +300,7 @@ namespace HaulersDream.Tests
                 foreach (string denial in CategoricalDenials)
                 {
                     Assert.That(text.IndexOf(denial, StringComparison.OrdinalIgnoreCase), Is.LessThan(0),
-                        $"{verdict} must never claim Hauler's Dream is uninvolved — found \"{denial}\"");
+                        $"{verdict} must never claim Haul Smarter is uninvolved — found \"{denial}\"");
                 }
             }
         }

@@ -1,6 +1,6 @@
 // Static guard on the storage commitment seam (issues #114, #138, #162, #248).
 //
-// Hauler's Dream strips vanilla's destination cell reservation so several haulers can share a storage tile.
+// Haul Smarter strips vanilla's destination cell reservation so several haulers can share a storage tile.
 // That reservation did DOUBLE duty: it hid the cell AND it shrank every other pawn's job.count, because
 // HaulAIUtility.HaulToCellStorageJob sums GetItemStackSpaceLeftFor only over cells that pass IsGoodStoreCell.
 // For three releases HD gave nothing back, so every concurrent hauler priced the same free cells into its own

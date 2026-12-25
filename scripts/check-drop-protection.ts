@@ -1,5 +1,5 @@
 // Static guard against silently REGRESSING the protection that keeps pawns from dropping the work-yields
-// Hauler's Dream scoops into their inventory.
+// Haul Smarter scoops into their inventory.
 //
 // This is the single most-reported, most-recurring bug in the mod (issues #62, #81, #87): every recurrence has
 // been vanilla JobGiver_DropUnusedInventory dropping HD-tagged cargo because one layer of the guard silently

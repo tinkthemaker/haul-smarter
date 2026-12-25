@@ -1,4 +1,4 @@
-# Hauler's Dream
+# Haul Smarter
 
 A RimWorld **1.7** mod. Colonists use their inventories smartly when moving items, and carry out
 their tasks more efficiently: fewer round-trips, less walking back and forth, more time actually
@@ -12,8 +12,8 @@ micro-management — all optional and tunable.
 - **Safe to add to existing saves**, and safe to remove (carried goods are never stranded).
 - Everything is behind mod-settings toggles; defaults preserve or improve vanilla behaviour.
 
-> **How this mod is made:** Hauler's Dream is largely implemented by AI models (Fable 5 and Opus
-> 4.8), and so are the changes in this version. See [the disclaimer](#how-this-mod-is-made) below
+> **How this mod is made:** Haul Smarter is largely implemented by AI models (Fable 5 and Opus
+> 4.8) and human-reviewed. See [the disclaimer](#how-this-mod-is-made) below
 > or [About/Disclaimer.md](About/Disclaimer.md) for the full note.
 
 This README is the long-form documentation. The
@@ -23,11 +23,11 @@ This README is the long-form documentation. The
 
 ## What it replaces
 
-Hauler's Dream re-implements the behaviour of a number of standalone hauling/efficiency mods inside
+Haul Smarter re-implements the behaviour of a number of standalone hauling/efficiency mods inside
 one unified, optimized system, so you can drop the originals. It does **not** depend on any of them
-(in particular, no Pick Up And Haul dependency — the inventory-hauling is HD's own).
+(in particular, no Pick Up And Haul dependency — the inventory-hauling is Haul Smarter's own).
 
-| Mod it replaces | What Hauler's Dream does instead |
+| Mod it replaces | What Haul Smarter does instead |
 | --- | --- |
 | **Pick Up And Haul** | A hauling pawn sweeps everything haulable nearby into its inventory and delivers the lot in one trip (feature 2), plus a right-click "Pick up X" order (feature 25). |
 | **Harvest and Haul** | Work yields (plants, mining, deep drills, deconstruction, animals) are scooped into the worker's inventory and dropped off in one trip (feature 1). |
@@ -53,12 +53,12 @@ integration layer. Soft dependencies are reflection-only and **inert when the ot
   units, and the optional storage-building filter is aware of slow/deep-storage deposit delays.
 - **Medieval Overhaul** — recipes using ordinary bill ingredient gathering follow the same bill rules.
   Refueling uses RimWorld and Medieval Overhaul because its fuel values change how much each item
-  provides; HD leaves carried fuel untouched and does not offer bulk refueling with this composition.
-- **Common Sense** — when Common Sense gathers crafting ingredients, HD does not add carried
+  provides; Haul Smarter leaves carried fuel untouched and does not offer bulk refueling with this composition.
+- **Common Sense** — when Common Sense gathers crafting ingredients, Haul Smarter does not add carried
   stock to ordinary bills' ingredient searches and leaves gathering to Common Sense. Cleaning alone
-  does not disable HD gathering; see
+  does not disable Haul Smarter gathering; see
   [crafting with carried ingredients](COMPATIBILITY.md#crafting-with-carried-ingredients).
-- **Allow Tool** / **Keyz' Allow Utilities** — "Haul Urgently" runs Hauler's Dream's bulk sweep
+- **Allow Tool** / **Keyz' Allow Utilities** — "Haul Urgently" runs Haul Smarter's bulk sweep
   instead of one-stack-at-a-time vanilla hauling. Supported animal finish-off orders can queue
   corpse hauling; see [finish-off conditions](COMPATIBILITY.md#finish-off-orders--allow-tool-and-keyz-allow-utilities).
 - **Simple Sidearms**, **Smart Medicine**, hygiene mods — items those mods keep in a pawn's
@@ -67,7 +67,7 @@ integration layer. Soft dependencies are reflection-only and **inert when the ot
   to the Pathfinding mode.
 - **Autocast**, **While You Are Nearby**, and many others — compatible.
 - **Custom Alerts — Continued** — use **current action → ALL OPTIONS → gathering items into
-  inventory** to select HD's gathering activity. The default list can hide it when nobody is
+  inventory** to select Haul Smarter's gathering activity. The default list can hide it when nobody is
   gathering. See [activity alert setup](COMPATIBILITY.md#custom-alerts--continued-activity-selection).
 - **RIMMSqol** — the **Haul everything nearby** Work Giver exposes direct-order and drafted
   permissions. See [drafted hauling setup](COMPATIBILITY.md#rimmsqol-nearby-hauling-while-drafted).
@@ -101,7 +101,7 @@ work of many.
 4. **Fewer round-trips** — a builder or cook gathers everything the job needs into its inventory in
    one sweep and walks to the bench or site once. A geothermal generator's 340 steel no longer takes
    five hand-carry trips.
-5. **Shared inventories** — materials tracked by Hauler's Dream act as a walking stockpile:
+5. **Shared inventories** — materials tracked by Haul Smarter act as a walking stockpile:
    workers can draw on that hauling stock, including their own. Ordinary crafting does not
    automatically use every personal item in a pawn's inventory. See
    [crafting with carried ingredients](COMPATIBILITY.md#crafting-with-carried-ingredients) for
@@ -266,7 +266,7 @@ cancels destination selection before an order is placed.
     optional overrides (off by default) make every pawn able to haul, clean, or cut plants — whatever
     their backstory, traits, genes or titles say. The game itself follows along: work tab, right-click
     prioritizing and automatic work.
-29. **Master switch & settings** — one master toggle (on, no restart) stops Hauler's Dream starting
+29. **Master switch & settings** — one master toggle (on, no restart) stops Haul Smarter starting
     its automatic hauling behaviours — handy for troubleshooting — without stranding carried goods or
     hiding the "Unload inventory" button. A pawn diverting to grab something en route shows
     "… (on the way to …)" in its job text.
@@ -308,16 +308,19 @@ also describe the source and destination; that needs its own investigation.
 
 ## How this mod is made
 
-This is tinkxiu's modified version of [Hauler's Dream](https://github.com/Refzlund/haulers-dream) by I'm A Giraffe
-(Refzlund). The original mod was largely implemented by **Fable 5** and **Opus 4.8** (Anthropic's
-Claude models) under Refzlund's direction, and the changes in this version are also written largely
-by Claude models, under tinkxiu's direction. For many users this is an important distinction, so it
-is stated plainly here.
+This mod is largely implemented by **Fable 5** and **Opus 4.8** (Anthropic's Claude models), with
+relatively few direct interventions from a human developer (me). For many users this is an important
+distinction, so it is stated plainly here.
 
-Hauler's Dream covers a great many features, with the deliberate goal of intertwining them into a
+All code is human-reviewed by me.
+
+Haul Smarter is a modified version, by tinkxiu, of
+[Hauler's Dream](https://github.com/Refzlund/haulers-dream) by I'm A Giraffe (Refzlund).
+
+Haul Smarter covers a great many features, with the deliberate goal of intertwining them into a
 single, unified system backed by optimized algorithms that improve colonist efficiency. Compatibility
 with other mods is built by cloning those mods and actively studying their architecture, then
-incorporating dedicated compatibility layers into Hauler's Dream.
+incorporating dedicated compatibility layers into Haul Smarter.
 
 For reference, a mod of this scope would otherwise take many months — if not years — of manual work;
 the accelerated development is what makes it feasible. The whole thing is held together by a large

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>Hauler's Dream runtime test harness</name>
-  <author>Hauler's Dream contributors</author>
+  <name>Haul Smarter runtime test harness</name>
+  <author>Haul Smarter contributors</author>
   <packageId>tinkthemaker.HaulersDream.RuntimeHarness</packageId>
   <supportedVersions><li>1.6</li></supportedVersions>
   <loadAfter><li>tinkthemaker.HaulersDream</li><li>avilmask.CommonSense</li></loadAfter>

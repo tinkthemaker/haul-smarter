@@ -18,7 +18,7 @@ const vdf = `"workshopitem"
 	"contentfolder" "${content}"
 	"previewfile" "${preview}"
 	"visibility" "2"
-	"title" "Hauler's Dream"
+	"title" "Haul Smarter"
 	"description" "${description}"
 	"changenote" "Initial release (v1.0.0)"
 }

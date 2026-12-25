@@ -51,7 +51,7 @@ namespace HaulersDream
             getEntryMethod = AccessTools.Method(utilityType, "GetItemPolicyEntry", new[] { typeof(Pawn), typeof(ThingDef) });
             active = policiesField != null && getEntryMethod != null;
             if (active)
-                Log.Message("[Hauler's Dream] Item Policy detected — its per-pawn inventory-stock counts are kept "
+                Log.Message("[Haul Smarter] Item Policy detected — its per-pawn inventory-stock counts are kept "
                             + "during surplus unload (so HD won't fight its re-fetch).");
             else
                 HDLog.Warn("Item Policy present but its policy API did not resolve (a version/rename?); its kept "

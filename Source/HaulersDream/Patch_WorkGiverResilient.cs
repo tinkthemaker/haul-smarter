@@ -115,7 +115,7 @@ namespace HaulersDream
                 + (pawn?.LabelShort ?? "a pawn") + " can use it. "
                 // Only claim this when the type is actually known. With giverType == null there is nothing to
                 // check it against, and asserting non-involvement you cannot establish is the #236 mistake.
-                + (giverType != null ? "This is NOT a Hauler's Dream work giver. " : "")
+                + (giverType != null ? "This is NOT a Haul Smarter work giver. " : "")
                 + (origin != null
                     ? "The innermost frame belonging to another mod is " + origin + ", so that is the most likely "
                         + "source; please report it there. "
@@ -123,7 +123,7 @@ namespace HaulersDream
                         + "the stack below is what was available. ")
                 + "Vanilla has no guard here, so this throw would "
                 + "otherwise abort the pawn's ENTIRE work selection every scan (all hauling/cleaning/etc. would stall). "
-                + "Hauler's Dream is skipping just that one work giver for this pawn this scan so the rest of its work "
+                + "Haul Smarter is skipping just that one work giver for this pawn this scan so the rest of its work "
                 + "keeps running.\n" + HDFault.Render(__exception),
                 ("HD.wgResilient." + giverName).GetHashCode());
             __result = false; // "pawn can't use this work giver" -> the work loop advances to the next giver

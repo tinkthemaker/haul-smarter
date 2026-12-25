@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-<HaulersDream.SettingsCategory>Hauler's Dream</HaulersDream.SettingsCategory>
-<HaulersDream.SettingsHeaderFallback>Hauler's Dream</HaulersDream.SettingsHeaderFallback>
-<HaulersDream.Settings.MultiplayerLocked>在多人游戏期间，Hauler's Dream的设置由主机控制。你加入时它们会被同步——接受Multiplayer的“应用配置”（Apply configs）提示以与主机保持一致。退出多人游戏方可更改这些设置。</HaulersDream.Settings.MultiplayerLocked>
+<HaulersDream.SettingsCategory>Haul Smarter</HaulersDream.SettingsCategory>
+<HaulersDream.SettingsHeaderFallback>Haul Smarter</HaulersDream.SettingsHeaderFallback>
+<HaulersDream.Settings.MultiplayerLocked>在多人游戏期间，Haul Smarter的设置由主机控制。你加入时它们会被同步——接受Multiplayer的“应用配置”（Apply configs）提示以与主机保持一致。退出多人游戏方可更改这些设置。</HaulersDream.Settings.MultiplayerLocked>
 <HaulersDream.Tab.General>常规</HaulersDream.Tab.General>
 <HaulersDream.Tab.Sharing>共享与运送</HaulersDream.Tab.Sharing>
 <HaulersDream.Tab.Bulk>批量与运载者</HaulersDream.Tab.Bulk>
 <HaulersDream.Tab.Routing>途中与路径</HaulersDream.Tab.Routing>
 <HaulersDream.Tab.Sources>来源与对象</HaulersDream.Tab.Sources>
 <HaulersDream.Tab.Planners>规划器与高级</HaulersDream.Tab.Planners>
-<HaulersDream.Setting.MasterEnabled>启用 Hauler's Dream</HaulersDream.Setting.MasterEnabled>
-<HaulersDream.Setting.MasterEnabledDesc>总开关。关闭后，Hauler's Dream将停止启动其自动搬运行为——收取工作产出、清扫附近的战利品、批量搬运、途中拾取以及储存路径规划——这便于在不重启的情况下排查某个问题是否与本模组有关。已经收取了物资的小人仍会正常卸载它们（绝不会有物资被遗弃），且每个小人的“卸载货物栏”按钮依然可用。（无工作能力的覆盖项与右键命令菜单各有自己的开关，不受此开关影响。）默认开启。</HaulersDream.Setting.MasterEnabledDesc>
+<HaulersDream.Setting.MasterEnabled>启用 Haul Smarter</HaulersDream.Setting.MasterEnabled>
+<HaulersDream.Setting.MasterEnabledDesc>总开关。关闭后，Haul Smarter将停止启动其自动搬运行为——收取工作产出、清扫附近的战利品、批量搬运、途中拾取以及储存路径规划——这便于在不重启的情况下排查某个问题是否与本模组有关。已经收取了物资的小人仍会正常卸载它们（绝不会有物资被遗弃），且每个小人的“卸载货物栏”按钮依然可用。（无工作能力的覆盖项与右键命令菜单各有自己的开关，不受此开关影响。）默认开启。</HaulersDream.Setting.MasterEnabledDesc>
 <HaulersDream.Setting.DrawDetourLines>绘制调试绕行线（开发）</HaulersDream.Setting.DrawDetourLines>
 <HaulersDream.Setting.DrawDetourLinesDesc>仅供开发的诊断功能：为途中拾取和储存路径绕行绘制彩色线条，以便你看清小人为何绕路。不会保存——每次启动游戏时都会重置为关闭。</HaulersDream.Setting.DrawDetourLinesDesc>
 <HaulersDream.Setting.CarryLimit>携带上限：每个小人最大携带容量的 {0}</HaulersDream.Setting.CarryLimit>
@@ -19,12 +19,12 @@
 <HaulersDream.Setting.DropThenHaul>先丢到地上，再拾取（真实）</HaulersDream.Setting.DropThenHaul>
 <HaulersDream.Setting.DropThenHaulDesc>开启时，收获/采掘的物资会落到地上，小人在完成工作后再将它们收进货物栏。关闭时，物资直接进入货物栏（不经过地面）。</HaulersDream.Setting.DropThenHaulDesc>
 <HaulersDream.Setting.MarkForUnload>自动卸载收取的物资（在工作结束时、用餐和娱乐前后、超重时，以及按下方的间隔）。关闭：小人会一直携带，直到你按下其“卸载货物栏”按钮。</HaulersDream.Setting.MarkForUnload>
-<HaulersDream.Setting.UnloadAllSurplus>同时收起小人携带的、并非 Hauler's Dream 自己拾取的多余货物栏物品（默认关闭）</HaulersDream.Setting.UnloadAllSurplus>
-<HaulersDream.Setting.UnloadAllSurplusDesc>默认关闭：Hauler's Dream 只卸载它自己收取的物资，因此绝不会动到殖民者的副武器、随身携带的药物或水，或交易得来的货物。开启此项可顺手收起小人无故携带的多余物品（来自交易、其他模组或手动移动）。“多余”不包括小人保留的食物、成瘾品、货物栏库存以及任何武器装备清单物品（含弹药）、原版的成瘾/依赖性药物、副武器/药物/卫生类模组保留在货物栏中的物品（均自动识别），以及你在下方“单项物品卸载设置”中保留的任何物品——并且只针对有处可存放的物品堆；正在为商队装载的货物栏物品不会被动。</HaulersDream.Setting.UnloadAllSurplusDesc>
+<HaulersDream.Setting.UnloadAllSurplus>同时收起小人携带的、并非 Haul Smarter 自己拾取的多余货物栏物品（默认关闭）</HaulersDream.Setting.UnloadAllSurplus>
+<HaulersDream.Setting.UnloadAllSurplusDesc>默认关闭：Haul Smarter 只卸载它自己收取的物资，因此绝不会动到殖民者的副武器、随身携带的药物或水，或交易得来的货物。开启此项可顺手收起小人无故携带的多余物品（来自交易、其他模组或手动移动）。“多余”不包括小人保留的食物、成瘾品、货物栏库存以及任何武器装备清单物品（含弹药）、原版的成瘾/依赖性药物、副武器/药物/卫生类模组保留在货物栏中的物品（均自动识别），以及你在下方“单项物品卸载设置”中保留的任何物品——并且只针对有处可存放的物品堆；正在为商队装载的货物栏物品不会被动。</HaulersDream.Setting.UnloadAllSurplusDesc>
 <HaulersDream.Setting.ItemUnloadButton>单项物品卸载设置…</HaulersDream.Setting.ItemUnloadButton>
 <HaulersDream.Setting.ItemUnloadButtonN>单项物品卸载设置（{0}）…</HaulersDream.Setting.ItemUnloadButtonN>
 <HaulersDream.ItemUnload.Title>单项物品卸载设置</HaulersDream.ItemUnload.Title>
-<HaulersDream.ItemUnload.Desc>设置 Hauler's Dream 如何处理小人货物栏中的特定物品。对每种物品可选择：从不卸载（保留整堆）、最多保留 N（携带至多 N 个，其余卸载），或始终卸载（即便其他模组本会保留它也照样收起）。没有规则的物品按正常行为处理。此处的规则会覆盖针对武器装备清单、副武器、药物、卫生及成瘾品物品的自动保留检测。对来自你已移除的模组的物品所做的选择会被记住，并在你重装该模组时恢复，且绝不会影响存档读取。（提示：若你使用装备清单/弹药模组，请在其装备清单中设置弹药数量——它会按该数量补充弹药。）</HaulersDream.ItemUnload.Desc>
+<HaulersDream.ItemUnload.Desc>设置 Haul Smarter 如何处理小人货物栏中的特定物品。对每种物品可选择：从不卸载（保留整堆）、最多保留 N（携带至多 N 个，其余卸载），或始终卸载（即便其他模组本会保留它也照样收起）。没有规则的物品按正常行为处理。此处的规则会覆盖针对武器装备清单、副武器、药物、卫生及成瘾品物品的自动保留检测。对来自你已移除的模组的物品所做的选择会被记住，并在你重装该模组时恢复，且绝不会影响存档读取。（提示：若你使用装备清单/弹药模组，请在其装备清单中设置弹药数量——它会按该数量补充弹药。）</HaulersDream.ItemUnload.Desc>
 <HaulersDream.ItemUnload.ClearAll>全部清除</HaulersDream.ItemUnload.ClearAll>
 <HaulersDream.ItemUnload.ModeDefault>默认</HaulersDream.ItemUnload.ModeDefault>
 <HaulersDream.ItemUnload.ModeKeepAll>从不卸载</HaulersDream.ItemUnload.ModeKeepAll>
@@ -44,7 +44,7 @@
 <HaulersDream.Setting.BuildFromInventoryPartial>允许用货物栏材料进行部分建造</HaulersDream.Setting.BuildFromInventoryPartial>
 <HaulersDream.Setting.BuildFromInventoryPartialDesc>通常，除非整件物品所需的材料都齐备，否则不会开始建造。开启此项后，即便货物栏中的材料少于所需总量，也会用现有的材料开始并推进框架的搭建——其余部分在材料逐渐到位时送达。这改变了游戏本体“要么全有要么全无”的规则，故默认关闭。需要“从货物栏建造”。</HaulersDream.Setting.BuildFromInventoryPartialDesc>
 <HaulersDream.Setting.ShareForCrafting>使用所携带的材料完成制作工单</HaulersDream.Setting.ShareForCrafting>
-<HaulersDream.Setting.ShareForCraftingDesc>启用后，制作工单可使用由 Hauler's Dream 追踪的随身物资，包括制作者自己的物资。此选项不会让工单使用未被追踪的个人物品。当 Common Sense 收集原料时，HD 不会将随身物资加入普通工单的原料搜索，并将原料收集交由 Common Sense 处理。</HaulersDream.Setting.ShareForCraftingDesc>
+<HaulersDream.Setting.ShareForCraftingDesc>启用后，制作工单可使用由 Haul Smarter 追踪的随身物资，包括制作者自己的物资。此选项不会让工单使用未被追踪的个人物品。当 Common Sense 收集原料时，Haul Smarter 不会将随身物资加入普通工单的原料搜索，并将原料收集交由 Common Sense 处理。</HaulersDream.Setting.ShareForCraftingDesc>
 <HaulersDream.Setting.ShareMeetInMiddle>空闲的运载者会走向工人以交付货物</HaulersDream.Setting.ShareMeetInMiddle>
 <HaulersDream.Setting.BatchWorkDeliveries>一趟为多个排队的建造任务携带材料</HaulersDream.Setting.BatchWorkDeliveries>
 <HaulersDream.Setting.BatchWorkDeliveriesDesc>在建造大量廉价物件时（例如一道长围栏），小人会一次性拿满足够多个排队建造任务的材料，并在一趟中分别交付到每处，而不是一次只运送几个来回穿梭。材料拿在手上，因此不会减速。</HaulersDream.Setting.BatchWorkDeliveriesDesc>
@@ -73,11 +73,11 @@
 <HaulersDream.Setting.HaulNearbyOption>添加“搬运附近的一切”右键命令</HaulersDream.Setting.HaulNearbyOption>
 <HaulersDream.Setting.HaulNearbyOptionDesc>在可搬运物品的右键菜单上（对能搬运的小人）添加“搬运附近的一切”选项，它会立即开始一次批量清扫——这样你就不必为了触发批量搬运而去优先处理两个搬运。原版的“优先搬运”仍会与它并列出现，用于单件搬运。 还会为选中的 Misc. Robots 机器人添加搬运按钮，即使未启用 Biotech 也可使用。</HaulersDream.Setting.HaulNearbyOptionDesc>
 <HaulersDream.Setting.ManualPickup>添加“拾取 X”右键命令</HaulersDream.Setting.ManualPickup>
-<HaulersDream.Setting.ManualPickupDesc>在地上可搬运物品的右键菜单上添加“拾取 X”选项。小人会把所点选的那一堆直接拾进货物栏，作为一次受追踪的 Hauler's Dream 搬运，随后由正常的卸载流程收起——因此即便自动卸载关闭也绝不会丢失。是对原版右键搬运选项的补充。</HaulersDream.Setting.ManualPickupDesc>
+<HaulersDream.Setting.ManualPickupDesc>在地上可搬运物品的右键菜单上添加“拾取 X”选项。小人会把所点选的那一堆直接拾进货物栏，作为一次受追踪的 Haul Smarter 搬运，随后由正常的卸载流程收起——因此即便自动卸载关闭也绝不会丢失。是对原版右键搬运选项的补充。</HaulersDream.Setting.ManualPickupDesc>
 <HaulersDream.Setting.KeepInInventory>添加“将 X 留在货物栏”右键命令</HaulersDream.Setting.KeepInInventory>
-<HaulersDream.Setting.KeepInInventoryDesc>在地上可搬运物品的右键菜单上，在“拾取 X”旁边添加“将 X 留在货物栏”选项。小人会把所点选的那一堆收进自己的货物栏并一直带着：Hauler's Dream 绝不会把它搬去储存，游戏日常的“丢弃未使用货物”清理也不会把它扔掉。当你想让某个小人有意携带某件物品时使用它。要日后放下它，就让小人把它用掉，或从其装备栏中丢弃。是对原版右键选项的补充。</HaulersDream.Setting.KeepInInventoryDesc>
+<HaulersDream.Setting.KeepInInventoryDesc>在地上可搬运物品的右键菜单上，在“拾取 X”旁边添加“将 X 留在货物栏”选项。小人会把所点选的那一堆收进自己的货物栏并一直带着：Haul Smarter 绝不会把它搬去储存，游戏日常的“丢弃未使用货物”清理也不会把它扔掉。当你想让某个小人有意携带某件物品时使用它。要日后放下它，就让小人把它用掉，或从其装备栏中丢弃。是对原版右键选项的补充。</HaulersDream.Setting.KeepInInventoryDesc>
   <HaulersDream.Setting.KeepGearButton>在装备标签页显示"保留数量"控件</HaulersDream.Setting.KeepGearButton>
-  <HaulersDream.Setting.KeepGearButtonDesc>在殖民者装备标签页中每件物品右侧添加一个小控件。将鼠标悬停在任意携带物品上即可设置该小人应在背包中保留多少；被保留的物品会始终显示保留数量。Hauler's Dream 会保留该数量，其余视为多余并搬运走。将数量设为 0 即停止保留。纯界面元素；关闭后只是隐藏该控件。</HaulersDream.Setting.KeepGearButtonDesc>
+  <HaulersDream.Setting.KeepGearButtonDesc>在殖民者装备标签页中每件物品右侧添加一个小控件。将鼠标悬停在任意携带物品上即可设置该小人应在背包中保留多少；被保留的物品会始终显示保留数量。Haul Smarter 会保留该数量，其余视为多余并搬运走。将数量设为 0 即停止保留。纯界面元素；关闭后只是隐藏该控件。</HaulersDream.Setting.KeepGearButtonDesc>
 <HaulersDream.Setting.PickupDelay.Lab>每堆拾取延迟</HaulersDream.Setting.PickupDelay.Lab>
 <HaulersDream.Setting.PickupDelay.Help>殖民者在每个物品堆前工作、显示原版拾取进度条、然后将其收入背包所需的时间。默认仅对“捡起X”和“将X留在背包中”这类主动指令生效，与原版自身的拾取延迟完全一致；自动搬运和装载保持即时，因此清扫拆除地板产生的碎料绝不会比原版更慢。使用下方两个选项也可为其加上延迟。120刻（约2秒）为原版数值。0＝处处即时。</HaulersDream.Setting.PickupDelay.Help>
 <HaulersDream.Setting.PickupDelay.Instant>立即</HaulersDream.Setting.PickupDelay.Instant>
@@ -91,7 +91,7 @@
 <HaulersDream.Setting.HaulOversized>用货物栏携带超大物品堆</HaulersDream.Setting.HaulOversized>
 <HaulersDream.Setting.HaulOversizedDesc>当单堆物品太大、一抱拿不下时（例如一堆75的钢铁而小人只能拿72），小人会把它装进货物栏，一趟运完整堆——而不是手提一部分、把其余留下。对被命令和自动的搬运均适用；只承载储存区实际能接收的量，因此不会有物资被遗弃。</HaulersDream.Setting.HaulOversizedDesc>
 <HaulersDream.Setting.BulkHaulCorpses>尸体搬运也像其他搬运一样顺手清扫、成批带走</HaulersDream.Setting.BulkHaulCorpses>
-<HaulersDream.Setting.BulkHaulCorpsesDesc>RimWorld 用一个单独的工作来处理尸体搬运，而 Hauler's Dream 从未接管过它——所以对尸体下达搬运命令只会搬走尸体本身，而且尸体总是一趟只取一具。开启后，尸体搬运的行为与其他搬运完全一致：尸体周围散落的物品会在同一趟里被扫进搬运者的货物栏，躺在另一次搬运旁边的尸体也能顺路带走。真正能带上多少仍由承重决定：类人尸体（约 60 公斤，而上限通常约 96 公斤）通常仍会独占一趟——受益的是小型动物，现在可以几只一起带回。自动扒取不受影响：小人取走的每具尸体，仍与用手搬运的尸体完全一样被扒取。</HaulersDream.Setting.BulkHaulCorpsesDesc>
+<HaulersDream.Setting.BulkHaulCorpsesDesc>RimWorld 用一个单独的工作来处理尸体搬运，而 Haul Smarter 从未接管过它——所以对尸体下达搬运命令只会搬走尸体本身，而且尸体总是一趟只取一具。开启后，尸体搬运的行为与其他搬运完全一致：尸体周围散落的物品会在同一趟里被扫进搬运者的货物栏，躺在另一次搬运旁边的尸体也能顺路带走。真正能带上多少仍由承重决定：类人尸体（约 60 公斤，而上限通常约 96 公斤）通常仍会独占一趟——受益的是小型动物，现在可以几只一起带回。自动扒取不受影响：小人取走的每具尸体，仍与用手搬运的尸体完全一样被扒取。</HaulersDream.Setting.BulkHaulCorpsesDesc>
 <HaulersDream.Setting.CorpseCarryAllowance.Lab>尸体承重折算</HaulersDream.Setting.CorpseCarryAllowance.Lab>
 <HaulersDream.Setting.CorpseCarryAllowance.Off>关闭（真实重量）</HaulersDream.Setting.CorpseCarryAllowance.Off>
 <HaulersDream.Setting.CorpseCarryAllowance.Value>×{0}</HaulersDream.Setting.CorpseCarryAllowance.Value>
@@ -152,9 +152,9 @@
 <HaulersDream.Setting.HaulWildKills>将野生动物尸体搬到储存区</HaulersDream.Setting.HaulWildKills>
 <HaulersDream.Setting.HaulWildKillsDesc>狩猎在猎物被杀死后中断，或使用 Allow Tool、Keyz' Allow Utilities 对无派系的野生动物补刀后，符合搬运条件的角色会在已有任务队列末尾添加尸体搬运任务。尸体必须允许互动，且有可到达并接收它的储存位置；绝不会解除尸体的禁用状态。正常完成的原版狩猎保留自身的搬运流程，不会额外添加搬运任务。</HaulersDream.Setting.HaulWildKillsDesc>
 <HaulersDream.Setting.ButcherSpoilingFirst>优先屠宰最临近腐烂的尸体</HaulersDream.Setting.ButcherSpoilingFirst>
-<HaulersDream.Setting.ButcherSpoilingFirstDesc>当殖民者为一项屠宰工单挑选尸体时，会从工单本就允许的尸体中（在其原料搜索范围内）选择最临近腐烂的那具，而不只是最近的那具——这样肉就能在腐烂前回收。只重新排序使用哪具本就合格的尸体；绝不改变配方、搜索范围或工单接受哪些尸体。冷冻的尸体留到最后（它们不会腐烂）。对普通屠宰工单和 Hauler's Dream 批量均适用。默认开启。</HaulersDream.Setting.ButcherSpoilingFirstDesc>
+<HaulersDream.Setting.ButcherSpoilingFirstDesc>当殖民者为一项屠宰工单挑选尸体时，会从工单本就允许的尸体中（在其原料搜索范围内）选择最临近腐烂的那具，而不只是最近的那具——这样肉就能在腐烂前回收。只重新排序使用哪具本就合格的尸体；绝不改变配方、搜索范围或工单接受哪些尸体。冷冻的尸体留到最后（它们不会腐烂）。对普通屠宰工单和 Haul Smarter 批量均适用。默认开启。</HaulersDream.Setting.ButcherSpoilingFirstDesc>
 <HaulersDream.Setting.CookSpoilingFirst>优先用最临近腐烂的食物烹饪</HaulersDream.Setting.CookSpoilingFirst>
-<HaulersDream.Setting.CookSpoilingFirstDesc>当殖民者为一项烹饪工单挑选易腐原料（肉、蔬菜及其他会腐烂的食物——不含尸体）时，会从工单本就允许的原料中（在其原料搜索范围内）选择最临近腐烂的那一堆，而不只是最近的那一堆——这样食物就能在腐烂前被吃掉。只重新排序使用哪份本就合格的原料；绝不改变配方、搜索范围，也不影响非易腐的制作（钢铁、布料等不受影响）。冷冻的食物留到最后。对普通烹饪工单和 Hauler's Dream 批量均适用。默认开启。</HaulersDream.Setting.CookSpoilingFirstDesc>
+<HaulersDream.Setting.CookSpoilingFirstDesc>当殖民者为一项烹饪工单挑选易腐原料（肉、蔬菜及其他会腐烂的食物——不含尸体）时，会从工单本就允许的原料中（在其原料搜索范围内）选择最临近腐烂的那一堆，而不只是最近的那一堆——这样食物就能在腐烂前被吃掉。只重新排序使用哪份本就合格的原料；绝不改变配方、搜索范围，也不影响非易腐的制作（钢铁、布料等不受影响）。冷冻的食物留到最后。对普通烹饪工单和 Haul Smarter 批量均适用。默认开启。</HaulersDream.Setting.CookSpoilingFirstDesc>
   <HaulersDream.Setting.CookMostStockFirst>优先使用库存最多的食材烹饪</HaulersDream.Setting.CookMostStockFirst>
   <HaulersDream.Setting.CookMostStockFirstDesc>当殖民者为烹饪配方挑选食材时，会优先选择殖民地库存最多的食物，从而消耗过剩物资并保留稀缺食材（无需再手动禁止）。仅调整已符合条件的食材的使用顺序；不会改变配方、搜索半径或配方接受的食材，且仅影响烹饪（布料、皮革、钢铁等制作不受影响）。当同时启用“优先使用最易腐烂的食物”时，本选项优先，因此会先用充足的冷冻农产品而非稀缺的新鲜食物；若你更希望按新鲜度烹饪，请关闭此项。默认关闭。</HaulersDream.Setting.CookMostStockFirstDesc>
 <HaulersDream.Setting.Overload>智能超载：{0}</HaulersDream.Setting.Overload>
@@ -177,8 +177,8 @@
 <HaulersDream.Setting.RouteOrderEffort>精确求解访问顺序的上限：{0} 站</HaulersDream.Setting.RouteOrderEffort>
 <HaulersDream.Setting.OpportunisticUnload>路过储存区时顺手卸货</HaulersDream.Setting.OpportunisticUnload>
 <HaulersDream.Setting.OpportunisticUnloadDesc>当一个带着收取货物的小人为其下一个任务出发踏上长途，而某个储存区大致在途中时，它会路过时把货物卸下，而不是带着它横跨整张地图、之后再单独跑一趟。</HaulersDream.Setting.OpportunisticUnloadDesc>
-<HaulersDream.Stat.Overload>Hauler's Dream——超载</HaulersDream.Stat.Overload>
-<HaulersDream.Stat.MechCarryCapacity>Hauler's Dream——携带量</HaulersDream.Stat.MechCarryCapacity>
+<HaulersDream.Stat.Overload>Haul Smarter——超载</HaulersDream.Stat.Overload>
+<HaulersDream.Stat.MechCarryCapacity>Haul Smarter——携带量</HaulersDream.Stat.MechCarryCapacity>
 <HaulersDream.Setting.WorkOverrideHeader>无工作能力覆盖（关闭＝原版）：</HaulersDream.Setting.WorkOverrideHeader>
 <HaulersDream.Setting.AllCanHaul>所有小人都能搬运</HaulersDream.Setting.AllCanHaul>
 <HaulersDream.Setting.AllCanHaulDesc>没有任何背景故事、特性、基因、皇室头衔、意识形态角色、健康状况或任务限制能让小人无法搬运。适用于工作选项卡、右键优先处理、自动工作以及本模组的规划器。（启用后请分配一个工作优先级——新获得能力的小人初始未分配，和任何其他工作一样。）</HaulersDream.Setting.AllCanHaulDesc>
@@ -188,9 +188,9 @@
 <HaulersDream.Setting.AllCanCutPlantsDesc>没有任何无能力能让小人无法砍伐植物。只启用砍伐植物工作——播种（种植）仍由小人的真实能力管辖。</HaulersDream.Setting.AllCanCutPlantsDesc>
 <HaulersDream.Setting.PauseWhileDrafted>被征召时暂停</HaulersDream.Setting.PauseWhileDrafted>
 <HaulersDream.Setting.AllowMechanoids>允许机械体收取和搬运</HaulersDream.Setting.AllowMechanoids>
-<HaulersDream.AllowMechanoidsDesc>管辖你的工作机械体是否使用 Hauler's Dream 的收取和批量搬运——像殖民者一样把产出和战利品装进它们的货物栏。这涵盖收取机械体自身工作产出的物资：收获/砍伐的植物、采掘的矿石和碎块，以及拆除残料（机械体拆掉一处结构时释放的材料）。这并不会改变原版机械体的工作本身：一个工作机械体仍自行采掘、收获和拆除——此开关只决定它是否还把成果收进货物栏以进行整合搬运。机械体如何向工地交付材料是另一回事，由上方的“用货物栏为单个大型建造携带材料”设置管辖（该设置适用于任何建造者，机械体或殖民者）；此开关本身不改变建造交付。开启时，玩家的工作机械体也可在智能超载设置下超过100%容量携带，并像殖民者一样因此减速。</HaulersDream.AllowMechanoidsDesc>
+<HaulersDream.AllowMechanoidsDesc>管辖你的工作机械体是否使用 Haul Smarter 的收取和批量搬运——像殖民者一样把产出和战利品装进它们的货物栏。这涵盖收取机械体自身工作产出的物资：收获/砍伐的植物、采掘的矿石和碎块，以及拆除残料（机械体拆掉一处结构时释放的材料）。这并不会改变原版机械体的工作本身：一个工作机械体仍自行采掘、收获和拆除——此开关只决定它是否还把成果收进货物栏以进行整合搬运。机械体如何向工地交付材料是另一回事，由上方的“用货物栏为单个大型建造携带材料”设置管辖（该设置适用于任何建造者，机械体或殖民者）；此开关本身不改变建造交付。开启时，玩家的工作机械体也可在智能超载设置下超过100%容量携带，并像殖民者一样因此减速。</HaulersDream.AllowMechanoidsDesc>
 <HaulersDream.AllowAnimals>允许殖民地动物收取和搬运</HaulersDream.AllowAnimals>
-<HaulersDream.AllowAnimalsDesc>默认关闭。开启时，训练了搬运的殖民地动物会一次携带多堆物品——把附近的战利品拾进货物栏并执行 Hauler's Dream 的批量搬运，而不是一趟一堆。这只会影响能被训练搬运的动物：具有高级可训练度且体型足够大的（哈士奇、拉布拉多、大象、熊、敲击兽等）。无法被训练搬运的动物——家政猫之类——根本不会执行搬运任务（无论此设置如何均是如此），因此不受此开关影响。只动你自己的殖民地动物；野生和敌方动物绝不受影响。</HaulersDream.AllowAnimalsDesc>
+<HaulersDream.AllowAnimalsDesc>默认关闭。开启时，训练了搬运的殖民地动物会一次携带多堆物品——把附近的战利品拾进货物栏并执行 Haul Smarter 的批量搬运，而不是一趟一堆。这只会影响能被训练搬运的动物：具有高级可训练度且体型足够大的（哈士奇、拉布拉多、大象、熊、敲击兽等）。无法被训练搬运的动物——家政猫之类——根本不会执行搬运任务（无论此设置如何均是如此），因此不受此开关影响。只动你自己的殖民地动物；野生和敌方动物绝不受影响。</HaulersDream.AllowAnimalsDesc>
 <HaulersDream.Setting.AllowIncapable>让无法搬运的小人也能拾取和搬运</HaulersDream.Setting.AllowIncapable>
 <HaulersDream.Setting.EnableOnNonHomeMaps>也在商队/非主基地地图上工作</HaulersDream.Setting.EnableOnNonHomeMaps>
 <HaulersDream.Setting.HideGizmo>显示每个小人的“卸载货物栏”按钮</HaulersDream.Setting.HideGizmo>
@@ -207,15 +207,15 @@
 <HaulersDream.Gizmo.AutoHaul>自动搬运产出</HaulersDream.Gizmo.AutoHaul>
 <HaulersDream.Gizmo.AutoHaulDesc>开启时，这个小人会在工作时自动收取自己的工作产出，并把附近的战利品清扫进货物栏。关闭它即可阻止这个小人自动搬运——它仍会收起任何已经携带的东西。</HaulersDream.Gizmo.AutoHaulDesc>
 <HaulersDream.Gizmo.BenchGather>收集原料</HaulersDream.Gizmo.BenchGather>
-<HaulersDream.Gizmo.BenchGatherDescActive>当由 Hauler's Dream 负责收集时，小人在制作前会一次性把这个工作台工单所需的原料收进货物栏。\n\n为这个工作台关闭它，改用 RimWorld 自己的行为：小人一次只搬一堆直接送到工作台，并立刻开始工单。当原料本来就在工作台旁边时这样更快，因为那次收集是一个独立的工作——小人走回工作台把它做完，要等到下一次找活时才会重新接手这个工单。\n\n只影响这个工作台，并且同样涵盖批量制作：在这个工作台上设为“批量”的工单会改成一次做一个。其他工作台不受影响。</HaulersDream.Gizmo.BenchGatherDescActive>
+<HaulersDream.Gizmo.BenchGatherDescActive>当由 Haul Smarter 负责收集时，小人在制作前会一次性把这个工作台工单所需的原料收进货物栏。\n\n为这个工作台关闭它，改用 RimWorld 自己的行为：小人一次只搬一堆直接送到工作台，并立刻开始工单。当原料本来就在工作台旁边时这样更快，因为那次收集是一个独立的工作——小人走回工作台把它做完，要等到下一次找活时才会重新接手这个工单。\n\n只影响这个工作台，并且同样涵盖批量制作：在这个工作台上设为“批量”的工单会改成一次做一个。其他工作台不受影响。</HaulersDream.Gizmo.BenchGatherDescActive>
 <HaulersDream.Gizmo.BenchGatherDescInactive>小人不会把这个工作台工单所需的原料收进货物栏。这个工作台使用 RimWorld 自己的行为：小人一次只搬一堆直接送到工作台并立刻开始工单，当原料本来就在附近时这样更快。\n\n这个工作台的批量制作同样关闭，所以在这里设为“批量”的工单会一次做一个。\n\n重新打开它即可让小人再次一次性收集所有原料。只影响这个工作台。</HaulersDream.Gizmo.BenchGatherDescInactive>
-<HaulersDream.Notice.ForeignModGathers>目前是 {0} 在收集工单原料，而不是 Hauler's Dream。在那个模组负责期间，Hauler's Dream 会完全让位，它的任何收集选项——包括这一项——都无法改变你看到的行为。要停止收集，请关闭那个模组自己的选项：“{1}”。</HaulersDream.Notice.ForeignModGathers>
-<HaulersDream.Notice.GatherOffGlobally>Hauler's Dream 自己的一次性收集已在模组选项中关闭（“{0}”），因此它不会在任何工作台为普通制作工单收集原料。此按钮仍然控制这里的批量制作，以及把原料搬到更近处的绕行。</HaulersDream.Notice.GatherOffGlobally>
+<HaulersDream.Notice.ForeignModGathers>目前是 {0} 在收集工单原料，而不是 Haul Smarter。在那个模组负责期间，Haul Smarter 会完全让位，它的任何收集选项——包括这一项——都无法改变你看到的行为。要停止收集，请关闭那个模组自己的选项：“{1}”。</HaulersDream.Notice.ForeignModGathers>
+<HaulersDream.Notice.GatherOffGlobally>Haul Smarter 自己的一次性收集已在模组选项中关闭（“{0}”），因此它不会在任何工作台为普通制作工单收集原料。此按钮仍然控制这里的批量制作，以及把原料搬到更近处的绕行。</HaulersDream.Notice.GatherOffGlobally>
 <HaulersDream.Alert.CannotUnload>无法卸载货物栏（{0}）</HaulersDream.Alert.CannotUnload>
 <HaulersDream.Alert.CannotUnloadDesc.NoStorage>这些小人携带着无处存放的收取物品——地图上没有储存区或倾倒区接收它们，也找不到可到达的地点。请添加一个储存区（倾倒储存区可接收岩石碎块和大多数废料），或在已有储存区上允许它们的物品类型：\n\n{0}\n\n在此之前，小人会把这些物品放在它们工作的地方——只要有空位就放在住宅区内——而不是一直随身携带。点击此警报可循环切换到这些小人；悬停可指出它们。</HaulersDream.Alert.CannotUnloadDesc.NoStorage>
-<HaulersDream.Alert.CannotUnloadDesc.Stuck>这些小人已经携带收集到的物品很久却没有卸下。通常的原因是，从他们所在的位置没有可到达且允许存放的仓库能接收这些物品，所以请先检查这一点：\n\n{0}\n\n如果仓库看起来没问题，可能是某个会打断工作的模组（例如不断发出新命令的自动施法或自动工作模组）在他们卸货完成前取消了卸货。注意：Hauler's Dream 官方支持的模组，例如 Simple Sidearms、Smart Medicine、Combat Extended、Grab Your Tool、Item Policy 和 Compositable Loadouts，都不是原因，不应将其禁用；它们要保留的物品已被排除在卸货之外。点击此警报可在这些小人之间切换；悬停可标示他们。</HaulersDream.Alert.CannotUnloadDesc.Stuck>
+<HaulersDream.Alert.CannotUnloadDesc.Stuck>这些小人已经携带收集到的物品很久却没有卸下。通常的原因是，从他们所在的位置没有可到达且允许存放的仓库能接收这些物品，所以请先检查这一点：\n\n{0}\n\n如果仓库看起来没问题，可能是某个会打断工作的模组（例如不断发出新命令的自动施法或自动工作模组）在他们卸货完成前取消了卸货。注意：Haul Smarter 官方支持的模组，例如 Simple Sidearms、Smart Medicine、Combat Extended、Grab Your Tool、Item Policy 和 Compositable Loadouts，都不是原因，不应将其禁用；它们要保留的物品已被排除在卸货之外。点击此警报可在这些小人之间切换；悬停可标示他们。</HaulersDream.Alert.CannotUnloadDesc.Stuck>
 <HaulersDream.Alert.WorkGiverQuarantined>因反复出错而停用了某类工作（{0}）</HaulersDream.Alert.WorkGiverQuarantined>
-<HaulersDream.Alert.WorkGiverQuarantinedDesc>在 RimWorld 挑选工作时，有东西反复出错，而且出错的位置是 RimWorld 并未加以保护的地方。若置之不理，你的殖民者将完全不做任何工作——他们照常吃饭睡觉，所以看起来像是偷懒，而不像是出了错。\n\nHauler's Dream 只停用了受影响的那类工作，其余一切照常运行：\n\n{0}\n\n在起因被修复或移除之前，这类工作不会再自动进行。你仍然可以手动指派：右键点击优先安排它依旧能派出一次工作，因为 RimWorld 会直接生成那条命令，不经过 Hauler's Dream 使用的那道检查——只是殖民者做完之后不会自己继续做下去。\n\n如果上面某一行指出了某个模组，请附上你的日志向该模组反馈。如果某一行写着无法确定来源，那么完整的错误信息就在日志里——把日志附在报告中，才有可能查明来源。重启游戏后该列表会清空。</HaulersDream.Alert.WorkGiverQuarantinedDesc>
+<HaulersDream.Alert.WorkGiverQuarantinedDesc>在 RimWorld 挑选工作时，有东西反复出错，而且出错的位置是 RimWorld 并未加以保护的地方。若置之不理，你的殖民者将完全不做任何工作——他们照常吃饭睡觉，所以看起来像是偷懒，而不像是出了错。\n\nHaul Smarter 只停用了受影响的那类工作，其余一切照常运行：\n\n{0}\n\n在起因被修复或移除之前，这类工作不会再自动进行。你仍然可以手动指派：右键点击优先安排它依旧能派出一次工作，因为 RimWorld 会直接生成那条命令，不经过 Haul Smarter 使用的那道检查——只是殖民者做完之后不会自己继续做下去。\n\n如果上面某一行指出了某个模组，请附上你的日志向该模组反馈。如果某一行写着无法确定来源，那么完整的错误信息就在日志里——把日志附在报告中，才有可能查明来源。重启游戏后该列表会清空。</HaulersDream.Alert.WorkGiverQuarantinedDesc>
 <HaulersDream.Alert.QuarantineLine.KnownSource>{0} — 最可能的来源：{1}</HaulersDream.Alert.QuarantineLine.KnownSource>
 <HaulersDream.Alert.QuarantineLine.UnknownSource>{0} — 无法从错误信息中确定来源，请查看日志</HaulersDream.Alert.QuarantineLine.UnknownSource>
 <HaulersDream.PlanRoute.Option>规划优先{0}…</HaulersDream.PlanRoute.Option>
@@ -318,13 +318,13 @@
   <HaulersDream.Keep.GearChip>保留</HaulersDream.Keep.GearChip>
   <HaulersDream.Keep.GearSliderLabel>保留 {0} 个{1}</HaulersDream.Keep.GearSliderLabel>
   <HaulersDream.Keep.GearTooltipKept>在此小人的背包中保留 {0} 个{1}。点击可修改数量；设为 0 即停止保留。</HaulersDream.Keep.GearTooltipKept>
-  <HaulersDream.Keep.GearTooltipOff>在此小人的背包中保留一些{0}。Hauler's Dream 会保留这么多，其余绝不搬走。点击选择数量。</HaulersDream.Keep.GearTooltipOff>
+  <HaulersDream.Keep.GearTooltipOff>在此小人的背包中保留一些{0}。Haul Smarter 会保留这么多，其余绝不搬走。点击选择数量。</HaulersDream.Keep.GearTooltipOff>
 <HaulersDream.PlanRoute.AlsoBuild>同时建造（每站搬运＋建造）</HaulersDream.PlanRoute.AlsoBuild>
 <HaulersDream.PlanRoute.AlsoBuildDesc>开启此项时，小人会先向一处工地交付材料并将其建造完成，再前往下一处——预先采集整条路径的材料并保存在货物栏中。关闭它时，小人只为各工地备料（他人可来建造）。无论哪种方式，工地都对其他小人开放，因此多人可并行供应同一趟；后到者只需为下一站保留多余材料，或在最后卸下它。</HaulersDream.PlanRoute.AlsoBuildDesc>
 <HaulersDream.Setting.CraftBatchTimeout>默认制作批量超时：{0}小时</HaulersDream.Setting.CraftBatchTimeout>
 <HaulersDream.Setting.CraftBatchTimeoutOff>默认制作批量超时：无</HaulersDream.Setting.CraftBatchTimeoutOff>
 <HaulersDream.Setting.InventoryCraftDeliver>用货物栏携带制作原料（更少往返）</HaulersDream.Setting.InventoryCraftDeliver>
-<HaulersDream.Setting.InventoryCraftDeliverDesc>当小人开始一个需要来自两堆或更多分散物品堆的原料的制作工单时，它会先一次性把它们全部收集进货物栏——必要时超重，接受减速（除非启用了严格携带质量）——只走一趟去工作台，并用所携带的存货来制作。对每个配方都有效，包括那些先制作一件未完成物品的（服装、武器、雕塑）。制作本身100%是原版的，因此不会有任何东西被复制或丢失。如果有其他模组在管理制作原料的搬运，Hauler's Dream 会完全让位，把收集原料交给那个模组——这样任何制作循环都会自行解决，而在此期间本设置对收集行为不起作用。需要上方的“所携带的原料计入制作”。</HaulersDream.Setting.InventoryCraftDeliverDesc>
+<HaulersDream.Setting.InventoryCraftDeliverDesc>当小人开始一个需要来自两堆或更多分散物品堆的原料的制作工单时，它会先一次性把它们全部收集进货物栏——必要时超重，接受减速（除非启用了严格携带质量）——只走一趟去工作台，并用所携带的存货来制作。对每个配方都有效，包括那些先制作一件未完成物品的（服装、武器、雕塑）。制作本身100%是原版的，因此不会有任何东西被复制或丢失。如果有其他模组在管理制作原料的搬运，Haul Smarter 会完全让位，把收集原料交给那个模组——这样任何制作循环都会自行解决，而在此期间本设置对收集行为不起作用。需要上方的“所携带的原料计入制作”。</HaulersDream.Setting.InventoryCraftDeliverDesc>
 <HaulersDream.Setting.ShowBenchGatherGizmo>显示每个工作台的“收集原料”按钮</HaulersDream.Setting.ShowBenchGatherGizmo>
 <HaulersDream.Setting.ShowBenchGatherGizmoDesc>在每个工作台的命令栏上添加一个“收集原料”开关，这样你就可以只关闭某一个工作台的原料收集，让 RimWorld 自己的一次一堆行为在那里运行。适合那些你就在旁边补货的炉灶或工作台——在那里收集花的时间比省下的还多。默认开启。这只控制按钮是否显示——你已经关掉的工作台无论如何都保持关闭。关闭某个工作台始终优先于上面的设置，而且即使“用货物栏携带制作原料（更少往返）”已关闭它依然有效，因为批量制作无论该设置如何都会收集原料。</HaulersDream.Setting.ShowBenchGatherGizmoDesc>
 <HaulersDream.PrepGather.Report>正在收集制作原料。</HaulersDream.PrepGather.Report>
@@ -368,7 +368,7 @@
 <HaulersDream.LoadVehicle.Option>优先批量装载 {0}</HaulersDream.LoadVehicle.Option>
 <HaulersDream.LoadVehicle.CouldNotStart>当前附近没有可批量装载进那辆载具的东西。</HaulersDream.LoadVehicle.CouldNotStart>
 <HaulersDream.Setting.EnableVehicleFramework>载具集成</HaulersDream.Setting.EnableVehicleFramework>
-<HaulersDream.Setting.EnableVehicleFrameworkDesc>Hauler's Dream 载具功能的总开关：一趟批量装载载具货物（下方），以及以符合事件机制的正确方式把物品装载到载具上（而非驮兽），使载具的装载清单保持同步。关闭此项只会禁用那些功能——它不会关闭那些防止 Hauler's Dream 批量卸载干扰载具自身货物界面的安全修复，也不会关闭从停放载具货物中进食或建造（那些遵循上方的“车轮上的餐食”和“从货物栏建造”开关）。未安装载具模组时，此项完全无效。默认开启。</HaulersDream.Setting.EnableVehicleFrameworkDesc>
+<HaulersDream.Setting.EnableVehicleFrameworkDesc>Haul Smarter 载具功能的总开关：一趟批量装载载具货物（下方），以及以符合事件机制的正确方式把物品装载到载具上（而非驮兽），使载具的装载清单保持同步。关闭此项只会禁用那些功能——它不会关闭那些防止 Haul Smarter 批量卸载干扰载具自身货物界面的安全修复，也不会关闭从停放载具货物中进食或建造（那些遵循上方的“车轮上的餐食”和“从货物栏建造”开关）。未安装载具模组时，此项完全无效。默认开启。</HaulersDream.Setting.EnableVehicleFrameworkDesc>
 <HaulersDream.Setting.EnableBulkLoadVehicles>一趟批量装载载具</HaulersDream.Setting.EnableBulkLoadVehicles>
 <HaulersDream.Setting.EnableBulkLoadVehiclesDesc>当一辆载具（地面或空中）被设为装载货物时，搬运者会认领其装载清单的一部分，把附近的若干堆清扫进货物栏，走到载具一次，并把它们全部存入——而不是通常那样一趟手提一堆。多名搬运者分担一个大清单且不会重复搬运，同时遵守载具的货物容量。关闭此项时，沿用载具的单堆装载，不作改变。需要上方的“载具集成”。</HaulersDream.Setting.EnableBulkLoadVehiclesDesc>
 <HaulersDream.BulkRefuel.Report>正在批量添加燃料。</HaulersDream.BulkRefuel.Report>
@@ -381,7 +381,7 @@
 <HaulersDream.Setting.ClosestDestUnloadOrder>先卸到最近的目的地</HaulersDream.Setting.ClosestDestUnloadOrder>
 <HaulersDream.Setting.ClosestDestUnloadOrderDesc>当小人携带多种不同物品进行卸载行程时，它会先造访最近的储存目的地，把所有去往那里的东西清空，再前往下一处——减少在基地里来回穿梭。关闭则使用此前的（按物品类别）顺序。默认开启。</HaulersDream.Setting.ClosestDestUnloadOrderDesc>
 <HaulersDream.Setting.EnRoutePickup>抓取前往任务途中的散落物品</HaulersDream.Setting.EnRoutePickup>
-<HaulersDream.Setting.EnRoutePickupDesc>当小人即将出发去做一项任务，而一件散落的可搬运物品大致在途中时，它会先把它抓进货物栏——这样这件零散物品就在小人本就要跑的一趟中被带到储存区，无需额外的来回。该物品作为一次受追踪的 Hauler's Dream 搬运被拾取，并由正常的卸载收起，因此即便自动卸载关闭也绝不会丢失。仅在由此产生的行程仍贴近直线路径时才触发，绝不越过原版的顺手搬运，遵守每个小人的“自动搬运产出”开关，并在小人本会改去卸下货物时让位。默认开启；它改变小人的移动方式，因此切换它会在小人下次选取任务时生效。</HaulersDream.Setting.EnRoutePickupDesc>
+<HaulersDream.Setting.EnRoutePickupDesc>当小人即将出发去做一项任务，而一件散落的可搬运物品大致在途中时，它会先把它抓进货物栏——这样这件零散物品就在小人本就要跑的一趟中被带到储存区，无需额外的来回。该物品作为一次受追踪的 Haul Smarter 搬运被拾取，并由正常的卸载收起，因此即便自动卸载关闭也绝不会丢失。仅在由此产生的行程仍贴近直线路径时才触发，绝不越过原版的顺手搬运，遵守每个小人的“自动搬运产出”开关，并在小人本会改去卸下货物时让位。默认开启；它改变小人的移动方式，因此切换它会在小人下次选取任务时生效。</HaulersDream.Setting.EnRoutePickupDesc>
 <HaulersDream.Setting.EnRoutePathChecker>途中检查：{0}</HaulersDream.Setting.EnRoutePathChecker>
 <HaulersDream.Setting.EnRoutePathCheckerDesc>在廉价的距离测试之后，多严格地确认一个候选物品确实“在途中”。廉价（默认）只数地图区域，因此速度快但绕道距离可能有出入。寻路（提前停止）和寻路（彻底）会走真实路径以求准确——“提前停止”一旦某候选超出范围就放弃扫描（更快），“彻底”会检查每个剩余候选（最慢，只要存在搬运就能找到，例如在蜿蜒的山地基地中）。如果安装了寻路精度模组，这两种寻路模式会自动继承其精度。</HaulersDream.Setting.EnRoutePathCheckerDesc>
 <HaulersDream.Setting.EnRoutePathVanilla>廉价（区域计数）</HaulersDream.Setting.EnRoutePathVanilla>
@@ -411,9 +411,9 @@
 <HaulersDream.StorageFilter.StateAllow>允许</HaulersDream.StorageFilter.StateAllow>
 <HaulersDream.StorageFilter.StateDeny>拒绝</HaulersDream.StorageFilter.StateDeny>
 <HaulersDream.Setting.CleanupOnSave>保存时清理批量装载任务</HaulersDream.Setting.CleanupOnSave>
-<HaulersDream.Setting.CleanupOnSaveDesc>当游戏在某个小人正进行批量装载途中保存时，Hauler's Dream 会为这次保存把该小人收回到空闲状态，使存档文件不引用 Hauler's Dream 自己的任务类型——这意味着你日后可以卸载本模组而不会让存档报错。该小人会保留任何已清扫的货物，之后正常卸载它们。默认开启；若你绝不打算移除本模组，可关闭。</HaulersDream.Setting.CleanupOnSaveDesc>
+<HaulersDream.Setting.CleanupOnSaveDesc>当游戏在某个小人正进行批量装载途中保存时，Haul Smarter 会为这次保存把该小人收回到空闲状态，使存档文件不引用 Haul Smarter 自己的任务类型——这意味着你日后可以卸载本模组而不会让存档报错。该小人会保留任何已清扫的货物，之后正常卸载它们。默认开启；若你绝不打算移除本模组，可关闭。</HaulersDream.Setting.CleanupOnSaveDesc>
 <HaulersDream.Setting.SoftlockDrop>从卡住的小人处释放被困货物</HaulersDream.Setting.SoftlockDrop>
-<HaulersDream.Setting.SoftlockDropDesc>如果一个小人在携带 Hauler's Dream 拾取的货物时再也无法搬运——它的搬运工作被禁用，或某个机械体处于休眠/自我关闭状态——所携带的货物会被丢在附近交给正常搬运，而不是永远被困在那个小人身上。一个即将充能的机械体会先把它携带的货物送到储存区（或在无处存放时丢在附近），免得它们在机械体停坐于充能器上时腐烂或占用携带空间。只动 Hauler's Dream 自己拾取的物品。默认开启（一道安全网）。</HaulersDream.Setting.SoftlockDropDesc>
+<HaulersDream.Setting.SoftlockDropDesc>如果一个小人在携带 Haul Smarter 拾取的货物时再也无法搬运——它的搬运工作被禁用，或某个机械体处于休眠/自我关闭状态——所携带的货物会被丢在附近交给正常搬运，而不是永远被困在那个小人身上。一个即将充能的机械体会先把它携带的货物送到储存区（或在无处存放时丢在附近），免得它们在机械体停坐于充能器上时腐烂或占用携带空间。只动 Haul Smarter 自己拾取的物品。默认开启（一道安全网）。</HaulersDream.Setting.SoftlockDropDesc>
   <HaulersDream.Setting.QuestPawnDrop>任务客人离开时丢下捡到的物品</HaulersDream.Setting.QuestPawnDrop>
   <HaulersDream.Setting.QuestPawnDropDesc>任务期间借给你的临时小人（来自其他派系的寄宿者、难民、援助者）可能会在物品栏里装着餐食、药品或其他殖民地物资。通常他们回归自己的派系时会带走身上的一切。开启此选项后，这样的小人在脱离你的控制的那一刻，会把在你这里捡到的所有东西丢在原地，只保留来时携带的物品，以及装备的武器和穿着的衣物。无论以何种方式结束都适用：任务结束、背叛或被逮捕。默认开启。</HaulersDream.Setting.QuestPawnDropDesc>
 <HaulersDream.Setting.OpportunisticLoad>途中把所携带的货物存入运输工具</HaulersDream.Setting.OpportunisticLoad>
@@ -433,9 +433,9 @@
 <HaulersDream.Setting.EnableStorageNetworkBulkLoad>从储存网络批量装载（实验性）</HaulersDream.Setting.EnableStorageNetworkBulkLoad>
 <HaulersDream.Setting.EnableStorageNetworkBulkLoadDesc>当安装了储存网络（Storage Network）模组时，让批量装载清扫其网络服务器中储存的物品，从而一趟填满一个运输舱、舱体、传送门或载具，而不是一次一堆。物品通过一个可用、可到达的终端被取出，并由储存网络按需具现。默认关闭：这是实验性的，并依赖于储存网络的行为。不开启它，网络中的物品仍以正常的（一趟一堆）方式装载。</HaulersDream.Setting.EnableStorageNetworkBulkLoadDesc>
 <HaulersDream.Setting.ResetToDefaults>重置为默认</HaulersDream.Setting.ResetToDefaults>
-<HaulersDream.Setting.ResetToDefaultsConfirm>将所有 Hauler's Dream 设置重置为默认？你的单项物品卸载规则、路径偏好和储存筛选也将被清除。此操作无法撤销。</HaulersDream.Setting.ResetToDefaultsConfirm>
+<HaulersDream.Setting.ResetToDefaultsConfirm>将所有 Haul Smarter 设置重置为默认？你的单项物品卸载规则、路径偏好和储存筛选也将被清除。此操作无法撤销。</HaulersDream.Setting.ResetToDefaultsConfirm>
 <HaulersDream.Cat.Features>功能</HaulersDream.Cat.Features>
-<HaulersDream.Cat.Features.Help>整组功能的开与关。Hauler's Dream 承担了许多独立模组的工作——关掉任何你不想用的。每组的详细选项在其他页面上。</HaulersDream.Cat.Features.Help>
+<HaulersDream.Cat.Features.Help>整组功能的开与关。Haul Smarter 承担了许多独立模组的工作——关掉任何你不想用的。每组的详细选项在其他页面上。</HaulersDream.Cat.Features.Help>
 <HaulersDream.Cat.Features.Intro>下方每张卡片启用或禁用一整组功能。每组的精细调节在左侧列表中它自己的页面上。</HaulersDream.Cat.Features.Intro>
 <HaulersDream.Cat.Hauling>搬运</HaulersDream.Cat.Hauling>
 <HaulersDream.Cat.Hauling.Help>殖民者如何拾取东西：携带上限、智能超载、一趟批量清扫整片区域，以及工作时顺手整理散落物品。</HaulersDream.Cat.Hauling.Help>
@@ -450,15 +450,15 @@
 <HaulersDream.Cat.Yields>工作与产出</HaulersDream.Cat.Yields>
 <HaulersDream.Cat.Yields.Help>哪些工作产出会被收取、击杀后把尸体搬到储存区，以及搬运时从尸体扒取装备。</HaulersDream.Cat.Yields.Help>
 <HaulersDream.Cat.Who>工作对象</HaulersDream.Cat.Who>
-<HaulersDream.Cat.Who.Help>Hauler's Dream 适用于哪些小人——机械体、动物、被征召者、地图外的殖民者——外加让任何小人都能搬运、清洁或砍伐植物的覆盖项。</HaulersDream.Cat.Who.Help>
+<HaulersDream.Cat.Who.Help>Haul Smarter 适用于哪些小人——机械体、动物、被征召者、地图外的殖民者——外加让任何小人都能搬运、清洁或砍伐植物的覆盖项。</HaulersDream.Cat.Who.Help>
 <HaulersDream.Cat.Planners>规划器</HaulersDream.Cat.Planners>
 <HaulersDream.Cat.Planners.Help>右键路径规划器和工作站制作规划器，及其默认值。</HaulersDream.Cat.Planners.Help>
 <HaulersDream.Cat.Advanced>高级</HaulersDream.Cat.Advanced>
 <HaulersDream.Cat.Advanced.Help>卸载时机、被困货物安全警报、保存清理，以及开发者诊断。</HaulersDream.Cat.Advanced.Help>
 <HaulersDream.Cat.Migration>迁移</HaulersDream.Cat.Migration>
-<HaulersDream.Cat.Migration.Help>之所以显示此项，是因为你仍启用着一个或多个 Hauler's Dream 所替代的模组（包括其翻译版或“Continued”续作版）。让它们与 Hauler's Dream 同时运行会使它们争抢同样的搬运任务——这可能看起来像是拾取出了故障。请按步骤把它们干净地移除。</HaulersDream.Cat.Migration.Help>
+<HaulersDream.Cat.Migration.Help>之所以显示此项，是因为你仍启用着一个或多个 Haul Smarter 所替代的模组（包括其翻译版或“Continued”续作版）。让它们与 Haul Smarter 同时运行会使它们争抢同样的搬运任务——这可能看起来像是拾取出了故障。请按步骤把它们干净地移除。</HaulersDream.Cat.Migration.Help>
 <HaulersDream.Migration.DetectedHead>被替代的模组仍启用</HaulersDream.Migration.DetectedHead>
-<HaulersDream.Migration.Intro>Hauler's Dream 是下列模组的单一替代品，而你仍启用着它们。让它们与 Hauler's Dream 一同运行会使它们争夺同样的搬运任务，因此拾取可能看起来出故障或不稳定。请按下方干净的步骤移除它们。</HaulersDream.Migration.Intro>
+<HaulersDream.Migration.Intro>Haul Smarter 是下列模组的单一替代品，而你仍启用着它们。让它们与 Haul Smarter 一同运行会使它们争夺同样的搬运任务，因此拾取可能看起来出故障或不稳定。请按下方干净的步骤移除它们。</HaulersDream.Migration.Intro>
 <HaulersDream.Migration.DisableButton>替我禁用它们</HaulersDream.Migration.DisableButton>
 <HaulersDream.Migration.DisableButton.Help>禁用上方列出的每个被替代的模组并重启 RimWorld。模组列表的更改只在重启后生效，因此这与“模组”菜单所做的是同一件事。使用前请先保存游戏（最好也征召你的殖民者——见步骤）。</HaulersDream.Migration.DisableButton.Help>
 <HaulersDream.Migration.DisableTitle>禁用被替代的模组？</HaulersDream.Migration.DisableTitle>
@@ -467,14 +467,14 @@
 <HaulersDream.Migration.Step1>1.  打开你的存档并征召你所有的殖民者，然后保存游戏。征召会取消他们当前的任务，从而避免那些模组在任务中途被移除时可能抛出的错误。</HaulersDream.Migration.Step1>
 <HaulersDream.Migration.Step2>2.  禁用上方列出的所有模组——使用“替我禁用它们”按钮，或退到主菜单在“模组”菜单中自行关闭它们。</HaulersDream.Migration.Step2>
 <HaulersDream.Migration.Step3>3.  游戏重启后，再次读取你的存档，然后再保存一次——被移除的模组现已彻底退出。</HaulersDream.Migration.Step3>
-<HaulersDream.Migration.Step4>4.  确保 Hauler's Dream 已启用，取消征召你的殖民者，然后继续游戏。</HaulersDream.Migration.Step4>
+<HaulersDream.Migration.Step4>4.  确保 Haul Smarter 已启用，取消征召你的殖民者，然后继续游戏。</HaulersDream.Migration.Step4>
 <HaulersDream.Advanced.DevHint>启用开发者模式时，开发者诊断会显示在这里。</HaulersDream.Advanced.DevHint>
 <HaulersDream.FeatGroup.Core>核心</HaulersDream.FeatGroup.Core>
 <HaulersDream.FeatGroup.Loading>装载与运载者</HaulersDream.FeatGroup.Loading>
 <HaulersDream.FeatGroup.BuildCraft>建造与制作</HaulersDream.FeatGroup.BuildCraft>
 <HaulersDream.FeatGroup.Planning>规划工具</HaulersDream.FeatGroup.Planning>
 <HaulersDream.FeatGroup.Wyu>顺手搬运</HaulersDream.FeatGroup.Wyu>
-<HaulersDream.Feat.Master.Name>启用 Hauler's Dream</HaulersDream.Feat.Master.Name>
+<HaulersDream.Feat.Master.Name>启用 Haul Smarter</HaulersDream.Feat.Master.Name>
 <HaulersDream.Feat.Master.Blurb>所有自动行为的总开关</HaulersDream.Feat.Master.Blurb>
 <HaulersDream.Feat.AutoUnload.Name>自动卸载</HaulersDream.Feat.AutoUnload.Name>
 <HaulersDream.Feat.AutoUnload.Blurb>小人自行进行卸载行程。关闭＝只通过每个小人的按钮卸载。</HaulersDream.Feat.AutoUnload.Blurb>
@@ -549,7 +549,7 @@
 <HaulersDream.Profile.PasteTitle>粘贴配置档</HaulersDream.Profile.PasteTitle>
 <HaulersDream.Profile.PasteTokenLabel>配置档代码：</HaulersDream.Profile.PasteTokenLabel>
 <HaulersDream.Profile.PasteFromClipboard>从剪贴板粘贴</HaulersDream.Profile.PasteFromClipboard>
-<HaulersDream.Profile.PasteInvalid>这看起来不像一个有效的 Hauler's Dream 配置档代码。</HaulersDream.Profile.PasteInvalid>
+<HaulersDream.Profile.PasteInvalid>这看起来不像一个有效的 Haul Smarter 配置档代码。</HaulersDream.Profile.PasteInvalid>
 <HaulersDream.Profile.PasteCreate>创建配置档</HaulersDream.Profile.PasteCreate>
 <HaulersDream.Common.Off>关闭</HaulersDream.Common.Off>
 <HaulersDream.Common.On>开启</HaulersDream.Common.On>
@@ -613,9 +613,9 @@
 <HaulersDream.Setting.ItemUnload.Help>为单个物品设置规则：保留整堆、最多保留一个设定的数量，或始终卸载它——对该物品覆盖多余物品设置。</HaulersDream.Setting.ItemUnload.Help>
 <HaulersDream.Setting.HideGizmo.Help>显示当殖民者携带收取货物时出现的、每个小人的“卸载货物栏”按钮。默认开启；关闭后将隐藏该按钮。</HaulersDream.Setting.HideGizmo.Help>
 <HaulersDream.Setting.StorageFilterButton.Help>编辑按建筑和按模组的允许/拒绝规则，决定搬运可使用哪些储存。</HaulersDream.Setting.StorageFilterButton.Help>
-<HaulersDream.Setting.PauseWhileDrafted.Help>当一个小人被征召时，Hauler's Dream 停止为它启动新的收取和清扫。</HaulersDream.Setting.PauseWhileDrafted.Help>
+<HaulersDream.Setting.PauseWhileDrafted.Help>当一个小人被征召时，Haul Smarter 停止为它启动新的收取和清扫。</HaulersDream.Setting.PauseWhileDrafted.Help>
 <HaulersDream.Setting.AllowIncapable.Help>默认关闭，与原版一致：一个搬运工作被禁用的小人（"无法从事粗活"的背景故事、特性、基因、自负的头衔、意识形态角色……）会被完全排除在拾荒者之梦之外——它不会拾取自己的工作产出，右键指令"搬运附近的一切""拾取""优先搬运材料至……""优先批量装载""优先为……批量添加燃料"和"优先批量卸载"也不会对它显示，正如原版会为该小人把"优先搬运"变灰一样。打开此项即可照样把这些搬运工作交给它们。有两项刻意永不受此设置限制：在商队地图上命令小人装载驮兽（原版允许任何小人这样做），以及清空小人自己的背包，那始终可用，以免有东西被滞留。如果你想让殖民地里的每个人都能搬运，请改用下方的"无工作能力覆盖"。</HaulersDream.Setting.AllowIncapable.Help>
-<HaulersDream.Setting.EnableOnNonHomeMaps.Help>也在商队和其他非主基地地图上运行 Hauler's Dream，而不仅是你的主殖民地。</HaulersDream.Setting.EnableOnNonHomeMaps.Help>
+<HaulersDream.Setting.EnableOnNonHomeMaps.Help>也在商队和其他非主基地地图上运行 Haul Smarter，而不仅是你的主殖民地。</HaulersDream.Setting.EnableOnNonHomeMaps.Help>
 <HaulersDream.Setting.VerboseLogging.Help>额外的开发者日志。仅在开发者模式下可用——且仅在该模式下记录。</HaulersDream.Setting.VerboseLogging.Help>
 <HaulersDream.Setting.BulkHaulSecond.S>第2个命令时</HaulersDream.Setting.BulkHaulSecond.S>
 <HaulersDream.Setting.BulkHaulAlways.S>始终</HaulersDream.Setting.BulkHaulAlways.S>
@@ -646,7 +646,7 @@
 <HaulersDream.Cat.BulkLoading.Intro>对运载者、运输工具、传送门、可添加燃料物和载具的一趟装载与卸载。</HaulersDream.Cat.BulkLoading.Intro>
 <HaulersDream.Cat.Routing.Intro>抓取途中的物品、把物资移到更靠近使用处，以及筛选储存。</HaulersDream.Cat.Routing.Intro>
 <HaulersDream.Cat.Yields.Intro>哪些工作产出会被收取、击杀后搬运尸体，以及扒取装备。</HaulersDream.Cat.Yields.Intro>
-<HaulersDream.Cat.Who.Intro>Hauler's Dream 适用于哪些小人，以及让任何小人都能从事某些工作的覆盖项。</HaulersDream.Cat.Who.Intro>
+<HaulersDream.Cat.Who.Intro>Haul Smarter 适用于哪些小人，以及让任何小人都能从事某些工作的覆盖项。</HaulersDream.Cat.Who.Intro>
 <HaulersDream.Cat.Planners.Intro>右键路径和制作规划器，及其默认值。</HaulersDream.Cat.Planners.Intro>
 <HaulersDream.Cat.Advanced.Intro>卸载时机、被困货物安全警报、保存清理，以及开发者工具。</HaulersDream.Cat.Advanced.Intro>
 <HaulersDream.Head.CarryWeight>携带质量</HaulersDream.Head.CarryWeight>
@@ -658,7 +658,7 @@
 <HaulersDream.Head.PlanningTools>规划工具</HaulersDream.Head.PlanningTools>
 <HaulersDream.Setting.Overload.Ceiling>上限</HaulersDream.Setting.Overload.Ceiling>
   <HaulersDream.Setting.MechHaulMultiplier.Lab>机械体搬运能力</HaulersDream.Setting.MechHaulMultiplier.Lab>
-  <HaulersDream.Setting.MechHaulMultiplierDesc>在你的工作机械体真实承载能力的基础上，再倍增它们每趟搬运的运量。在×1.0（默认值）时，机械体每趟搬运量恰好等于其承载能力所允许的量；调高此值可让专职的搬运机械体减少趟数、每趟搬得更多。机械体会像殖民者一样因额外负重而减速，因此智能超载的得失权衡依然保持平衡。仅影响你自己的机械体。安装了战斗扩展（Combat Extended）时：在×1.0（默认值）下本项不生效，由战斗扩展自行管理机械体的承重；仅当你将其调高到×1.0以上时，Hauler's Dream 才会接管，将机械体的战斗扩展承重设为其携带量（承载能力）乘以该倍数。</HaulersDream.Setting.MechHaulMultiplierDesc>
+  <HaulersDream.Setting.MechHaulMultiplierDesc>在你的工作机械体真实承载能力的基础上，再倍增它们每趟搬运的运量。在×1.0（默认值）时，机械体每趟搬运量恰好等于其承载能力所允许的量；调高此值可让专职的搬运机械体减少趟数、每趟搬得更多。机械体会像殖民者一样因额外负重而减速，因此智能超载的得失权衡依然保持平衡。仅影响你自己的机械体。安装了战斗扩展（Combat Extended）时：在×1.0（默认值）下本项不生效，由战斗扩展自行管理机械体的承重；仅当你将其调高到×1.0以上时，Haul Smarter 才会接管，将机械体的战斗扩展承重设为其携带量（承载能力）乘以该倍数。</HaulersDream.Setting.MechHaulMultiplierDesc>
   <HaulersDream.Setting.ShowAutoHaulGizmo>显示每个殖民者的自动搬运开关</HaulersDream.Setting.ShowAutoHaulGizmo>
   <HaulersDream.Setting.ShowAutoHaulGizmo.Help>Adds an "Auto-haul yields" toggle to each eligible pawn's command bar so you can stop individual pawns from automatically scooping and hauling. Off by default to keep the command bar uncluttered; pawns still auto-haul either way, this only controls whether the toggle is shown. A pawn's saved preference is still honoured even while the toggle is hidden.</HaulersDream.Setting.ShowAutoHaulGizmo.Help>
 <HaulersDream.Batch.SetOvershoot>批量超额制作：+{0}…</HaulersDream.Batch.SetOvershoot>
@@ -727,7 +727,7 @@
   <HaulersDream.PlanRoute.RememberButtonSavedDesc>这些设置已保存为该类目标的已记住方案。更改任意设置即可保存为不同的方案。</HaulersDream.PlanRoute.RememberButtonSavedDesc>
   <!-- Added: #222 strip-before-cremation, Steam urgent-haul bulk, Steam allow-outside-home scope -->
   <HaulersDream.Setting.NonHomeMapsPlayerControlledOnly>仅在你控制的地图上</HaulersDream.Setting.NonHomeMapsPlayerControlledOnly>
-  <HaulersDream.Setting.NonHomeMapsPlayerControlledOnly.Help>当 Hauler's Dream 在你的主基地之外工作时，将其限制在你真正控制的地图上：你的主基地、临时营地或已定居的据点，以及任何你已建有储存区的地图。在你只是路过或正在攻打的地图上（如伏击点、敌方基地和敌对口袋地图），它会停手。除非开启“也在商队/非主基地地图上工作”，否则无效。</HaulersDream.Setting.NonHomeMapsPlayerControlledOnly.Help>
+  <HaulersDream.Setting.NonHomeMapsPlayerControlledOnly.Help>当 Haul Smarter 在你的主基地之外工作时，将其限制在你真正控制的地图上：你的主基地、临时营地或已定居的据点，以及任何你已建有储存区的地图。在你只是路过或正在攻打的地图上（如伏击点、敌方基地和敌对口袋地图），它会停手。除非开启“也在商队/非主基地地图上工作”，否则无效。</HaulersDream.Setting.NonHomeMapsPlayerControlledOnly.Help>
   <HaulersDream.Setting.BulkHaulUrgent>批量搬运紧急物品</HaulersDream.Setting.BulkHaulUrgent>
   <HaulersDream.Setting.BulkHaulUrgentDesc>当一个小人被派去“紧急搬运”某个物品时，它还会把附近短半径内其他被标记为紧急的堆一并收入货物栏，一趟背走整簇，而不是一次搬一个。关闭则恢复原版每趟紧急搬运只搬一个物品的行为。可与 Allow Tool 和 Keyz' Allow Utilities 配合。</HaulersDream.Setting.BulkHaulUrgentDesc>
   <HaulersDream.Setting.BulkHaulUrgentRadius.Lab>紧急拾取半径</HaulersDream.Setting.BulkHaulUrgentRadius.Lab>
@@ -756,7 +756,7 @@
   <HD_NearbyHaulGizmoDesc>选择一件物品，将它及附近物品搬运至仓储区。选择时按住指令队列键可将指令加入队列。</HD_NearbyHaulGizmoDesc>
   <HD_NearbyHaulPawnUnavailable>该角色当前无法接受搬运指令。</HD_NearbyHaulPawnUnavailable>
   <HD_NearbyHaulDrafted>请先解除该角色的征召，再下达搬运指令。</HD_NearbyHaulDrafted>
-  <HD_NearbyHaulMapDisabled>Hauler's Dream 已在此地图上禁用。</HD_NearbyHaulMapDisabled>
+  <HD_NearbyHaulMapDisabled>Haul Smarter 已在此地图上禁用。</HD_NearbyHaulMapDisabled>
   <HD_NearbyHaulSyncUnavailable>无法注册多人游戏指令，因此附近物品搬运不可用。</HD_NearbyHaulSyncUnavailable>
   <HD_NearbyHaulInventoryUnavailable>该角色无法使用物品栏搬运。</HD_NearbyHaulInventoryUnavailable>
   <HD_NearbyHaulRobotUnsupported>无法在当前模组配置下读取机器人的搬运工作。</HD_NearbyHaulRobotUnsupported>

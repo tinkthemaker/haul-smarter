@@ -138,7 +138,7 @@ namespace HaulersDream
                 return;
             try
             {
-                HDLog.ErrOnce("Hauler's Dream's enhancement at " + seam + " threw while selecting for "
+                HDLog.ErrOnce("Haul Smarter's enhancement at " + seam + " threw while selecting for "
                     + (pawn?.LabelShort ?? "a pawn") + " and stood down for this scan. " + kept
                     + " " + OriginClause(ex) + "\n" + HDFault.Render(ex),
                     key.GetHashCode()); // log once per session, never floods a per-scan repeat
@@ -207,13 +207,13 @@ namespace HaulersDream
             string own = HDFault.DescribeOwnFrame(ex);
             string origin = HDFault.DescribeOrigin(ex);
             if (own != null && origin != null)
-                return "Hauler's Dream's own code IS in this stack (" + own + "), and so is another mod's ("
+                return "Haul Smarter's own code IS in this stack (" + own + "), and so is another mod's ("
                     + origin + "). Which of the two threw cannot be settled from here, so treat neither as "
-                    + "established - reporting this to Hauler's Dream with the log attached is what lets it be "
+                    + "established - reporting this to Haul Smarter with the log attached is what lets it be "
                     + "traced. The full stack is below.";
             if (own != null)
-                return "The only mod-owned frame in this stack is Hauler's Dream's own (" + own
-                    + "), so treat this as a Hauler's Dream bug and report it to Hauler's Dream, with the log "
+                return "The only mod-owned frame in this stack is Haul Smarter's own (" + own
+                    + "), so treat this as a Haul Smarter bug and report it to Haul Smarter, with the log "
                     + "attached. The full stack is below.";
             if (origin != null)
                 return "The innermost frame belonging to another mod is " + origin
@@ -228,7 +228,7 @@ namespace HaulersDream
             string innermost = HDFault.DescribeInnermostFrame(ex);
             if (innermost != null)
                 return "No frame in this stack belongs to a mod, so the mod at fault could not be identified "
-                    + "here; the innermost readable frame is " + innermost + ". That is not proof Hauler's Dream "
+                    + "here; the innermost readable frame is " + innermost + ". That is not proof Haul Smarter "
                     + "caused it either (a stack records what a method called, never who called it) — the game's "
                     + "own error report shows the full call stack.";
             return "Where this exception came from could not be determined here; the game's own error report "

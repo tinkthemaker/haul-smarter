@@ -227,9 +227,9 @@ namespace HaulersDream
                     + SourceSentence(naming, origin)
                     + " Vanilla does not guard that call, so the throw aborts the pawn's ENTIRE work selection "
                     + "every scan - colonists then do no work at all while still eating and sleeping, which looks "
-                    + "like laziness rather than an error. Hauler's Dream has switched THAT work giver off for the "
+                    + "like laziness rather than an error. Haul Smarter has switched THAT work giver off for the "
                     + "rest of this session so every other kind of work keeps running (the giver is not one of "
-                    + "Hauler's Dream's own - it never switches those off). That work will no longer happen "
+                    + "Haul Smarter's own - it never switches those off). That work will no longer happen "
                     + "automatically until the cause is fixed or removed; a player right-click 'Prioritize' still "
                     + "issues a single job (RimWorld builds that order without this check), but the pawn will not "
                     + "carry on with it. Restarting the game clears the list.\n"
@@ -397,7 +397,7 @@ namespace HaulersDream
                     + "HasJobOnThing): " + Join(giverHooks) + ". Transpilers on "
                     + "JobGiver_Work.TryIssueJobPackage: " + Join(seamHooks) + ". Being hooked into a method is "
                     + "INVOLVEMENT, not blame - it shows whose code can run inside that call, never whose code "
-                    + "threw, and Hauler's Dream is listed above on the same terms as everyone else.";
+                    + "threw, and Haul Smarter is listed above on the same terms as everyone else.";
             }
             catch
             {

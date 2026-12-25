@@ -114,39 +114,39 @@ namespace HaulersDream.Core
             switch (involvement)
             {
                 case HdInvolvement.FrameInTrace:
-                    return "Hauler's Dream's own code IS in this exception's stack, so it may be involved, though "
+                    return "Haul Smarter's own code IS in this exception's stack, so it may be involved, though "
                         + "the original method or another mod's patch on it could still be the real cause.";
                 case HdInvolvement.Transpiled:
-                    return "Hauler's Dream TRANSPILES this method (it edits the method's IL), so even though its "
+                    return "Haul Smarter TRANSPILES this method (it edits the method's IL), so even though its "
                         + "own code is not a separate frame in the stack it could still be involved; the original "
                         + "method or another mod's patch on it may also be the cause.";
                 case HdInvolvement.AncestorWrapper:
-                    return "Hauler's Dream is further out on the call stack than this method — one of its marked "
+                    return "Haul Smarter is further out on the call stack than this method — one of its marked "
                         + "item-placement paths called into the code that threw — and it does not appear as a "
                         + "frame in the "
                         + "trace printed below, because a stack records what a method called, never who called "
                         + "it. (Lines starting with '- PREFIX', '- POSTFIX', '- TRANSPILER' or '- FINALIZER' are "
-                        + "Harmony listing which mods PATCH that frame, not which code ran, so Hauler's Dream's "
+                        + "Harmony listing which mods PATCH that frame, not which code ran, so Haul Smarter's "
                         + "name can appear there without any of its code having run.) That wrapper only invokes "
-                        + "the original action unchanged, so this is not by itself blame; it means Hauler's Dream "
+                        + "the original action unchanged, so this is not by itself blame; it means Haul Smarter "
                         + "was involved in getting here.";
                 case HdInvolvement.NotObserved:
-                    return "Nothing here points at Hauler's Dream: no Hauler's Dream frame was found in this "
-                        + "exception's stack, Hauler's Dream does not rewrite this method's code, and none of the "
+                    return "Nothing here points at Haul Smarter: no Haul Smarter frame was found in this "
+                        + "exception's stack, Haul Smarter does not rewrite this method's code, and none of the "
                         + "item-placement paths it marks — the only ancestors it tracks — is further out on the "
-                        + "call stack. That is NOT proof Hauler's Dream is uninvolved. A stack records what a method "
-                        + "called, never who called it, so the trace printed below cannot show a Hauler's Dream "
-                        + "prefix that already returned, a postfix that has not run yet, or any Hauler's Dream "
-                        + "code further out — including Hauler's Dream's own jobs, which are not tracked. (Lines "
+                        + "call stack. That is NOT proof Haul Smarter is uninvolved. A stack records what a method "
+                        + "called, never who called it, so the trace printed below cannot show a Haul Smarter "
+                        + "prefix that already returned, a postfix that has not run yet, or any Haul Smarter "
+                        + "code further out — including Haul Smarter's own jobs, which are not tracked. (Lines "
                         + "starting with '- PREFIX', '- POSTFIX', '- TRANSPILER' or '- FINALIZER' are Harmony "
-                        + "listing which mods PATCH that frame, not which code ran, so Hauler's Dream's name "
+                        + "listing which mods PATCH that frame, not which code ran, so Haul Smarter's name "
                         + "appearing there is not a frame.) On the evidence available here the cause is most "
                         + "likely the original method itself or another mod patching it.";
                 default:
                     // An out-of-range value (a future member, a bad cast). Say ONLY that, and never borrow
                     // NotObserved's text: that sentence asserts three specific negative findings — no HD frame,
                     // no transpiler, no tracked ancestor — none of which was established on this path.
-                    return "Hauler's Dream could not classify its involvement in this fault, so nothing has been "
+                    return "Haul Smarter could not classify its involvement in this fault, so nothing has been "
                         + "established either way — it may or may not be involved. The trace below is the only "
                         + "evidence here.";
             }

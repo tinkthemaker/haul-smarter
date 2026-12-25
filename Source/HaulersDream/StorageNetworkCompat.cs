@@ -61,7 +61,7 @@ namespace HaulersDream
             getStacksByDefMethod = AccessTools.Method(terminalType, "GetStacksByDef", new[] { typeof(ThingDef) });
             active = getTerminalsMethod != null && canPawnUseTerminalMethod != null && getStacksByDefMethod != null;
             if (active)
-                Log.Message("[Hauler's Dream] Storage Network detected — opt-in bulk-load from its network servers is "
+                Log.Message("[Haul Smarter] Storage Network detected — opt-in bulk-load from its network servers is "
                             + "available (enable it under Advanced loading in the settings; default off).");
             else
                 HDLog.Warn("Storage Network present but its terminal API did not resolve (a version/rename?); "

@@ -15,7 +15,7 @@
   <HD_RefuelRecoveryPayConfirm>消耗記錄的那份物料，以補上已補充燃料所需的物料消耗？不會再次補充燃料。先前的嘗試可能已經觸發其他效果，即使當時回報了錯誤。此操作只嘗試一次，不會自動重複。</HD_RefuelRecoveryPayConfirm>
   <HD_RefuelRecoveryRestoreConfirm>嘗試一次，將記錄的物料放回該角色的背包？儲存在復原容器中且未發生變化的物品可以移回，不會補充燃料或消耗物料。這不會結清記錄的燃料欠帳，也不會消除不確定性；仍須另行檢查與處理。只有未觀察到補充燃料時，才能放回無歸屬物品。保留與裝備配置設定維持不變。</HD_RefuelRecoveryRestoreConfirm>
   <HD_RefuelRecoveryCleanupConfirm>在記錄的物料已被消耗後，重新檢查背包中的剩餘物品？此操作不會補充燃料、摧毀更多物品，也不會還原舊的保留或裝備配置設定。</HD_RefuelRecoveryCleanupConfirm>
-  <HD_RefuelRecoveryAcceptConfirm>保留現有物品和燃料量，並允許新的 Hauler's Dream 燃料補充工作？中斷的操作不會重做，其詳細資訊將繼續儲存。任何不確定的燃料或物料數量仍未獲得確認。恢復工作不會修正這些不確定的數量。</HD_RefuelRecoveryAcceptConfirm>
+  <HD_RefuelRecoveryAcceptConfirm>保留現有物品和燃料量，並允許新的 Haul Smarter 燃料補充工作？中斷的操作不會重做，其詳細資訊將繼續儲存。任何不確定的燃料或物料數量仍未獲得確認。恢復工作不會修正這些不確定的數量。</HD_RefuelRecoveryAcceptConfirm>
   <HD_RefuelRecoverySelectionChanged>復原資訊或相關物品已發生變化。請重新開啟復原選單後再選擇操作。</HD_RefuelRecoverySelectionChanged>
   <HD_RefuelRecoveryPaidOutcome>上次燃料復原處理：記錄的物料已被消耗，背包物品記錄已更新。</HD_RefuelRecoveryPaidOutcome>
   <HD_RefuelRecoveryUncreditedOutcome>上次燃料復原處理：未觀察到補充燃料，剩餘物料的位置和數量已確認。</HD_RefuelRecoveryUncreditedOutcome>

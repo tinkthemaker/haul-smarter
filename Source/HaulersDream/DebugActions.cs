@@ -17,12 +17,12 @@ namespace HaulersDream
         // you just deployed, RimWorld is still running the previously-loaded mod DLL (restart required).
         private const string DiagVersion = "diag-v2";
 
-        [DebugAction("Hauler's Dream", "Log carry state (selected pawn)", allowedGameStates = AllowedGameStates.PlayingOnMap)]
+        [DebugAction("Haul Smarter", "Log carry state (selected pawn)", allowedGameStates = AllowedGameStates.PlayingOnMap)]
         private static void LogCarryState()
         {
             if (!(Find.Selector.SingleSelectedThing is Pawn pawn))
             {
-                Messages.Message("Hauler's Dream: select a single pawn.", MessageTypeDefOf.RejectInput, false);
+                Messages.Message("Haul Smarter: select a single pawn.", MessageTypeDefOf.RejectInput, false);
                 return;
             }
             var comp = pawn.GetComp<CompHauledToInventory>();
@@ -54,13 +54,13 @@ namespace HaulersDream
             Log.Message(sb.ToString().TrimEnd());
         }
 
-        [DebugAction("Hauler's Dream", "Force unload (selected pawn)", allowedGameStates = AllowedGameStates.PlayingOnMap)]
+        [DebugAction("Haul Smarter", "Force unload (selected pawn)", allowedGameStates = AllowedGameStates.PlayingOnMap)]
         private static void ForceUnload()
         {
             if (Find.Selector.SingleSelectedThing is Pawn pawn)
                 PawnUnloadChecker.CheckIfShouldUnload(pawn, true);
             else
-                Messages.Message("Hauler's Dream: select a single pawn.", MessageTypeDefOf.RejectInput, false);
+                Messages.Message("Haul Smarter: select a single pawn.", MessageTypeDefOf.RejectInput, false);
         }
 
         /// <summary>
@@ -78,7 +78,7 @@ namespace HaulersDream
         /// drive the loader). The PostLoadInit recompute IS the scribe-survival guarantee, so reproducing it here
         /// proves the invariant holds across a save/load.
         /// </summary>
-        [DebugAction("Hauler's Dream", "Verify ledger save/load round-trip", allowedGameStates = AllowedGameStates.PlayingOnMap)]
+        [DebugAction("Haul Smarter", "Verify ledger save/load round-trip", allowedGameStates = AllowedGameStates.PlayingOnMap)]
         private static void VerifyLedgerRoundTrip()
         {
             var map = Find.CurrentMap;

@@ -60,6 +60,6 @@
     <Copy SourceFiles="@(_HDTextures)" DestinationFiles="@(_HDTextures->'$(HDDeployDir)\Textures\%(RecursiveDir)%(Filename)%(Extension)')" />
     <Copy SourceFiles="@(_HDAsm)" DestinationFolder="$(HDDeployDir)\1.7\Assemblies" />
     <Copy SourceFiles="@(_HDLoad)" DestinationFolder="$(HDDeployDir)" SkipUnchangedFiles="true" />
-    <Message Importance="high" Text="[Hauler's Dream] deployed to $(HDDeployDir)" />
+    <Message Importance="high" Text="[Haul Smarter] deployed to $(HDDeployDir)" />
   </Target>
 </Project>

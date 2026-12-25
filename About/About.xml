@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>Hauler's Dream</name>
+  <name>Haul Smarter</name>
   <author>tinkxiu</author>
   <packageId>tinkthemaker.HaulersDream</packageId>
   <modVersion IgnoreIfNoMatchingField="True">1.25.0</modVersion>
@@ -18,7 +18,7 @@
   </modDependencies>
   <loadAfter>
     <li>brrainz.harmony</li>
-    <!-- Hauler's Dream is load-order-independent by design: its shared-seam patches use HarmonyPriority
+    <!-- Haul Smarter is load-order-independent by design: its shared-seam patches use HarmonyPriority
          and its mod compat is reflection-only. Combat Extended is the one framework it shares a patched
          vanilla seam with (both prefix JobGiver_DropUnusedInventory.Drop) and whose MassUtility.Capacity
          it reads, so it declares that ordering explicitly for auto-sorters (RimSort/RimPy/Mod Manager).

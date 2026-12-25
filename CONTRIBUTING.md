@@ -1,4 +1,4 @@
-# Contributing to Hauler's Dream
+# Contributing to Haul Smarter
 
 Thanks for helping out! This page covers the local setup, the workflow, and how releases ship.
 
@@ -48,7 +48,7 @@ Thanks for helping out! This page covers the local setup, the workflow, and how 
 
 ## Translations
 
-Hauler's Dream uses RimWorld's built-in localization system, and **every** piece of player-facing
+Haul Smarter uses RimWorld's built-in localization system, and **every** piece of player-facing
 text lives in the `Languages/` folder — so translating the mod never requires touching code or
 building anything. New languages and corrections to existing ones are very welcome.
 

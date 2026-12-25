@@ -1,4 +1,4 @@
-// Static guard: every way Hauler's Dream can start gathering a bill's ingredients into a pawn's INVENTORY
+// Static guard: every way Haul Smarter can start gathering a bill's ingredients into a pawn's INVENTORY
 // must consult BillRouteGate first.
 //
 // The bug this pins (issue #243): three of the four entry points asked BillRouteGate for permission; the

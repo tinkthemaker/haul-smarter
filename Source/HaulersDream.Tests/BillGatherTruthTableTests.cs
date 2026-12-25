@@ -125,7 +125,7 @@ namespace HaulersDream.Tests
             }
 
             // A sweep that silently enumerated nothing would pass every assertion above.
-            Assert.That(rows, Is.EqualTo(48), "the table must cover 6 Common Sense states × 8 Hauler's Dream states.");
+            Assert.That(rows, Is.EqualTo(48), "the table must cover 6 Common Sense states × 8 Haul Smarter states.");
         }
 
         [Test] // The reporter's own configuration, spelled out rather than left implicit in the loop.

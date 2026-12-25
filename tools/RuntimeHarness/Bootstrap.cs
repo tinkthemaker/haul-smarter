@@ -446,7 +446,7 @@ namespace HaulersDream.RuntimeHarness
                 Event("bootstrap-observed", "Actual map initialized and at least five real game ticks executed.");
                 // LateWorkerError deliberately proposes success using the pre-injection assertion.
                 Finish((manifest.negativeControl == "LateWorkerError" || result.assertions.All(x => x.passed)) ? "passed" : "failed",
-                    "Bootstrap proves isolated startup only. No Hauler's Dream feedback acceptance criteria were tested.");
+                    "Bootstrap proves isolated startup only. No Haul Smarter feedback acceptance criteria were tested.");
             }
             catch (Exception error)
             {

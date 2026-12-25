@@ -61,11 +61,11 @@ namespace HaulersDream
                 // escape this catch, defeating the guard.
                 HDLog.ErrOnce(
                     "vanilla's work-type query (Pawn.WorkTypeIsDisabled -> GetDisabledWorkTypes) threw for a "
-                    + (pawn.def?.defName ?? "pawn") + " while Hauler's Dream checked whether it can do "
+                    + (pawn.def?.defName ?? "pawn") + " while Haul Smarter checked whether it can do "
                     + (work.defName ?? "a work type") + ". This is a defect in that pawn's setup, NOT in Hauler's "
                     + "Dream: vanilla reads fields like ageTracker / lifeStageWorkSettings with no null guard, and a "
                     + "malformed modded pawn (for example a custom 'mech') can be missing them. The stack trace below "
-                    + "names the real source. Hauler's Dream is treating this pawn as unable to do that work so one "
+                    + "names the real source. Haul Smarter is treating this pawn as unable to do that work so one "
                     + "broken pawn does not stop the whole scan.\n" + e,
                     unchecked(((pawn.def?.shortHash ?? 0) * 397) ^ work.shortHash));
                 return true;

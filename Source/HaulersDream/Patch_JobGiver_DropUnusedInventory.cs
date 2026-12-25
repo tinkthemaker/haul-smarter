@@ -246,7 +246,7 @@ namespace HaulersDream
         private static string ContainedConsequence(Exception ex)
         {
             string didAndCost =
-                "Hauler's Dream answered \"keep this drug in the pack\", which is RimWorld's own fall-through "
+                "Haul Smarter answered \"keep this drug in the pack\", which is RimWorld's own fall-through "
                 + "answer for that check, so nothing is dropped and the right-click menu still builds; a failed "
                 + "call would otherwise read as \"drop it\" and the colonist would dump that stack at their feet "
                 + "on every think pass.";
@@ -257,7 +257,7 @@ namespace HaulersDream
                   + "Dream code on this path."
                 : string.Empty;
             return didAndCost + knownCause
-                + " Hauler's Dream contains this, it never repairs the policy: rewriting saved drug policies is "
+                + " Haul Smarter contains this, it never repairs the policy: rewriting saved drug policies is "
                 + "not something a hauling mod should do.";
         }
     }

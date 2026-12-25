@@ -184,7 +184,7 @@ namespace HaulersDream
             float fullW = rect.width;
             const float bandH = 60f;
             var band = new Rect(0f, 0f, fullW, bandH);
-            Widgets.DrawBoxSolid(band, Widgets.WindowBGFillColor); // hide the vanilla "Hauler's Dream" text label
+            Widgets.DrawBoxSolid(band, Widgets.WindowBGFillColor); // hide the vanilla "Haul Smarter" text label
 
             var tex = HeaderTex;
             float logoH = 48f;

@@ -1,4 +1,4 @@
-[b]This is tinkxiu's modified version of [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3742459652]Hauler's Dream[/url] by I'm A Giraffe (Refzlund).[/b] It is not made or endorsed by the original author. Do not run both at once.
+[b]Haul Smarter is tinkxiu's modified version of [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3742459652]Hauler's Dream[/url] by I'm A Giraffe (Refzlund).[/b] It is not made or endorsed by the original author. Do not run both at once.
 
 Colonists use their inventories smartly when moving items, so they finish tasks with fewer round-trips and less walking back and forth — more time actually working. Plus planning tools and quality-of-life touches that build on it.
 
@@ -100,6 +100,7 @@ Right-click → "Plan prioritized [task]…" to set up a whole job at once.
 [b]Credit and license[/b]
 Original mod, artwork and translations by I'm A Giraffe (Refzlund): [url=https://github.com/Refzlund/haulers-dream]source on GitHub[/url]. Changes in this version by tinkxiu.
 Shared under [url=https://creativecommons.org/licenses/by-nc-sa/4.0/]CC BY-NC-SA 4.0[/url], the same license as the original.
-Both the original and this version were written largely with Anthropic's Claude models.
+
+Development accelerated via Opus 4.8 and Fable 5. All code is human-reviewed by me.
 
 Thanks to the authors of every mod mentioned above for the inspiration. Leave your suggestions in the comments!

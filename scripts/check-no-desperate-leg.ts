@@ -1,7 +1,7 @@
 // Static guard against re-introducing vanilla's "desperate" store-cell search (issues #231 and #76).
 //
 // StoreUtility.TryFindStoreCellNearColonyDesperate looks like the obvious helper for "the unload has nowhere to
-// put this", and Hauler's Dream used to call it. Its third leg is the trap:
+// put this", and Haul Smarter used to call it. Its third leg is the trap:
 // RCellFinder.TryFindRandomSpotJustOutsideColony has NO home-area test whatsoever — its FinalValidator wants an
 // OUTDOOR district that TOUCHES THE MAP EDGE, and its last pass rolls a random cell over the whole map. Vanilla
 // reaches it only behind the rare event-driven UnloadEverything flag, once per job; HD reached it per tagged

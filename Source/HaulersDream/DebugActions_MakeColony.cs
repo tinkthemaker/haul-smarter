@@ -20,7 +20,7 @@ namespace HaulersDream
     /// </summary>
     public static class HaulersDreamDebugActions_MakeColony
     {
-        [DebugAction("Hauler's Dream", "Make colony (stress test)", allowedGameStates = AllowedGameStates.PlayingOnMap)]
+        [DebugAction("Haul Smarter", "Make colony (stress test)", allowedGameStates = AllowedGameStates.PlayingOnMap)]
         private static void MakeColony()
         {
             var godMode = DebugSettings.godMode;

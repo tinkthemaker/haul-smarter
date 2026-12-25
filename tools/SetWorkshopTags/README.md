@@ -1,7 +1,7 @@
 # SetWorkshopTags
 
 One-off maintenance tool that sets the Steam Workshop **display tags** (`Mod`, `1.6`) on the
-Hauler's Dream workshop item via the Steamworks `SetItemTags` API.
+Haul Smarter workshop item via the Steamworks `SetItemTags` API.
 
 ## Why this exists
 

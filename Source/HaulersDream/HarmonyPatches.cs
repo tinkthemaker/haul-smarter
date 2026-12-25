@@ -372,7 +372,7 @@ namespace HaulersDream
 
                 WorkGiverBlocklist.NoteSeamFault(__exception, scanGiver, pawn);
                 return HDGuard.SeamContained(__exception, Seam, pawn,
-                    "Hauler's Dream contained it so the rest of the game keeps running - this pawn simply found "
+                    "Haul Smarter contained it so the rest of the game keeps running - this pawn simply found "
                     + "no work this scan, instead of doing no work at all from now on while still eating and "
                     + "sleeping.");
             }
