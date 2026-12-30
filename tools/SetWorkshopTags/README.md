@@ -1,6 +1,6 @@
 # SetWorkshopTags
 
-One-off maintenance tool that sets the Steam Workshop **display tags** (`Mod`, `1.6`) on the
+One-off maintenance tool that sets the Steam Workshop **display tags** (`Mod`, `1.7`) on the
 Haul Smarter workshop item via the Steamworks `SetItemTags` API.
 
 ## Why this exists

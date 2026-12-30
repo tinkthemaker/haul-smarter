@@ -335,8 +335,10 @@ of those features stay light and don't stutter even in big, heavily-modded colon
 
 ## Installing
 
-This version has not been published yet. Until it is, [build it from source](#building-from-source).
-Turn the original Hauler's Dream off first: the two cannot run together.
+Subscribe on the Steam Workshop once the page is up, or [build it from source](#building-from-source).
+
+Coming from the original Hauler's Dream? Turn it off first: the two cannot run together. Haul Smarter
+keeps its own settings file, so your old settings do not carry over by themselves.
 
 ## Building from source
 
@@ -346,7 +348,7 @@ Studio required; `Krafs.Rimworld.Ref` provides the game API).
 
 ```sh
 bun install            # once: installs the changesets tooling
-bun run build          # compile everything (Release) -> 1.6/Assemblies/
+bun run build          # compile everything (Release) -> 1.7/Assemblies/
 bun run test           # headless unit tests for the decision math
 bun run test:perf      # allocation/perf-category tests
 bun run deploy         # build + copy the whole mod into your RimWorld Mods folder
@@ -366,7 +368,7 @@ deploys when the path exists (override with `-p:RimWorldModsDir=…`).
 ```
 HaulersDream/
 ├── About/                     mod metadata, Workshop description, Disclaimer, PublishedFileId
-├── 1.6/Assemblies/            compiled output (gitignored; built by bun run build)
+├── 1.7/Assemblies/            compiled output (gitignored; built by bun run build)
 ├── Defs/  Patches/  Languages/  LoadFolders.xml
 ├── Source/
 │   ├── HaulersDream.Core/     pure decision math, no game types (unit-tested)
@@ -384,7 +386,7 @@ GitHub Releases and the Steam Workshop.
 ## Credits
 
 - **I'm A Giraffe (Refzlund)** made the original [Hauler's Dream](https://github.com/Refzlund/haulers-dream), including its
-  design, code, artwork and translations. Contributions by **kkosos** are part of it too.
+  design, code, artwork and translations. Contributions by **kkosos** and **nullpat** are part of it too.
 - **tinkxiu** maintains this modified version. The [changelog](CHANGELOG.md) and commit history show
   what has changed. The original author has not reviewed or endorsed it.
 

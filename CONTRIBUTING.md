@@ -15,7 +15,7 @@ Thanks for helping out! This page covers the local setup, the workflow, and how 
 
 | Command           | What it does                                                        |
 | ----------------- | ------------------------------------------------------------------- |
-| `bun run build`   | Compile the solution (Release) into `1.6/Assemblies/`               |
+| `bun run build`   | Compile the solution (Release) into `1.7/Assemblies/`               |
 | `bun run test`    | Run the headless NUnit tests (decision math in `HaulersDream.Core`) |
 | `bun run deploy`  | Build + copy the full mod into `RIMWORLD_MODS_DIR`                  |
 | `bun run package` | Stage `dist/HaulersDream` + versioned zip (what CI ships)           |
@@ -52,8 +52,8 @@ Haul Smarter uses RimWorld's built-in localization system, and **every** piece o
 text lives in the `Languages/` folder — so translating the mod never requires touching code or
 building anything. New languages and corrections to existing ones are very welcome.
 
-> The non-English translations were produced with AI assistance and reviewed by the maintainer, so
-> native-speaker corrections genuinely improve the mod — even a one-line phrasing fix is worth a PR.
+> The non-English translations were produced with AI assistance and have not all been checked by native
+> speakers, so native-speaker corrections genuinely improve the mod — even a one-line phrasing fix is worth a PR.
 
 ### Layout
 
