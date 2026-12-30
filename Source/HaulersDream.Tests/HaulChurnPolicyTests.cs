@@ -444,6 +444,45 @@ namespace HaulersDream.Tests
         }
 
         [Test]
+        public void MergedStacks_ALoopOfPartOfAStackKeepsItsTally()
+        {
+            // Ten units leave a big stack, merge into another one, and come back: new ids on every trip.
+            const int now = 1000;
+            int tick = now, bigLast = 0, big = 0, farLast = 0, far = 0;
+            for (int trip = 1; trip <= 6; trip++, tick += 300)
+            {
+                HaulChurnPolicy.RecordTrip(tick, bigLast, big, out int last, out int part);
+                HaulChurnPolicy.MergeTrips(tick, farLast, far, last, part, out farLast, out far);
+                HaulChurnPolicy.MergeTrips(tick, bigLast, big, farLast, far, out bigLast, out big);
+                Assert.That(big, Is.EqualTo(trip));
+            }
+            Assert.That(HaulChurnPolicy.TripBackoffTicks(big), Is.Positive);
+        }
+
+        [Test]
+        public void MergedStacks_ManyOrdinaryDeliveriesNeverAddUp()
+        {
+            int last = 0, count = 0;
+            for (int delivery = 0; delivery < 200; delivery++)
+            {
+                int tick = 1000 + delivery * 50;
+                HaulChurnPolicy.RecordTrip(tick, 0, 0, out int newLast, out int fresh);
+                HaulChurnPolicy.MergeTrips(tick, last, count, newLast, fresh, out last, out count);
+                Assert.That(count, Is.EqualTo(1));
+            }
+        }
+
+        [Test]
+        public void MergedStacks_AnExpiredTallyIsDropped()
+        {
+            int late = 1000 + HaulChurnPolicy.TripGapTicks + 1;
+            HaulChurnPolicy.MergeTrips(late, 1000, 4, late, 1, out int last, out int count);
+            Assert.That((last, count), Is.EqualTo((late, 1)));
+            HaulChurnPolicy.MergeTrips(late, 1000, 4, 0, 0, out _, out count);
+            Assert.That(count, Is.Zero);
+        }
+
+        [Test]
         public void RepeatedTrips_WellSpacedTripsNeverAddUp()
         {
             int last = 0, count = 0, tick = 1000;
