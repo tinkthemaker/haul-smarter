@@ -1,5 +1,35 @@
 # haulers-dream
 
+## 1.26.0
+
+### Minor Changes
+
+- c18244e: Select an item that is not being hauled and its description now says why: storage is full or does not accept it, it lies outside your haulers' allowed area, nobody can reach it, everyone who could is asleep, and so on. Items that are already stored where they belong show nothing. You can turn the line off in the mod settings.
+- 15ddb90: Mechanoids haul properly:
+
+  - Logistics Mechanoids now use the 385 kg capacity their mod gives them. The same goes for any mech whose mod raises its cargo capacity rather than its carrying capacity stat.
+  - Tunnelers from "Tunnelers ARE deep drills" leave their ore in full stacks instead of one unit at a time, and collect and store it like any other deep-drill yield.
+  - Tunnelers, Agrihands, Constructoids and other mechs without the hauling job no longer drop what they are carrying every so often while they work.
+
+- 7e1d66f: This version is now called Haul Smarter. If you are coming from the original Hauler's Dream, turn that off first. Your old settings do not carry over by themselves.
+
+### Patch Changes
+
+- 519d821: This version now lists tinkxiu as its author and credits I'm A Giraffe (Refzlund), who made the original Hauler's Dream.
+- bffe889: Remove long freezes when a lot needs hauling, and make the mod close to free in normal play. Deciding what to haul no longer plans a full sweep for every item it merely considers, and room already promised to other haulers is worked out once per stockpile instead of once per item and cell.
+
+  Pawns carrying a big mixed load can put it down again: with many different stacks promised to one stockpile, every cell used to be refused. A hauler whose chosen cell stops working no longer blocks the whole stockpile for everyone else.
+
+- 148944a: Preserve other mods' refuelling implementations when they replace the native code that Haul Smarter observes. Previously, an incompatible refuelling patch could throw while Medieval Overhaul was initializing, preventing its saved refuelable buildings from loading. Unsupported implementations now retain their own refuelling behavior, and Haul Smarter declines its ordinary bulk-refuelling route.
+
+  Avoid searching for multiple ground fuel stacks for every building considered during a work scan. Ground pickup planning now runs for the selected job; eligibility checks can still recognize usable fuel already in the pawn's inventory.
+
+  Check storage admission before replacing urgent hauling or adding an optional pickup on the way to work. When Haul Smarter cannot admit the pickup, preserve the original job instead of starting a bulk-haul job that immediately fails its reservations and leaves the pawn standing.
+
+- 3209cb7: The mod page now links to the public source code on GitHub.
+- 14850b3: Stop colonists hauling the same item round in circles. When an item has been picked up and put back five times close together, automatic hauling now leaves it alone for a while, and for longer each time it comes back. This also covers corpses, which previously skipped every such pause, and paused items no longer ride along when something nearby is hauled. An order from you always overrides the pause.
+- 8b09a10: Stop endless hauling loops that move only part of a stack. The pause for an item that keeps coming back now also works when the goods are split off a large stack or merged into another one on each trip.
+
 ## 1.25.0
 
 ### Minor Changes

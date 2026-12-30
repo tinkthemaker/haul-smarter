@@ -3,7 +3,7 @@
 // double quotes sanitized — the VDF format has no escaping) and PRIVATE visibility so the page
 // can be reviewed before going public. Run steamcmd with the printed command afterwards.
 import { resolve } from 'node:path'
-import { repoRoot } from './lib'
+import { packageVersion, repoRoot } from './lib'
 
 const description = (await Bun.file(resolve(repoRoot, 'About/SteamDescription.txt')).text())
 	.replace(/"/g, "'")
@@ -20,7 +20,7 @@ const vdf = `"workshopitem"
 	"visibility" "2"
 	"title" "Haul Smarter"
 	"description" "${description}"
-	"changenote" "Initial release (v1.0.0)"
+	"changenote" "First release of Haul Smarter (v${await packageVersion()})"
 }
 `
 const out = resolve(repoRoot, 'dist/create_item.vdf')
