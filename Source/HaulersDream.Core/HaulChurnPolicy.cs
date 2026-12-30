@@ -207,9 +207,10 @@ namespace HaulersDream.Core
 
         // --- Repeated completed trips ----------------------------------------------------------------------
         //  A loop in which every job succeeds: the item is picked up, put down, and picked up again. Only real
-        //  pickups of a WHOLE item count, never work scans. An item that leaves the ground whole and later
-        //  leaves it again under the same id must have been put back in between, so the second pickup proves
-        //  the first trip achieved nothing lasting. New goods have new ids, so a busy bench or drill never counts.
+        //  pickups count, never work scans. The tally belongs to the goods, not to one stack: a part split off a
+        //  stack starts with that stack's tally, and a stack that absorbs another keeps the higher of the two.
+        //  So a tally says how many trips in a row some of these goods have made. Taking from the same stack
+        //  again and again does not raise it, and neither do deliveries of new goods, which start at zero.
 
         /// <summary>Automatic trips of one item, close together, at which the item starts being paused.
         /// Fewer is ordinary: floor to stockpile, stockpile to a better one, plus an interrupted trip.</summary>
@@ -222,7 +223,7 @@ namespace HaulersDream.Core
         /// <summary>The longest pause a loop can earn: four in-game hours.</summary>
         public const int MaxTripBackoffTicks = 10000;
 
-        /// <summary>Count one more automatic pickup of a whole item. Starts again at one when the item was
+        /// <summary>Count one more automatic pickup. Starts again at one when the item was
         /// left alone for longer than <see cref="TripGapTicks"/> beyond its last pause.</summary>
         public static void RecordTrip(int nowTick, int lastTick, int priorCount, out int newLastTick, out int newCount)
         {
@@ -233,6 +234,18 @@ namespace HaulersDream.Core
         /// <summary>Whether a tally is too old to matter any more.</summary>
         public static bool TripsExpired(int nowTick, int lastTick, int count)
             => count <= 0 || nowTick - lastTick > TripGapTicks + TripBackoffTicks(count);
+
+        /// <summary>The tally of a stack that has just absorbed another: the higher one that still matters.
+        /// Never the sum, or a stack that receives many ordinary deliveries would look like a loop.</summary>
+        public static void MergeTrips(int nowTick, int lastA, int countA, int lastB, int countB,
+            out int last, out int count)
+        {
+            bool goneA = TripsExpired(nowTick, lastA, countA), goneB = TripsExpired(nowTick, lastB, countB);
+            if (goneA && goneB) { last = 0; count = 0; }
+            else if (goneB || (!goneA && (countA > countB || (countA == countB && lastA >= lastB))))
+            { last = lastA; count = countA; }
+            else { last = lastB; count = countB; }
+        }
 
         /// <summary>How long after this pickup the item is left alone: nothing for ordinary re-hauling, then
         /// 2500 ticks, doubling with each further trip up to <see cref="MaxTripBackoffTicks"/>.</summary>

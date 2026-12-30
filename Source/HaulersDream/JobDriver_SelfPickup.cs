@@ -144,8 +144,7 @@ namespace HaulersDream
                     Thing split = thing.SplitOff(count);
                     if (split == null)
                         return;
-                    if (fully)
-                        HaulChurnGuard.NoteTrip(pawn, split, job.playerForced);
+                    HaulChurnGuard.NoteTrip(pawn, split, job.playerForced);
 
                     // Track by count delta (TryAddOrTransfer can merge part of a stack and still
                     // report false). Anything that lands in inventory is registered for unload; any

@@ -61,6 +61,9 @@ namespace HaulersDream
             /// few units along the way does not undo that failure for what is still in hand; dies when the
             /// delivery concludes hands-empty.</summary>
             internal bool asideDegraded;
+
+            /// <summary>This job's pickup already counted as a trip. See <see cref="NoteTripOnce"/>.</summary>
+            internal bool tripNoted;
         }
 
         // Keyed by Job INSTANCE: a ConditionalWeakTable holds no strong reference (GC-safe; pooled instances
@@ -87,7 +90,7 @@ namespace HaulersDream
         private static readonly Dictionary<int, (int lastFailTick, int failCount)> thingFails
             = new Dictionary<int, (int lastFailTick, int failCount)>();
 
-        // thingIDNumber -> (tick of the last automatic whole-item pickup, pickups close together). See NoteTrip.
+        // thingIDNumber -> (tick of the last automatic pickup, pickups close together). See NoteTrip and CarryTrips.
         // Unlike the tables above this one gains an entry per hauled item, so it is swept of expired entries
         // whenever it outgrows tripPruneAt.
         private static readonly Dictionary<int, (int lastTick, int count)> trips
@@ -176,6 +179,7 @@ namespace HaulersDream
                 counter.loadID = job.loadID;
                 counter.retargets = 0;
                 counter.asideDegraded = false;
+                counter.tripNoted = false;
             }
             return counter;
         }
@@ -302,15 +306,15 @@ namespace HaulersDream
         }
 
         /// <summary>
-        /// Count one completed pickup of the WHOLE of <paramref name="thing"/>, the brake on loops in which every
-        /// job succeeds. Call it only when the item really left the ground (or really arrived), never from a work
-        /// scan, and never for part of a stack: the part left behind keeps its id without having gone anywhere.
+        /// Count one completed pickup of <paramref name="thing"/>, the brake on loops in which every job succeeds.
+        /// Call it only when the goods really left the ground, never from a work scan, and pass what was taken,
+        /// not what was left behind: the rest of a stack has not gone anywhere.
         /// Past <see cref="HaulChurnPolicy.FreeTripsPerThing"/> trips close together the item is backed off, for
         /// longer each time. A forced order wipes the item's history instead. Multiplayer: runs only in job
         /// execution and depends only on thingIDNumber and TicksGame.
         ///
-        /// <para>Not covered: a loop that only ever moves part of a large stack, or whose item merges into another
-        /// stack each time, because the item then gets a new id on every trip.</para>
+        /// <para>Goods change id when a stack is split or merged, so <see cref="CarryTrips"/> hands the tally on
+        /// each time. Without that, a loop moving part of a large stack would look new on every trip.</para>
         /// </summary>
         internal static void NoteTrip(Pawn pawn, Thing thing, bool forced)
         {
@@ -337,7 +341,8 @@ namespace HaulersDream
                 if (pause == 0)
                     return;
                 StampBackoffLocked(thing, now, pause);
-                warn = loopWarned.Add(id);
+                // Goods can come round under a new id each time, so also require the first pause of the run.
+                warn = count == HaulChurnPolicy.FreeTripsPerThing && loopWarned.Add(id);
             }
             string line = $"{pawn?.LabelShort ?? "A pawn"} is hauling {thing.LabelShort} for time number {count} in a "
                 + $"row and it keeps coming back, so automatic hauling will leave it alone for {pause} ticks. "
@@ -346,6 +351,43 @@ namespace HaulersDream
                 HDLog.Warn(line + " Another mod or a storage setting is probably moving it back.");
             else
                 HDLog.Dbg(line);
+        }
+
+        /// <summary>Count a storage haul's pickup, once per job: a pawn topping up its load from several stacks
+        /// is still making one trip.</summary>
+        internal static void NoteTripOnce(Pawn pawn, Job job, Thing carried)
+        {
+            var counter = CounterFor(job);
+            if (counter.tripNoted)
+                return;
+            counter.tripNoted = true;
+            NoteTrip(pawn, carried, job.playerForced);
+        }
+
+        /// <summary>Goods moved from one stack to another (a split or a merge): <paramref name="to"/> takes over
+        /// the higher tally, and whatever is left of the pause that tally earned. Runs for every split and merge
+        /// in the game, so it leaves at once when neither stack has made a recent trip.</summary>
+        internal static void CarryTrips(Thing from, Thing to)
+        {
+            if (from == null || to == null || ReferenceEquals(from, to))
+                return;
+            lock (sync)
+            {
+                if (trips.Count == 0 || !trips.TryGetValue(from.thingIDNumber, out var source))
+                    return;
+                int now = Find.TickManager?.TicksGame ?? 0;
+                trips.TryGetValue(to.thingIDNumber, out var own);
+                HaulChurnPolicy.MergeTrips(now, own.lastTick, own.count, source.lastTick, source.count,
+                    out int last, out int count);
+                if (count == 0 || (count == own.count && last == own.lastTick))
+                    return;
+                trips[to.thingIDNumber] = (last, count);
+                if (trips.Count > tripPruneAt)
+                    PruneTripsLocked(now);
+                int left = last + HaulChurnPolicy.TripBackoffTicks(count) - now;
+                if (left > 0 && (!backoffUntil.TryGetValue(to.thingIDNumber, out int until) || until < now + left))
+                    StampBackoffLocked(to, now, left);
+            }
         }
 
         private static void PruneTripsLocked(int now)
@@ -621,7 +663,6 @@ namespace HaulersDream
     {
         static void Postfix(JobDriver_HaulToCell __instance)
         {
-            NoteTripWhenDelivered(__instance);
             var settings = HaulersDreamMod.Settings;
             if (settings == null || !settings.haulToStack)
                 return; // the cell-reservation-skipping feature (the loop's cause) is off -> vanilla reserves the cell
@@ -659,25 +700,6 @@ namespace HaulersDream
                     HaulChurnGuard.NoteThingHaulSucceeded(thing);
                 else if (condition == JobCondition.Incompletable || condition == JobCondition.ErroredPather)
                     HaulChurnGuard.NoteThingHaulFailed(thing);
-            });
-        }
-
-        // Independent of Haul To Stack: something else can carry an item back whatever that setting says.
-        private static void NoteTripWhenDelivered(JobDriver_HaulToCell driver)
-        {
-            var job = driver.job;
-            var thing = job?.GetTarget(TargetIndex.A).Thing;
-            if (!MasterEnable.Active || thing == null || job.haulMode != HaulMode.ToCellStorage)
-                return;
-            bool forced = job.playerForced;
-            var pawn = driver.pawn;
-            driver.AddFinishAction(condition =>
-            {
-                // Taking only part of a stack points target A at the new part, so a changed target is not a
-                // whole-item trip. A destroyed item merged into another stack and cannot come back.
-                if (condition == JobCondition.Succeeded && !thing.Destroyed
-                    && ReferenceEquals(job.GetTarget(TargetIndex.A).Thing, thing))
-                    HaulChurnGuard.NoteTrip(pawn, thing, forced);
             });
         }
 
@@ -774,5 +796,47 @@ namespace HaulersDream
         static System.Exception Finalizer(System.Exception __exception)
             => HDGuard.SeamThrew(__exception, "Toils_Haul.CarryHauledThingToCell (HD stacking re-route wrap)", null,
                 "in-flight re-route not attached; vanilla's fail-on handles a filled cell as before.");
+    }
+
+    /// <summary>
+    /// Counts the pickup of the game's own storage hauls. Independent of Haul To Stack: something else can carry
+    /// an item back whatever that setting says. Tidying part-stacks together within one storage is left out: it
+    /// always finishes with fewer stacks, and a busy stockpile does it all day.
+    /// </summary>
+    [HarmonyPatch(typeof(Pawn_CarryTracker), nameof(Pawn_CarryTracker.TryStartCarry),
+        typeof(Thing), typeof(int), typeof(bool))]
+    public static class Patch_TryStartCarry_NoteTrip
+    {
+        static void Postfix(Pawn_CarryTracker __instance, int __result)
+        {
+            if (__result <= 0 || !MasterEnable.Active)
+                return;
+            var pawn = __instance.pawn;
+            var job = pawn?.CurJob;
+            if (job == null || job.haulMode != HaulMode.ToCellStorage || !(pawn.jobs.curDriver is JobDriver_HaulToCell)
+                || job.workGiverDef?.Worker is WorkGiver_Merge)
+                return;
+            HaulChurnGuard.NoteTripOnce(pawn, job, __instance.CarriedThing);
+        }
+    }
+
+    /// <summary>A part taken off a stack carries on that stack's trip tally.</summary>
+    [HarmonyPatch(typeof(Thing), nameof(Thing.SplitOff))]
+    public static class Patch_SplitOff_CarryTrips
+    {
+        static void Postfix(Thing __instance, Thing __result) => HaulChurnGuard.CarryTrips(__instance, __result);
+    }
+
+    /// <summary>A stack that absorbs goods from another takes over the higher trip tally.</summary>
+    [HarmonyPatch(typeof(Thing), nameof(Thing.TryAbsorbStack))]
+    public static class Patch_TryAbsorbStack_CarryTrips
+    {
+        static void Prefix(Thing other, out int __state) => __state = other?.stackCount ?? 0;
+
+        static void Postfix(Thing __instance, Thing other, bool __result, int __state)
+        {
+            if (other != null && (__result || other.stackCount < __state))
+                HaulChurnGuard.CarryTrips(other, __instance);
+        }
     }
 }
