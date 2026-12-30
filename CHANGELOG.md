@@ -28,6 +28,7 @@
 
 - 3209cb7: The mod page now links to the public source code on GitHub.
 - 14850b3: Stop colonists hauling the same item round in circles. When an item has been picked up and put back five times close together, automatic hauling now leaves it alone for a while, and for longer each time it comes back. This also covers corpses, which previously skipped every such pause, and paused items no longer ride along when something nearby is hauled. An order from you always overrides the pause.
+- 8b09a10: Stop endless hauling loops that move only part of a stack. The pause for an item that keeps coming back now also works when the goods are split off a large stack or merged into another one on each trip.
 
 ## 1.25.0
 
