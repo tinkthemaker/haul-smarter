@@ -1,14 +1,13 @@
 # Disclaimer — how this mod is made
 
-This mod is largely implemented by **Fable 5** and **Opus 4.8** (Anthropic's Claude models), with
-relatively few direct interventions from a human developer (me). For many users this is an important
-distinction, so it is stated plainly here.
+This mod is largely implemented with AI coding assistants (Claude / Gemini), with
+human direction and review. For many users this is an important distinction, so it is stated plainly here.
 
 All code is human-reviewed by me, is fully available in the
 [GitHub repository](https://github.com/tinkthemaker/haul-smarter), and every update ships through a Pull
 Request — so the complete history and every change are open to inspection.
 
-Haul Smarter is a modified version, by tinkxiu, of
+Haul Smarter is a modified version, by tinkthemaker, of
 [Hauler's Dream](https://github.com/Refzlund/haulers-dream) by I'm A Giraffe (Refzlund).
 
 Haul Smarter covers a great many features, with the deliberate goal of intertwining them into a

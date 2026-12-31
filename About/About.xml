@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <name>Haul Smarter</name>
-  <author>tinkxiu</author>
+  <author>tinkthemaker</author>
   <packageId>tinkthemaker.HaulersDream</packageId>
   <modVersion IgnoreIfNoMatchingField="True">1.26.0</modVersion>
   <url>https://github.com/tinkthemaker/haul-smarter</url>
@@ -29,13 +29,13 @@
   <incompatibleWith>
     <li>giwaffed.HaulersDream</li>
   </incompatibleWith>
-  <description>Colonists use their inventories smartly when moving items, and carry out their tasks more efficiently: fewer round-trips, less walking back and forth, more time actually working.
+  <description>Built for RimWorld 1.7. Colonists use their inventories smartly when moving items, so they finish tasks with fewer round-trips and less walking back and forth.
 
-Also adds small micro-management improvements that build on these changes.
+Also adds planning tools and configurable quality-of-life options on top of those changes.
 
 Requires Harmony. Safe to add to existing saves.
 
-A modified version by tinkxiu of Hauler's Dream by I'm A Giraffe (Refzlund). It is not made or endorsed by the original author. Do not run both at once.
+A modified version by tinkthemaker of Hauler's Dream by I'm A Giraffe (Refzlund). It is not made or endorsed by the original author. Do not run both at once.
 Original: https://github.com/Refzlund/haulers-dream
 License: CC BY-NC-SA 4.0</description>
 </ModMetaData>

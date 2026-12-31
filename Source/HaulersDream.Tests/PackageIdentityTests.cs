@@ -60,12 +60,12 @@ namespace HaulersDream.Tests
         {
             string text = File.ReadAllText(Path.Combine(RepoRoot(), file));
             Assert.That(text, Does.Contain("I'm A Giraffe").And.Contain("https://github.com/Refzlund/haulers-dream")
-                .And.Contain("tinkxiu"));
+                .And.Contain("tinkthemaker"));
         }
 
         [Test]
         public void TheOriginalAuthorIsNotListedAsThisVersionsAuthor()
-            => Assert.That(About().Element("author")?.Value, Is.EqualTo("tinkxiu"));
+            => Assert.That(About().Element("author")?.Value, Is.EqualTo("tinkthemaker"));
 
         private static string Constant(string source, string name)
             => Regex.Match(source, "const string " + name + " = \"([^\"]+)\"").Groups[1].Value;

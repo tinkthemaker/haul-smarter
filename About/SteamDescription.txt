@@ -1,12 +1,14 @@
-[b]Haul Smarter is tinkxiu's modified version of [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3742459652]Hauler's Dream[/url] by I'm A Giraffe (Refzlund).[/b] It is not made or endorsed by the original author. Do not run both at once.
+[b]Haul Smarter is tinkthemaker's modified version of [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3742459652]Hauler's Dream[/url] by I'm A Giraffe (Refzlund).[/b] It is not made or endorsed by the original author. Do not run both at once.
 
-Colonists use their inventories smartly when moving items, so they finish tasks with fewer round-trips and less walking back and forth — more time actually working. Plus planning tools and quality-of-life touches that build on it.
+[b]Built for RimWorld 1.7.[/b] Requires Harmony. Safe to add to existing saves.
+
+Colonists use their inventories smartly when moving items, finishing jobs with fewer round-trips and less walking back and forth. It also includes planning tools and configurable quality-of-life options built on the same system.
 
 
 [hr][/hr]
 
 [b]Compatible with[/b]
-[i]Multiplayer, Combat Extended, Vehicle Framework, Adaptive Storage Framework, LWM's Deep Storage, Storage Network, Common Sense, Cook Carefully, Allow Tool / Keyz' Allow Utilities ("Haul Urgently"), Simple Sidearms, Item Policy, Smart Medicine, Everybody Gets One, Perfect Pathfinding, Better Autocasting for VPE, While You Are Nearby[/i] — amongst other mods
+[i]Multiplayer, Combat Extended, Vehicle Framework, Adaptive Storage Framework, LWM's Deep Storage, Storage Network, Common Sense, Cook Carefully, Tactical Orders, Allow Tool / Keyz' Allow Utilities ("Haul Urgently"), Simple Sidearms, Item Policy, Smart Medicine, Everybody Gets One, Perfect Pathfinding, Better Autocasting for VPE, While You Are Nearby[/i] — amongst other mods
 
 [b]Replaces[/b]
 [i]Pick Up And Haul, Harvest and Haul, Auto Strip on Haul, Haul After Stripping, Everyone Hauls, Allow Dumb Labor, Haul to Stack, Bulk Load For Transport, While You're Up, Meals on Wheels, Haul After Slaughter[/i]
@@ -15,24 +17,23 @@ Colonists use their inventories smartly when moving items, so they finish tasks 
 [hr][/hr]
 
 [h2]Smart inventories[/h2]
-Inventories carry resources, loot etc., and efficiently unloads the contents.
-This results in fewer trips to do work and hauling items.
+Pawns carry resources, loot, and yields in their inventories and unload efficiently — fewer trips for both work and hauling.
 [list]
-[*] Harvested items goes into inventory without interrupting dedicated miners/farmers etc.
-[*] Pick up in bulk instead of one at a time
-[*] Strip corpses when hauling (configurable policies)
-[*] Gather resources into inventory when constructing, cooking etc.
-[*] Shared inventories — others draw from a carrier like a walking stockpile
-[*] Nomad-ready — eat, build, and tend from a colonist, a pack animal, or (with Vehicle Framework) a parked vehicle's cargo when away from home
+[*] Harvested items go into inventory without interrupting dedicated miners or growers
+[*] Pick up in bulk instead of one stack at a time
+[*] Strip corpses when hauling (with configurable tainted-apparel policies)
+[*] Gather resources into inventory when constructing, cooking, or crafting
+[*] Shared inventories — other colonists can draw from a carrier like a walking stockpile
+[*] Nomad-ready — eat, build, and tend from a colonist, a pack animal, or (with Vehicle Framework) a parked vehicle's cargo
 [/list]
 
 [h2]Smarter hauling[/h2]
 What happens between picking things up and putting them away.
 [list]
 [*] Top up existing stacks, and let several pawns fill the same tile at once
-[*] Drop a full load at storage that's already on the way
-[*] Grab loose items lying along a job you're already doing
-[*] Relocate supplies to storage closer to where they're used
+[*] Drop a full load at storage that is already on the way
+[*] Grab loose items lying along a job you are already doing
+[*] Relocate supplies to storage closer to where they are used
 [/list]
 
 [h2]Bulk loading[/h2]
@@ -48,28 +49,28 @@ Anything with a manifest, loaded in bulk instead of one stack per walk.
 Pawns overload past 100% only when the slowdown beats another round-trip.
 [list]
 [*] A gentle curve — the heavier the load, the slower the pawn
-[*] One slider from "carry freely" to "never overload*
-[*] Combat Extended's weight & bulk rules take over when it's installed
+[*] One slider from "carry freely" to "never overload"
+[*] Combat Extended's weight and bulk rules take over when it is installed
 [/list]
 
 [h2]Planning tools[/h2]
 Right-click → "Plan prioritized [task]…" to set up a whole job at once.
 [list]
 [*] Batched crafting — gather a whole batch's ingredients, then craft it all
-[*] Travel-optimal routes over a patch, vein, room or growing zone, with a live preview
+[*] Travel-optimal routes over a patch, vein, room, or growing zone, with a live preview
 [*] Smart routing ends the run right next to your storage
-[*] One-job construction — haul the materials and build, in a single order
+[*] One-job construction — haul the materials and build in a single order
 [*] Pre-stock a build site, or plan a fence line for several builders at once
 [/list]
 
 [h2]Quality of life[/h2]
 [list]
 [*] Per-pawn control — leave a skilled miner mining while others clear the output
-[*] Optional dumb-labor overrides — any pawn can haul, clean or cut plants
-[*] Extensive in-game settings with per-option help, plus savable, shareable profiles
+[*] Optional dumb-labor overrides — any pawn can haul, clean, or cut plants
+[*] In-game settings with per-option help, plus savable, shareable profiles
 [/list]
 
-[b]…and that's just the highlights — more than 25 improvements, each with their own toggles.[/b]
+[b]…and that's just the highlights — more than 25 improvements, each with its own toggle.[/b]
 
 
 [hr][/hr]
@@ -92,16 +93,16 @@ Right-click → "Plan prioritized [task]…" to set up a whole job at once.
 [*] 🇯🇵 日本語 (Japanese)
 [*] 🇹🇭 ไทย (Thai)
 [/list]
-[i]Spot a typo or awkward wording in your language? These are a first-pass translation, so fixes (and whole new languages) are genuinely welcome. Leave them in the comments.[/i]
+[i]Spot a typo or awkward wording in your language? Fixes and new translations are always welcome — leave them in the comments.[/i]
 
 
 [hr][/hr]
 
 [b]Credit and license[/b]
-Original mod, artwork and translations by I'm A Giraffe (Refzlund): [url=https://github.com/Refzlund/haulers-dream]source on GitHub[/url]. Changes in this version by tinkxiu.
+Original mod, artwork, and translations by I'm A Giraffe (Refzlund): [url=https://github.com/Refzlund/haulers-dream]source on GitHub[/url]. Changes in this version by tinkthemaker.
 Shared under [url=https://creativecommons.org/licenses/by-nc-sa/4.0/]CC BY-NC-SA 4.0[/url], the same license as the original.
 
-Development accelerated via Opus 4.8 and Fable 5. All code is human-reviewed by me. Read more [url=https://github.com/tinkthemaker/haul-smarter/blob/main/About/Disclaimer.md]here[/url].
-Full feature list, compatibility notes etc. can be seen on [url=https://github.com/tinkthemaker/haul-smarter]GitHub[/url].
+Built with AI coding assistance and human review. Read more [url=https://github.com/tinkthemaker/haul-smarter/blob/main/About/Disclaimer.md]here[/url].
+Full feature list and compatibility notes are on [url=https://github.com/tinkthemaker/haul-smarter]GitHub[/url].
 
-Thanks to the authors of every mod mentioned above for the inspiration. Leave your suggestions in the comments!
+Thanks to the authors of every mod mentioned above for the inspiration. Leave suggestions in the comments!

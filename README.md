@@ -5,15 +5,15 @@ their tasks more efficiently: fewer round-trips, less walking back and forth, mo
 working. On top of that core idea it adds planning tools and a layer of quality-of-life
 micro-management — all optional and tunable.
 
-- **Author of this version:** tinkxiu
+- **Author of this version:** tinkthemaker
 - **Based on:** [Hauler's Dream](https://github.com/Refzlund/haulers-dream) by I'm A Giraffe (Refzlund), on the
   [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3742459652). See [credits](#credits).
 - **Requires:** [Harmony](https://github.com/pardeike/HarmonyRimWorld) (`brrainz.harmony`)
 - **Safe to add to existing saves**, and safe to remove (carried goods are never stranded).
 - Everything is behind mod-settings toggles; defaults preserve or improve vanilla behaviour.
 
-> **How this mod is made:** Haul Smarter is largely implemented by AI models (Fable 5 and Opus
-> 4.8), human-reviewed, and developed in the open. See [the disclaimer](#how-this-mod-is-made) below
+> **How this mod is made:** Haul Smarter is largely implemented with AI coding assistants
+> (Claude / Gemini), human-reviewed, and developed in the open. See [the disclaimer](#how-this-mod-is-made) below
 > or [About/Disclaimer.md](About/Disclaimer.md) for the full note.
 
 This README is the long-form documentation. The
@@ -308,15 +308,14 @@ also describe the source and destination; that needs its own investigation.
 
 ## How this mod is made
 
-This mod is largely implemented by **Fable 5** and **Opus 4.8** (Anthropic's Claude models), with
-relatively few direct interventions from a human developer (me). For many users this is an important
-distinction, so it is stated plainly here.
+This mod is largely implemented with AI coding assistants (Claude / Gemini), with
+human direction and review. For many users this is an important distinction, so it is stated plainly here.
 
 All code is human-reviewed by me, is fully available in the
 [GitHub repository](https://github.com/tinkthemaker/haul-smarter), and every update ships through a Pull
 Request — so the complete history and every change are open to inspection.
 
-Haul Smarter is a modified version, by tinkxiu, of
+Haul Smarter is a modified version, by tinkthemaker, of
 [Hauler's Dream](https://github.com/Refzlund/haulers-dream) by I'm A Giraffe (Refzlund).
 
 Haul Smarter covers a great many features, with the deliberate goal of intertwining them into a
@@ -387,7 +386,7 @@ GitHub Releases and the Steam Workshop.
 
 - **I'm A Giraffe (Refzlund)** made the original [Hauler's Dream](https://github.com/Refzlund/haulers-dream), including its
   design, code, artwork and translations. Contributions by **kkosos** and **nullpat** are part of it too.
-- **tinkxiu** maintains this modified version. The [changelog](CHANGELOG.md) and commit history show
+- **tinkthemaker** maintains this modified version. The [changelog](CHANGELOG.md) and commit history show
   what has changed. The original author has not reviewed or endorsed it.
 
 ## License
